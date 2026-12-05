@@ -1,0 +1,4472 @@
+lat,lon,admin1,poids
+12.3,53.8,Socotra,0.41805065820446674
+12.4,53.5,Socotra,0.44332333222798437
+12.4,53.6,Socotra,1.0
+12.4,53.7,Socotra,1.0
+12.4,53.8,Socotra,1.0
+12.4,53.9,Socotra,1.0
+12.4,54.0,Socotra,0.9973362519523158
+12.4,54.1,Socotra,0.9648150435229988
+12.4,54.2,Socotra,0.5866042606371501
+12.5,53.4,Socotra,0.747706906351963
+12.5,53.5,Socotra,1.0
+12.5,53.6,Socotra,1.0
+12.5,53.7,Socotra,1.0
+12.5,53.8,Socotra,1.0
+12.5,53.9,Socotra,1.0
+12.5,54.0,Socotra,1.0
+12.5,54.1,Socotra,1.0
+12.5,54.2,Socotra,1.0
+12.5,54.3,Socotra,0.9988789650364879
+12.5,54.4,Socotra,0.7955668015292098
+12.6,44.0,Lahij Governorate,0.4908486381421452
+12.6,44.1,Lahij Governorate,0.2167841381586078
+12.6,53.4,Socotra,0.5080073780987013
+12.6,53.5,Socotra,1.0
+12.6,53.6,Socotra,1.0
+12.6,53.7,Socotra,0.966187274784005
+12.6,53.9,Socotra,0.8761938217755161
+12.6,54.0,Socotra,0.973278328275095
+12.6,54.1,Socotra,1.0
+12.6,54.2,Socotra,0.9761354569538483
+12.7,43.9,Lahij Governorate,0.9755833550057588
+12.7,44.0,Lahij Governorate,1.0
+12.7,44.1,Lahij Governorate,0.9989444870638077
+12.7,44.2,Lahij Governorate,0.9940376603616958
+12.7,44.3,Lahij Governorate,0.9837135773075906
+12.7,53.6,Socotra,0.5121515890382009
+12.7,54.1,Socotra,0.35592133455142955
+12.8,43.5,Lahij Governorate,0.003703730290513693
+12.8,43.5,Ta'izz Governorate,0.6651869746318217
+12.8,43.6,Lahij Governorate,0.8029703754639066
+12.8,43.6,Ta'izz Governorate,0.1970296245360934
+12.8,43.7,Lahij Governorate,1.0
+12.8,43.8,Lahij Governorate,1.0
+12.8,43.9,Lahij Governorate,1.0
+12.8,44.0,Lahij Governorate,1.0
+12.8,44.1,Lahij Governorate,1.0
+12.8,44.2,Lahij Governorate,1.0
+12.8,44.3,Lahij Governorate,1.0
+12.8,44.4,Lahij Governorate,0.9937691742655346
+12.8,44.4,‘Adan Governorate,0.0062308257344654405
+12.8,44.5,Lahij Governorate,0.2514960265195313
+12.8,44.5,‘Adan Governorate,0.5329097206090605
+12.8,44.6,‘Adan Governorate,0.36233259279561003
+12.8,44.7,‘Adan Governorate,0.647792493302179
+12.8,44.9,‘Adan Governorate,0.6030421463815676
+12.9,43.5,Ta'izz Governorate,0.9597532880722266
+12.9,43.6,Lahij Governorate,0.2971470409889543
+12.9,43.6,Ta'izz Governorate,0.7028529590110457
+12.9,43.7,Lahij Governorate,1.0
+12.9,43.8,Lahij Governorate,1.0
+12.9,43.9,Lahij Governorate,1.0
+12.9,44.0,Lahij Governorate,1.0
+12.9,44.1,Lahij Governorate,1.0
+12.9,44.2,Lahij Governorate,1.0
+12.9,44.3,Lahij Governorate,1.0
+12.9,44.4,Lahij Governorate,1.0
+12.9,44.5,Lahij Governorate,0.9970254228007962
+12.9,44.5,‘Adan Governorate,0.0029745771992037606
+12.9,44.6,Lahij Governorate,0.9139828369014313
+12.9,44.6,‘Adan Governorate,0.08601716309856883
+12.9,44.7,Lahij Governorate,0.8337321115226769
+12.9,44.7,‘Adan Governorate,0.16626788847732307
+12.9,44.8,Lahij Governorate,0.7473087660247866
+12.9,44.8,‘Adan Governorate,0.25269123397521337
+12.9,44.9,Lahij Governorate,0.4267276131248898
+12.9,44.9,‘Adan Governorate,0.5732723868751102
+12.9,45.0,Lahij Governorate,0.16263806208221604
+12.9,45.0,‘Adan Governorate,0.836558782686522
+13.0,43.4,Ta'izz Governorate,0.6317681962438267
+13.0,43.5,Ta'izz Governorate,1.0
+13.0,43.6,Lahij Governorate,0.0009751803979631006
+13.0,43.6,Ta'izz Governorate,0.9990248196020368
+13.0,43.7,Lahij Governorate,0.5402632895356441
+13.0,43.7,Ta'izz Governorate,0.4597367104643559
+13.0,43.8,Lahij Governorate,1.0
+13.0,43.9,Lahij Governorate,1.0
+13.0,44.0,Lahij Governorate,1.0
+13.0,44.1,Lahij Governorate,1.0
+13.0,44.2,Lahij Governorate,1.0
+13.0,44.3,Lahij Governorate,1.0
+13.0,44.4,Lahij Governorate,1.0
+13.0,44.5,Lahij Governorate,1.0
+13.0,44.6,Lahij Governorate,1.0
+13.0,44.7,Lahij Governorate,1.0
+13.0,44.8,Lahij Governorate,1.0
+13.0,44.9,Lahij Governorate,1.0
+13.0,45.0,Lahij Governorate,1.0
+13.0,45.1,Lahij Governorate,0.2755705983855302
+13.0,45.1,Abyan Governorate,0.6173422919889665
+13.0,45.2,Abyan Governorate,0.3756623918670744
+13.1,43.4,Ta'izz Governorate,0.9903246217818643
+13.1,43.5,Ta'izz Governorate,1.0
+13.1,43.6,Ta'izz Governorate,1.0
+13.1,43.7,Lahij Governorate,0.12633794995750164
+13.1,43.7,Ta'izz Governorate,0.8736620500424982
+13.1,43.8,Lahij Governorate,0.5034075420102803
+13.1,43.8,Ta'izz Governorate,0.4965924579897199
+13.1,43.9,Lahij Governorate,0.5052595010180326
+13.1,43.9,Ta'izz Governorate,0.49474049898196726
+13.1,44.0,Lahij Governorate,0.4683586658574751
+13.1,44.0,Ta'izz Governorate,0.5316413341425251
+13.1,44.1,Lahij Governorate,0.8014681104432112
+13.1,44.1,Ta'izz Governorate,0.19853188955678885
+13.1,44.2,Lahij Governorate,1.0
+13.1,44.3,Lahij Governorate,1.0
+13.1,44.4,Lahij Governorate,1.0
+13.1,44.5,Lahij Governorate,1.0
+13.1,44.6,Lahij Governorate,1.0
+13.1,44.7,Lahij Governorate,1.0
+13.1,44.8,Lahij Governorate,1.0
+13.1,44.9,Lahij Governorate,1.0
+13.1,45.0,Lahij Governorate,1.0
+13.1,45.1,Lahij Governorate,0.5249260029523529
+13.1,45.1,Abyan Governorate,0.4750739970476469
+13.1,45.2,Abyan Governorate,1.0
+13.1,45.3,Abyan Governorate,1.0
+13.1,45.4,Abyan Governorate,0.7209526117664008
+13.2,43.3,Ta'izz Governorate,0.8558238753370341
+13.2,43.4,Ta'izz Governorate,1.0
+13.2,43.5,Ta'izz Governorate,1.0
+13.2,43.6,Ta'izz Governorate,1.0
+13.2,43.7,Ta'izz Governorate,1.0
+13.2,43.8,Ta'izz Governorate,1.0
+13.2,43.9,Ta'izz Governorate,1.0
+13.2,44.0,Ta'izz Governorate,1.0
+13.2,44.1,Lahij Governorate,0.07636557624597186
+13.2,44.1,Ta'izz Governorate,0.9236344237540282
+13.2,44.2,Lahij Governorate,0.6784230457926458
+13.2,44.2,Ta'izz Governorate,0.32157695420735444
+13.2,44.3,Lahij Governorate,0.7043176513715403
+13.2,44.3,Ta'izz Governorate,0.29568234862845943
+13.2,44.4,Lahij Governorate,1.0
+13.2,44.5,Lahij Governorate,1.0
+13.2,44.6,Lahij Governorate,1.0
+13.2,44.7,Lahij Governorate,1.0
+13.2,44.8,Lahij Governorate,1.0
+13.2,44.9,Lahij Governorate,1.0
+13.2,45.0,Lahij Governorate,1.0
+13.2,45.1,Lahij Governorate,0.9923023052774096
+13.2,45.1,Abyan Governorate,0.007697694722590338
+13.2,45.2,Lahij Governorate,0.1596832855646985
+13.2,45.2,Abyan Governorate,0.8403167144353014
+13.2,45.3,Abyan Governorate,1.0
+13.2,45.4,Abyan Governorate,1.0
+13.3,43.3,Ta'izz Governorate,1.0
+13.3,43.4,Ta'izz Governorate,1.0
+13.3,43.5,Ta'izz Governorate,1.0
+13.3,43.6,Ta'izz Governorate,1.0
+13.3,43.7,Ta'izz Governorate,1.0
+13.3,43.8,Ta'izz Governorate,1.0
+13.3,43.9,Ta'izz Governorate,1.0
+13.3,44.0,Ta'izz Governorate,1.0
+13.3,44.1,Ta'izz Governorate,1.0
+13.3,44.2,Lahij Governorate,9.24142900640537e-05
+13.3,44.2,Ta'izz Governorate,0.9999075857099359
+13.3,44.3,Lahij Governorate,0.162818398114251
+13.3,44.3,Ta'izz Governorate,0.8371816018857491
+13.3,44.4,Lahij Governorate,1.0
+13.3,44.5,Lahij Governorate,1.0
+13.3,44.6,Lahij Governorate,1.0
+13.3,44.7,Lahij Governorate,1.0
+13.3,44.8,Lahij Governorate,1.0
+13.3,44.9,Lahij Governorate,1.0
+13.3,45.0,Lahij Governorate,1.0
+13.3,45.1,Lahij Governorate,1.0
+13.3,45.2,Lahij Governorate,0.44345761445374143
+13.3,45.2,Abyan Governorate,0.5565423855462585
+13.3,45.3,Abyan Governorate,1.0
+13.3,45.4,Abyan Governorate,1.0
+13.3,45.5,Abyan Governorate,0.9973207476544601
+13.3,45.6,Abyan Governorate,0.4747535213013102
+13.4,43.3,Ta'izz Governorate,0.9795543711465526
+13.4,43.4,Ta'izz Governorate,1.0
+13.4,43.5,Ta'izz Governorate,1.0
+13.4,43.6,Ta'izz Governorate,1.0
+13.4,43.7,Ta'izz Governorate,1.0
+13.4,43.8,Ta'izz Governorate,1.0
+13.4,43.9,Ta'izz Governorate,1.0
+13.4,44.0,Ta'izz Governorate,1.0
+13.4,44.1,Ta'izz Governorate,1.0
+13.4,44.2,Ta'izz Governorate,1.0
+13.4,44.3,Lahij Governorate,0.10952627405721614
+13.4,44.3,Ta'izz Governorate,0.8904737259427838
+13.4,44.4,Lahij Governorate,0.6537973833341646
+13.4,44.4,Ta'izz Governorate,0.3462026166658353
+13.4,44.5,Lahij Governorate,1.0
+13.4,44.6,Lahij Governorate,1.0
+13.4,44.7,Lahij Governorate,1.0
+13.4,44.8,Lahij Governorate,1.0
+13.4,44.9,Lahij Governorate,1.0
+13.4,45.0,Lahij Governorate,1.0
+13.4,45.1,Lahij Governorate,1.0
+13.4,45.2,Lahij Governorate,0.9708719505908847
+13.4,45.2,Abyan Governorate,0.02912804940911539
+13.4,45.3,Lahij Governorate,0.1325941974516843
+13.4,45.3,Abyan Governorate,0.8674058025483157
+13.4,45.4,Abyan Governorate,1.0
+13.4,45.5,Abyan Governorate,1.0
+13.4,45.6,Abyan Governorate,1.0
+13.4,45.7,Abyan Governorate,0.9326767958489472
+13.5,43.3,Ta'izz Governorate,0.89903524147942
+13.5,43.4,Ta'izz Governorate,1.0
+13.5,43.5,Ta'izz Governorate,1.0
+13.5,43.6,Ta'izz Governorate,1.0
+13.5,43.7,Ta'izz Governorate,1.0
+13.5,43.8,Ta'izz Governorate,1.0
+13.5,43.9,Ta'izz Governorate,1.0
+13.5,44.0,Ta'izz Governorate,1.0
+13.5,44.1,Ta'izz Governorate,1.0
+13.5,44.2,Ta'izz Governorate,1.0
+13.5,44.3,Lahij Governorate,0.05015802629963568
+13.5,44.3,Ta'izz Governorate,0.9498419737003644
+13.5,44.4,Lahij Governorate,0.49531787772021135
+13.5,44.4,Ta'izz Governorate,0.5046821222797888
+13.5,44.5,Lahij Governorate,0.946516507387261
+13.5,44.5,Ta'izz Governorate,0.05348349261273898
+13.5,44.6,Lahij Governorate,1.0
+13.5,44.7,Lahij Governorate,1.0
+13.5,44.8,Lahij Governorate,1.0
+13.5,44.9,Lahij Governorate,1.0
+13.5,45.0,Lahij Governorate,1.0
+13.5,45.1,Lahij Governorate,1.0
+13.5,45.2,Lahij Governorate,0.4917325872374492
+13.5,45.2,Abyan Governorate,0.5082674127625508
+13.5,45.3,Abyan Governorate,1.0
+13.5,45.4,Abyan Governorate,1.0
+13.5,45.5,Abyan Governorate,1.0
+13.5,45.6,Abyan Governorate,1.0
+13.5,45.7,Abyan Governorate,1.0
+13.5,45.8,Abyan Governorate,1.0
+13.5,45.9,Abyan Governorate,1.0
+13.5,46.0,Abyan Governorate,1.0
+13.5,46.1,Abyan Governorate,1.0
+13.5,46.2,Abyan Governorate,1.0
+13.5,46.3,Abyan Governorate,1.0
+13.5,46.4,Abyan Governorate,1.0
+13.5,46.5,Abyan Governorate,1.0
+13.5,46.6,Abyan Governorate,1.0
+13.5,46.7,Abyan Governorate,0.9998532861238941
+13.5,46.8,Abyan Governorate,0.7922362591126172
+13.5,46.9,Abyan Governorate,0.24335054793292327
+13.6,43.3,Ta'izz Governorate,0.6738564547224613
+13.6,43.4,Ta'izz Governorate,1.0
+13.6,43.5,Ta'izz Governorate,1.0
+13.6,43.6,Ta'izz Governorate,1.0
+13.6,43.7,Ta'izz Governorate,1.0
+13.6,43.8,Ta'izz Governorate,1.0
+13.6,43.9,Ta'izz Governorate,1.0
+13.6,44.0,Ta'izz Governorate,1.0
+13.6,44.1,Ta'izz Governorate,1.0
+13.6,44.2,Ta'izz Governorate,1.0
+13.6,44.3,Ta'izz Governorate,1.0
+13.6,44.4,Ta'izz Governorate,0.8676606468992817
+13.6,44.4,Ad Dali' Governorate,0.13233935310071826
+13.6,44.5,Lahij Governorate,0.16474892927516563
+13.6,44.5,Ta'izz Governorate,0.4558307128411767
+13.6,44.5,Ad Dali' Governorate,0.3794203578836575
+13.6,44.6,Lahij Governorate,0.13767631790831303
+13.6,44.6,Ad Dali' Governorate,0.8623236820916872
+13.6,44.7,Lahij Governorate,0.21306524637451943
+13.6,44.7,Ad Dali' Governorate,0.7869347536254806
+13.6,44.8,Lahij Governorate,0.531884165097949
+13.6,44.8,Ad Dali' Governorate,0.4681158349020509
+13.6,44.9,Lahij Governorate,1.0
+13.6,45.0,Lahij Governorate,1.0
+13.6,45.1,Lahij Governorate,1.0
+13.6,45.2,Lahij Governorate,0.9462275840733088
+13.6,45.2,Abyan Governorate,0.053772415926691235
+13.6,45.3,Lahij Governorate,0.12436478207479147
+13.6,45.3,Abyan Governorate,0.8756352179252084
+13.6,45.4,Abyan Governorate,1.0
+13.6,45.5,Abyan Governorate,1.0
+13.6,45.6,Abyan Governorate,1.0
+13.6,45.7,Abyan Governorate,1.0
+13.6,45.8,Abyan Governorate,1.0
+13.6,45.9,Abyan Governorate,1.0
+13.6,46.0,Abyan Governorate,1.0
+13.6,46.1,Abyan Governorate,1.0
+13.6,46.2,Abyan Governorate,1.0
+13.6,46.3,Abyan Governorate,1.0
+13.6,46.4,Abyan Governorate,1.0
+13.6,46.5,Abyan Governorate,1.0
+13.6,46.6,Abyan Governorate,1.0
+13.6,46.7,Abyan Governorate,1.0
+13.6,46.8,Abyan Governorate,1.0
+13.6,46.9,Abyan Governorate,1.0
+13.6,47.0,Abyan Governorate,0.9329340244988159
+13.6,47.1,Abyan Governorate,0.7156151287024869
+13.6,47.2,Shabwah Governorate,0.3014405398969378
+13.6,47.2,Abyan Governorate,0.17626040062487072
+13.7,43.4,Al Hudaydah Governorate,0.26590921367014686
+13.7,43.4,Ta'izz Governorate,0.734090786329853
+13.7,43.5,Ta'izz Governorate,1.0
+13.7,43.6,Ta'izz Governorate,1.0
+13.7,43.7,Ta'izz Governorate,1.0
+13.7,43.8,Ta'izz Governorate,1.0
+13.7,43.9,Ta'izz Governorate,1.0
+13.7,44.0,Ta'izz Governorate,1.0
+13.7,44.1,Ta'izz Governorate,0.9990074674931402
+13.7,44.1,Ibb Governorate,0.0009925325068597772
+13.7,44.2,Ta'izz Governorate,0.8518338960692586
+13.7,44.2,Ibb Governorate,0.14816610393074134
+13.7,44.3,Ta'izz Governorate,0.636747142680596
+13.7,44.3,Ibb Governorate,0.363252857319404
+13.7,44.4,Ta'izz Governorate,0.3964624981827438
+13.7,44.4,Ibb Governorate,0.020294682558223903
+13.7,44.4,Ad Dali' Governorate,0.5832428192590323
+13.7,44.5,Ad Dali' Governorate,1.0
+13.7,44.6,Ad Dali' Governorate,1.0
+13.7,44.7,Ad Dali' Governorate,1.0
+13.7,44.8,Lahij Governorate,0.2612898281441492
+13.7,44.8,Ad Dali' Governorate,0.7387101718558509
+13.7,44.9,Lahij Governorate,0.8617177266181415
+13.7,44.9,Ad Dali' Governorate,0.1382822733818584
+13.7,45.0,Lahij Governorate,1.0
+13.7,45.1,Lahij Governorate,1.0
+13.7,45.2,Lahij Governorate,0.6586931528884576
+13.7,45.2,Abyan Governorate,0.34130684711154213
+13.7,45.3,Lahij Governorate,0.031937107682462
+13.7,45.3,Abyan Governorate,0.9680628923175378
+13.7,45.4,Abyan Governorate,1.0
+13.7,45.5,Abyan Governorate,1.0
+13.7,45.6,Abyan Governorate,1.0
+13.7,45.7,Abyan Governorate,1.0
+13.7,45.8,Abyan Governorate,1.0
+13.7,45.9,Abyan Governorate,1.0
+13.7,46.0,Abyan Governorate,1.0
+13.7,46.1,Abyan Governorate,1.0
+13.7,46.2,Abyan Governorate,1.0
+13.7,46.3,Abyan Governorate,1.0
+13.7,46.4,Abyan Governorate,1.0
+13.7,46.5,Abyan Governorate,1.0
+13.7,46.6,Abyan Governorate,1.0
+13.7,46.7,Abyan Governorate,1.0
+13.7,46.8,Abyan Governorate,1.0
+13.7,46.9,Abyan Governorate,1.0
+13.7,47.0,Abyan Governorate,1.0
+13.7,47.1,Abyan Governorate,1.0
+13.7,47.2,Shabwah Governorate,0.6721968165085898
+13.7,47.2,Abyan Governorate,0.32780318349141024
+13.7,47.3,Shabwah Governorate,1.0
+13.7,47.4,Shabwah Governorate,0.8532650830671094
+13.8,43.3,Al Hudaydah Governorate,0.981336442938106
+13.8,43.4,Al Hudaydah Governorate,0.8790196454084364
+13.8,43.4,Ta'izz Governorate,0.12098035459156364
+13.8,43.5,Al Hudaydah Governorate,0.1346311514328986
+13.8,43.5,Ta'izz Governorate,0.8653688485671015
+13.8,43.6,Ta'izz Governorate,1.0
+13.8,43.7,Ta'izz Governorate,0.9961883308422467
+13.8,43.7,Ibb Governorate,0.0038116691577533917
+13.8,43.8,Ta'izz Governorate,0.9984838127458249
+13.8,43.8,Ibb Governorate,0.001516187254175166
+13.8,43.9,Ta'izz Governorate,0.7904158154591263
+13.8,43.9,Ibb Governorate,0.2095841845408737
+13.8,44.0,Ta'izz Governorate,0.33814811240812376
+13.8,44.0,Ibb Governorate,0.6618518875918761
+13.8,44.1,Ta'izz Governorate,0.12391872096960027
+13.8,44.1,Ibb Governorate,0.8760812790303997
+13.8,44.2,Ta'izz Governorate,0.0007387847764962185
+13.8,44.2,Ibb Governorate,0.9992612152235038
+13.8,44.3,Ibb Governorate,1.0
+13.8,44.4,Ta'izz Governorate,0.04030917162539651
+13.8,44.4,Ibb Governorate,0.29863555563441474
+13.8,44.4,Ad Dali' Governorate,0.6610552727401889
+13.8,44.5,Ad Dali' Governorate,1.0
+13.8,44.6,Ad Dali' Governorate,1.0
+13.8,44.7,Ad Dali' Governorate,1.0
+13.8,44.8,Ad Dali' Governorate,1.0
+13.8,44.9,Lahij Governorate,0.008832378312281156
+13.8,44.9,Ad Dali' Governorate,0.991167621687719
+13.8,45.0,Lahij Governorate,0.42521850418157775
+13.8,45.0,Ad Dali' Governorate,0.5747814958184222
+13.8,45.1,Lahij Governorate,0.9637604508673205
+13.8,45.1,Ad Dali' Governorate,0.0362395491326794
+13.8,45.2,Lahij Governorate,0.9541400470775231
+13.8,45.2,Abyan Governorate,0.04585995292247684
+13.8,45.3,Lahij Governorate,0.3954500293364935
+13.8,45.3,Abyan Governorate,0.6045499706635065
+13.8,45.4,Abyan Governorate,1.0
+13.8,45.5,Abyan Governorate,1.0
+13.8,45.6,Abyan Governorate,0.9267804113090016
+13.8,45.6,Al Bayda' Governorate,0.07321958869099857
+13.8,45.7,Abyan Governorate,0.9670416857488914
+13.8,45.7,Al Bayda' Governorate,0.03295831425110861
+13.8,45.8,Abyan Governorate,1.0
+13.8,45.9,Abyan Governorate,1.0
+13.8,46.0,Abyan Governorate,1.0
+13.8,46.1,Abyan Governorate,1.0
+13.8,46.2,Abyan Governorate,1.0
+13.8,46.3,Abyan Governorate,1.0
+13.8,46.4,Abyan Governorate,1.0
+13.8,46.5,Abyan Governorate,1.0
+13.8,46.6,Abyan Governorate,1.0
+13.8,46.7,Abyan Governorate,1.0
+13.8,46.8,Abyan Governorate,1.0
+13.8,46.9,Abyan Governorate,1.0
+13.8,47.0,Abyan Governorate,1.0
+13.8,47.1,Abyan Governorate,1.0
+13.8,47.2,Shabwah Governorate,0.7667183392115515
+13.8,47.2,Abyan Governorate,0.2332816607884484
+13.8,47.3,Shabwah Governorate,1.0
+13.8,47.4,Shabwah Governorate,1.0
+13.8,47.5,Shabwah Governorate,0.938365681939049
+13.8,47.6,Shabwah Governorate,0.25208376411091304
+13.9,43.3,Al Hudaydah Governorate,1.0
+13.9,43.4,Al Hudaydah Governorate,1.0
+13.9,43.5,Al Hudaydah Governorate,0.7098856550590403
+13.9,43.5,Ta'izz Governorate,0.29011434494095983
+13.9,43.6,Al Hudaydah Governorate,0.4373399445165766
+13.9,43.6,Ta'izz Governorate,0.5626600554834233
+13.9,43.7,Al Hudaydah Governorate,0.13562021667723922
+13.9,43.7,Ta'izz Governorate,0.09036602452220457
+13.9,43.7,Ibb Governorate,0.7740137588005562
+13.9,43.8,Ta'izz Governorate,0.23876362155645361
+13.9,43.8,Ibb Governorate,0.7612363784435465
+13.9,43.9,Ta'izz Governorate,0.12094228428309205
+13.9,43.9,Ibb Governorate,0.8790577157169078
+13.9,44.0,Ibb Governorate,1.0
+13.9,44.1,Ibb Governorate,1.0
+13.9,44.2,Ibb Governorate,1.0
+13.9,44.3,Ibb Governorate,1.0
+13.9,44.4,Ibb Governorate,0.8865993594447406
+13.9,44.4,Ad Dali' Governorate,0.11340064055525946
+13.9,44.5,Ibb Governorate,0.017878222978422544
+13.9,44.5,Ad Dali' Governorate,0.9821217770215775
+13.9,44.6,Ad Dali' Governorate,1.0
+13.9,44.7,Ad Dali' Governorate,1.0
+13.9,44.8,Ad Dali' Governorate,1.0
+13.9,44.9,Ad Dali' Governorate,1.0
+13.9,45.0,Ad Dali' Governorate,1.0
+13.9,45.1,Lahij Governorate,0.3148422555977574
+13.9,45.1,Ad Dali' Governorate,0.6851577444022425
+13.9,45.2,Lahij Governorate,1.0
+13.9,45.3,Lahij Governorate,0.7676629279165379
+13.9,45.3,Abyan Governorate,0.23233707208346205
+13.9,45.4,Lahij Governorate,0.13852054794975394
+13.9,45.4,Abyan Governorate,0.49422863123633376
+13.9,45.4,Al Bayda' Governorate,0.36725082081391236
+13.9,45.5,Abyan Governorate,0.4750916663700932
+13.9,45.5,Al Bayda' Governorate,0.5249083336299067
+13.9,45.6,Abyan Governorate,0.10184872350815095
+13.9,45.6,Al Bayda' Governorate,0.8981512764918491
+13.9,45.7,Abyan Governorate,0.0775111813283257
+13.9,45.7,Al Bayda' Governorate,0.9224888186716744
+13.9,45.8,Abyan Governorate,0.7267078890584977
+13.9,45.8,Al Bayda' Governorate,0.2732921109415023
+13.9,45.9,Abyan Governorate,1.0
+13.9,46.0,Abyan Governorate,1.0
+13.9,46.1,Abyan Governorate,1.0
+13.9,46.2,Abyan Governorate,1.0
+13.9,46.3,Abyan Governorate,1.0
+13.9,46.4,Abyan Governorate,1.0
+13.9,46.5,Abyan Governorate,1.0
+13.9,46.6,Abyan Governorate,1.0
+13.9,46.7,Abyan Governorate,1.0
+13.9,46.8,Abyan Governorate,1.0
+13.9,46.9,Abyan Governorate,1.0
+13.9,47.0,Abyan Governorate,1.0
+13.9,47.1,Abyan Governorate,1.0
+13.9,47.2,Shabwah Governorate,0.8588426850290496
+13.9,47.2,Abyan Governorate,0.1411573149709505
+13.9,47.3,Shabwah Governorate,1.0
+13.9,47.4,Shabwah Governorate,1.0
+13.9,47.5,Shabwah Governorate,1.0
+13.9,47.6,Shabwah Governorate,0.9566793583479221
+14.0,42.7,Al Hudaydah Governorate,0.4524044090972585
+14.0,43.2,Al Hudaydah Governorate,0.975708173145616
+14.0,43.3,Al Hudaydah Governorate,1.0
+14.0,43.4,Al Hudaydah Governorate,1.0
+14.0,43.5,Al Hudaydah Governorate,1.0
+14.0,43.6,Al Hudaydah Governorate,1.0
+14.0,43.7,Al Hudaydah Governorate,0.5350199610965605
+14.0,43.7,Ibb Governorate,0.46498003890343975
+14.0,43.8,Al Hudaydah Governorate,0.0017712783643492223
+14.0,43.8,Ibb Governorate,0.9982287216356508
+14.0,43.9,Ibb Governorate,1.0
+14.0,44.0,Ibb Governorate,1.0
+14.0,44.1,Ibb Governorate,1.0
+14.0,44.2,Ibb Governorate,1.0
+14.0,44.3,Ibb Governorate,1.0
+14.0,44.4,Ibb Governorate,1.0
+14.0,44.5,Ibb Governorate,0.7105694033530975
+14.0,44.5,Ad Dali' Governorate,0.2894305966469026
+14.0,44.6,Ibb Governorate,0.1454712222338765
+14.0,44.6,Ad Dali' Governorate,0.8545287777661235
+14.0,44.7,Ad Dali' Governorate,1.0
+14.0,44.8,Ad Dali' Governorate,1.0
+14.0,44.9,Ad Dali' Governorate,1.0
+14.0,45.0,Ad Dali' Governorate,1.0
+14.0,45.1,Lahij Governorate,0.030353228299980554
+14.0,45.1,Al Bayda' Governorate,0.0013913877428129852
+14.0,45.1,Ad Dali' Governorate,0.9682553839572065
+14.0,45.2,Lahij Governorate,0.24270271385694225
+14.0,45.2,Al Bayda' Governorate,0.7346995495782535
+14.0,45.2,Ad Dali' Governorate,0.022597736564804297
+14.0,45.3,Lahij Governorate,0.7614314852201799
+14.0,45.3,Al Bayda' Governorate,0.23856851477982013
+14.0,45.4,Lahij Governorate,0.29195725828620445
+14.0,45.4,Al Bayda' Governorate,0.7080427417137958
+14.0,45.5,Al Bayda' Governorate,1.0
+14.0,45.6,Al Bayda' Governorate,1.0
+14.0,45.7,Al Bayda' Governorate,1.0
+14.0,45.8,Abyan Governorate,0.0013230908579702518
+14.0,45.8,Al Bayda' Governorate,0.9986769091420298
+14.0,45.9,Abyan Governorate,0.34991788999499185
+14.0,45.9,Al Bayda' Governorate,0.6500821100050082
+14.0,46.0,Abyan Governorate,0.9514524944091021
+14.0,46.0,Al Bayda' Governorate,0.04854750559089796
+14.0,46.1,Abyan Governorate,1.0
+14.0,46.2,Abyan Governorate,1.0
+14.0,46.3,Abyan Governorate,1.0
+14.0,46.4,Abyan Governorate,1.0
+14.0,46.5,Abyan Governorate,1.0
+14.0,46.6,Abyan Governorate,1.0
+14.0,46.7,Abyan Governorate,1.0
+14.0,46.8,Abyan Governorate,1.0
+14.0,46.9,Abyan Governorate,1.0
+14.0,47.0,Abyan Governorate,1.0
+14.0,47.1,Abyan Governorate,1.0
+14.0,47.2,Shabwah Governorate,0.9167507661292225
+14.0,47.2,Abyan Governorate,0.08324923387077757
+14.0,47.3,Shabwah Governorate,1.0
+14.0,47.4,Shabwah Governorate,1.0
+14.0,47.5,Shabwah Governorate,1.0
+14.0,47.6,Shabwah Governorate,1.0
+14.0,47.7,Shabwah Governorate,1.0
+14.0,47.8,Shabwah Governorate,0.9799317427693792
+14.0,47.9,Shabwah Governorate,0.43518420673222385
+14.0,48.2,Shabwah Governorate,0.6475557843719644
+14.0,48.3,Shabwah Governorate,0.4998606461715306
+14.1,43.2,Al Hudaydah Governorate,1.0
+14.1,43.3,Al Hudaydah Governorate,1.0
+14.1,43.4,Al Hudaydah Governorate,1.0
+14.1,43.5,Al Hudaydah Governorate,0.9693236760498769
+14.1,43.5,Dhamar Governorate,0.03067632395012325
+14.1,43.6,Al Hudaydah Governorate,0.6826214496540822
+14.1,43.6,Dhamar Governorate,0.31737855034591783
+14.1,43.7,Al Hudaydah Governorate,0.26918336813262966
+14.1,43.7,Ibb Governorate,0.0003484424888739647
+14.1,43.7,Dhamar Governorate,0.7304681893784964
+14.1,43.8,Al Hudaydah Governorate,0.08822449849181876
+14.1,43.8,Ibb Governorate,0.8249586580393939
+14.1,43.8,Dhamar Governorate,0.08681684346878747
+14.1,43.9,Ibb Governorate,1.0
+14.1,44.0,Ibb Governorate,1.0
+14.1,44.1,Ibb Governorate,1.0
+14.1,44.2,Ibb Governorate,1.0
+14.1,44.3,Ibb Governorate,1.0
+14.1,44.4,Ibb Governorate,1.0
+14.1,44.5,Ibb Governorate,1.0
+14.1,44.6,Ibb Governorate,0.4440128020390867
+14.1,44.6,Ad Dali' Governorate,0.5559871979609132
+14.1,44.7,Ibb Governorate,0.029135642843463753
+14.1,44.7,Ad Dali' Governorate,0.9708643571565362
+14.1,44.8,Ad Dali' Governorate,1.0
+14.1,44.9,Ad Dali' Governorate,1.0
+14.1,45.0,Ad Dali' Governorate,1.0
+14.1,45.1,Al Bayda' Governorate,0.5908181289887301
+14.1,45.1,Ad Dali' Governorate,0.40918187101127
+14.1,45.2,Al Bayda' Governorate,1.0
+14.1,45.3,Lahij Governorate,0.0033298988283334725
+14.1,45.3,Al Bayda' Governorate,0.9966701011716664
+14.1,45.4,Lahij Governorate,0.005037021171478075
+14.1,45.4,Al Bayda' Governorate,0.994962978828522
+14.1,45.5,Al Bayda' Governorate,1.0
+14.1,45.6,Al Bayda' Governorate,1.0
+14.1,45.7,Al Bayda' Governorate,1.0
+14.1,45.8,Al Bayda' Governorate,1.0
+14.1,45.9,Al Bayda' Governorate,1.0
+14.1,46.0,Abyan Governorate,0.6146324190072665
+14.1,46.0,Al Bayda' Governorate,0.3853675809927336
+14.1,46.1,Abyan Governorate,1.0
+14.1,46.2,Abyan Governorate,1.0
+14.1,46.3,Shabwah Governorate,0.40256243744137754
+14.1,46.3,Abyan Governorate,0.5974375625586223
+14.1,46.4,Shabwah Governorate,0.7008929825342805
+14.1,46.4,Abyan Governorate,0.29910701746571966
+14.1,46.5,Shabwah Governorate,0.5849380206699479
+14.1,46.5,Abyan Governorate,0.41506197933005223
+14.1,46.6,Shabwah Governorate,0.05415729821718817
+14.1,46.6,Abyan Governorate,0.9458427017828119
+14.1,46.7,Abyan Governorate,1.0
+14.1,46.8,Abyan Governorate,1.0
+14.1,46.9,Abyan Governorate,1.0
+14.1,47.0,Shabwah Governorate,0.02948026047860825
+14.1,47.0,Abyan Governorate,0.9705197395213916
+14.1,47.1,Shabwah Governorate,0.5149521144114315
+14.1,47.1,Abyan Governorate,0.4850478855885685
+14.1,47.2,Shabwah Governorate,0.9958536267245209
+14.1,47.2,Abyan Governorate,0.00414637327547911
+14.1,47.3,Shabwah Governorate,1.0
+14.1,47.4,Shabwah Governorate,1.0
+14.1,47.5,Shabwah Governorate,1.0
+14.1,47.6,Shabwah Governorate,1.0
+14.1,47.7,Shabwah Governorate,1.0
+14.1,47.8,Shabwah Governorate,1.0
+14.1,47.9,Shabwah Governorate,1.0
+14.1,48.0,Shabwah Governorate,0.9726495318082224
+14.1,48.1,Shabwah Governorate,0.9992508827071692
+14.1,48.2,Shabwah Governorate,1.0
+14.1,48.3,Shabwah Governorate,1.0
+14.1,48.4,Shabwah Governorate,1.0
+14.1,48.5,Shabwah Governorate,0.9351224318051524
+14.1,48.5,Hadhramaut,0.0648775681948476
+14.1,48.6,Shabwah Governorate,0.08215809050229907
+14.1,48.6,Hadhramaut,0.9178419094977008
+14.2,43.1,Al Hudaydah Governorate,0.7470134815923306
+14.2,43.2,Al Hudaydah Governorate,1.0
+14.2,43.3,Al Hudaydah Governorate,1.0
+14.2,43.4,Al Hudaydah Governorate,1.0
+14.2,43.5,Al Hudaydah Governorate,0.6932188849164718
+14.2,43.5,Dhamar Governorate,0.3067811150835284
+14.2,43.6,Dhamar Governorate,1.0
+14.2,43.7,Dhamar Governorate,1.0
+14.2,43.8,Ibb Governorate,0.4340623764589668
+14.2,43.8,Dhamar Governorate,0.5659376235410333
+14.2,43.9,Ibb Governorate,0.7604314477430003
+14.2,43.9,Dhamar Governorate,0.23956855225699974
+14.2,44.0,Ibb Governorate,1.0
+14.2,44.1,Ibb Governorate,1.0
+14.2,44.2,Ibb Governorate,1.0
+14.2,44.3,Ibb Governorate,1.0
+14.2,44.4,Ibb Governorate,1.0
+14.2,44.5,Ibb Governorate,1.0
+14.2,44.6,Ibb Governorate,0.810923747334345
+14.2,44.6,Al Bayda' Governorate,0.1890762526656549
+14.2,44.7,Ibb Governorate,0.08603624436110592
+14.2,44.7,Al Bayda' Governorate,0.6236433108346997
+14.2,44.7,Ad Dali' Governorate,0.29032044480419433
+14.2,44.8,Al Bayda' Governorate,0.3956213930660465
+14.2,44.8,Ad Dali' Governorate,0.6043786069339536
+14.2,44.9,Al Bayda' Governorate,0.2151944632061228
+14.2,44.9,Ad Dali' Governorate,0.7848055367938772
+14.2,45.0,Al Bayda' Governorate,0.4455195854699355
+14.2,45.0,Ad Dali' Governorate,0.5544804145300646
+14.2,45.1,Al Bayda' Governorate,0.9914305193406567
+14.2,45.1,Ad Dali' Governorate,0.008569480659343381
+14.2,45.2,Al Bayda' Governorate,1.0
+14.2,45.3,Al Bayda' Governorate,1.0
+14.2,45.4,Al Bayda' Governorate,1.0
+14.2,45.5,Al Bayda' Governorate,1.0
+14.2,45.6,Al Bayda' Governorate,1.0
+14.2,45.7,Al Bayda' Governorate,1.0
+14.2,45.8,Al Bayda' Governorate,1.0
+14.2,45.9,Al Bayda' Governorate,1.0
+14.2,46.0,Abyan Governorate,0.23191619610568767
+14.2,46.0,Al Bayda' Governorate,0.7680838038943123
+14.2,46.1,Abyan Governorate,0.9973630305036983
+14.2,46.1,Al Bayda' Governorate,0.00263696949630173
+14.2,46.2,Abyan Governorate,1.0
+14.2,46.3,Shabwah Governorate,0.19513237855152388
+14.2,46.3,Abyan Governorate,0.804867621448476
+14.2,46.4,Shabwah Governorate,1.0
+14.2,46.5,Shabwah Governorate,1.0
+14.2,46.6,Shabwah Governorate,0.7745273847853885
+14.2,46.6,Abyan Governorate,0.22547261521461165
+14.2,46.7,Shabwah Governorate,0.5502298484031691
+14.2,46.7,Abyan Governorate,0.4497701515968309
+14.2,46.8,Shabwah Governorate,0.6303330347493796
+14.2,46.8,Abyan Governorate,0.3696669652506202
+14.2,46.9,Shabwah Governorate,0.8591015347316866
+14.2,46.9,Abyan Governorate,0.1408984652683136
+14.2,47.0,Shabwah Governorate,0.7395874937065768
+14.2,47.0,Abyan Governorate,0.26041250629342316
+14.2,47.1,Shabwah Governorate,0.8254406670265902
+14.2,47.1,Abyan Governorate,0.1745593329734097
+14.2,47.2,Shabwah Governorate,1.0
+14.2,47.3,Shabwah Governorate,1.0
+14.2,47.4,Shabwah Governorate,1.0
+14.2,47.5,Shabwah Governorate,1.0
+14.2,47.6,Shabwah Governorate,1.0
+14.2,47.7,Shabwah Governorate,1.0
+14.2,47.8,Shabwah Governorate,1.0
+14.2,47.9,Shabwah Governorate,1.0
+14.2,48.0,Shabwah Governorate,1.0
+14.2,48.1,Shabwah Governorate,0.9835849513540041
+14.2,48.1,Hadhramaut,0.01641504864599587
+14.2,48.2,Shabwah Governorate,0.6715131645868974
+14.2,48.2,Hadhramaut,0.3284868354131026
+14.2,48.3,Shabwah Governorate,0.48002109748247523
+14.2,48.3,Hadhramaut,0.5199789025175248
+14.2,48.4,Shabwah Governorate,0.591037748571148
+14.2,48.4,Hadhramaut,0.40896225142885206
+14.2,48.5,Shabwah Governorate,0.14881877881736363
+14.2,48.5,Hadhramaut,0.8511812211826363
+14.2,48.6,Hadhramaut,1.0
+14.2,48.7,Hadhramaut,1.0
+14.2,48.8,Hadhramaut,0.9100810806904114
+14.3,43.1,Al Hudaydah Governorate,0.9935247346960927
+14.3,43.2,Al Hudaydah Governorate,1.0
+14.3,43.3,Al Hudaydah Governorate,1.0
+14.3,43.4,Al Hudaydah Governorate,1.0
+14.3,43.5,Al Hudaydah Governorate,0.5055092011849714
+14.3,43.5,Dhamar Governorate,0.49449079881502855
+14.3,43.6,Dhamar Governorate,1.0
+14.3,43.7,Dhamar Governorate,1.0
+14.3,43.8,Ibb Governorate,0.012416457635110812
+14.3,43.8,Dhamar Governorate,0.9875835423648891
+14.3,43.9,Ibb Governorate,0.25936742398118295
+14.3,43.9,Dhamar Governorate,0.740632576018817
+14.3,44.0,Ibb Governorate,0.9959573100803928
+14.3,44.0,Dhamar Governorate,0.004042689919607167
+14.3,44.1,Ibb Governorate,1.0
+14.3,44.2,Ibb Governorate,1.0
+14.3,44.3,Ibb Governorate,1.0
+14.3,44.4,Ibb Governorate,0.987117121916042
+14.3,44.4,Dhamar Governorate,0.012882878083958214
+14.3,44.5,Ibb Governorate,0.5207660319696166
+14.3,44.5,Dhamar Governorate,0.47923396803038343
+14.3,44.6,Ibb Governorate,0.2811402921352579
+14.3,44.6,Al Bayda' Governorate,0.41062196146587715
+14.3,44.6,Dhamar Governorate,0.3082377463988649
+14.3,44.7,Al Bayda' Governorate,1.0
+14.3,44.8,Al Bayda' Governorate,1.0
+14.3,44.9,Al Bayda' Governorate,1.0
+14.3,45.0,Al Bayda' Governorate,1.0
+14.3,45.1,Al Bayda' Governorate,1.0
+14.3,45.2,Al Bayda' Governorate,1.0
+14.3,45.3,Al Bayda' Governorate,1.0
+14.3,45.4,Al Bayda' Governorate,1.0
+14.3,45.5,Al Bayda' Governorate,1.0
+14.3,45.6,Al Bayda' Governorate,1.0
+14.3,45.7,Al Bayda' Governorate,1.0
+14.3,45.8,Shabwah Governorate,0.010955198963306727
+14.3,45.8,Al Bayda' Governorate,0.9890448010366933
+14.3,45.9,Shabwah Governorate,0.1295640939841284
+14.3,45.9,Al Bayda' Governorate,0.8704359060158715
+14.3,46.0,Shabwah Governorate,0.4249591408526317
+14.3,46.0,Al Bayda' Governorate,0.5750408591473685
+14.3,46.1,Shabwah Governorate,0.7720164691965206
+14.3,46.1,Abyan Governorate,0.21774264555273465
+14.3,46.1,Al Bayda' Governorate,0.010240885250744819
+14.3,46.2,Shabwah Governorate,0.37286361804995605
+14.3,46.2,Abyan Governorate,0.627136381950044
+14.3,46.3,Shabwah Governorate,0.7813468688234604
+14.3,46.3,Abyan Governorate,0.21865313117653953
+14.3,46.4,Shabwah Governorate,1.0
+14.3,46.5,Shabwah Governorate,1.0
+14.3,46.6,Shabwah Governorate,1.0
+14.3,46.7,Shabwah Governorate,1.0
+14.3,46.8,Shabwah Governorate,1.0
+14.3,46.9,Shabwah Governorate,1.0
+14.3,47.0,Shabwah Governorate,1.0
+14.3,47.1,Shabwah Governorate,1.0
+14.3,47.2,Shabwah Governorate,1.0
+14.3,47.3,Shabwah Governorate,1.0
+14.3,47.4,Shabwah Governorate,1.0
+14.3,47.5,Shabwah Governorate,1.0
+14.3,47.6,Shabwah Governorate,1.0
+14.3,47.7,Shabwah Governorate,1.0
+14.3,47.8,Shabwah Governorate,1.0
+14.3,47.9,Shabwah Governorate,1.0
+14.3,48.0,Shabwah Governorate,1.0
+14.3,48.1,Shabwah Governorate,0.5261222442344132
+14.3,48.1,Hadhramaut,0.47387775576558666
+14.3,48.2,Hadhramaut,1.0
+14.3,48.3,Hadhramaut,1.0
+14.3,48.4,Hadhramaut,1.0
+14.3,48.5,Hadhramaut,1.0
+14.3,48.6,Hadhramaut,1.0
+14.3,48.7,Hadhramaut,1.0
+14.3,48.8,Hadhramaut,1.0
+14.3,48.9,Hadhramaut,0.843538086605544
+14.4,43.1,Al Hudaydah Governorate,1.0
+14.4,43.2,Al Hudaydah Governorate,1.0
+14.4,43.3,Al Hudaydah Governorate,1.0
+14.4,43.4,Al Hudaydah Governorate,1.0
+14.4,43.5,Al Hudaydah Governorate,0.741694197487301
+14.4,43.5,Dhamar Governorate,0.19544787744676553
+14.4,43.5,Raymah Governorate,0.0628579250659334
+14.4,43.6,Dhamar Governorate,0.5222409359795456
+14.4,43.6,Raymah Governorate,0.47775906402045437
+14.4,43.7,Dhamar Governorate,0.9999462736734152
+14.4,43.7,Raymah Governorate,5.372632658479029e-05
+14.4,43.8,Dhamar Governorate,1.0
+14.4,43.9,Ibb Governorate,0.016381160268434163
+14.4,43.9,Dhamar Governorate,0.9836188397315659
+14.4,44.0,Ibb Governorate,0.43839688316875347
+14.4,44.0,Dhamar Governorate,0.5616031168312469
+14.4,44.1,Ibb Governorate,0.4302628724186308
+14.4,44.1,Dhamar Governorate,0.5697371275813693
+14.4,44.2,Ibb Governorate,0.7174111227604499
+14.4,44.2,Dhamar Governorate,0.28258887723955006
+14.4,44.3,Ibb Governorate,0.3858875189462614
+14.4,44.3,Dhamar Governorate,0.6141124810537386
+14.4,44.4,Ibb Governorate,0.06399876903241855
+14.4,44.4,Dhamar Governorate,0.9360012309675815
+14.4,44.5,Dhamar Governorate,1.0
+14.4,44.6,Al Bayda' Governorate,0.05635065338944214
+14.4,44.6,Dhamar Governorate,0.943649346610558
+14.4,44.7,Al Bayda' Governorate,0.6703206627419098
+14.4,44.7,Dhamar Governorate,0.32967933725809007
+14.4,44.8,Al Bayda' Governorate,1.0
+14.4,44.9,Al Bayda' Governorate,1.0
+14.4,45.0,Al Bayda' Governorate,1.0
+14.4,45.1,Al Bayda' Governorate,1.0
+14.4,45.2,Al Bayda' Governorate,1.0
+14.4,45.3,Al Bayda' Governorate,1.0
+14.4,45.4,Al Bayda' Governorate,1.0
+14.4,45.5,Al Bayda' Governorate,1.0
+14.4,45.6,Al Bayda' Governorate,1.0
+14.4,45.7,Al Bayda' Governorate,1.0
+14.4,45.8,Shabwah Governorate,0.054997062948390955
+14.4,45.8,Al Bayda' Governorate,0.9450029370516091
+14.4,45.9,Shabwah Governorate,1.0
+14.4,46.0,Shabwah Governorate,1.0
+14.4,46.1,Shabwah Governorate,1.0
+14.4,46.2,Shabwah Governorate,1.0
+14.4,46.3,Shabwah Governorate,1.0
+14.4,46.4,Shabwah Governorate,1.0
+14.4,46.5,Shabwah Governorate,1.0
+14.4,46.6,Shabwah Governorate,1.0
+14.4,46.7,Shabwah Governorate,1.0
+14.4,46.8,Shabwah Governorate,1.0
+14.4,46.9,Shabwah Governorate,1.0
+14.4,47.0,Shabwah Governorate,1.0
+14.4,47.1,Shabwah Governorate,1.0
+14.4,47.2,Shabwah Governorate,1.0
+14.4,47.3,Shabwah Governorate,1.0
+14.4,47.4,Shabwah Governorate,1.0
+14.4,47.5,Shabwah Governorate,1.0
+14.4,47.6,Shabwah Governorate,1.0
+14.4,47.7,Shabwah Governorate,1.0
+14.4,47.8,Shabwah Governorate,1.0
+14.4,47.9,Shabwah Governorate,0.9951689362133196
+14.4,47.9,Hadhramaut,0.0048310637866804135
+14.4,48.0,Shabwah Governorate,0.5247264270617507
+14.4,48.0,Hadhramaut,0.47527357293824946
+14.4,48.1,Shabwah Governorate,0.011914267292038707
+14.4,48.1,Hadhramaut,0.9880857327079613
+14.4,48.2,Hadhramaut,1.0
+14.4,48.3,Hadhramaut,1.0
+14.4,48.4,Hadhramaut,1.0
+14.4,48.5,Hadhramaut,1.0
+14.4,48.6,Hadhramaut,1.0
+14.4,48.7,Hadhramaut,1.0
+14.4,48.8,Hadhramaut,1.0
+14.4,48.9,Hadhramaut,1.0
+14.5,43.1,Al Hudaydah Governorate,1.0
+14.5,43.2,Al Hudaydah Governorate,1.0
+14.5,43.3,Al Hudaydah Governorate,1.0
+14.5,43.4,Al Hudaydah Governorate,1.0
+14.5,43.5,Al Hudaydah Governorate,0.7841709197416771
+14.5,43.5,Raymah Governorate,0.21582908025832298
+14.5,43.6,Dhamar Governorate,0.0034258044431964207
+14.5,43.6,Raymah Governorate,0.9965741955568035
+14.5,43.7,Dhamar Governorate,0.14629813860512406
+14.5,43.7,Raymah Governorate,0.853701861394876
+14.5,43.8,Dhamar Governorate,0.26972314336331504
+14.5,43.8,Raymah Governorate,0.730276856636685
+14.5,43.9,Dhamar Governorate,0.8537231144600185
+14.5,43.9,Raymah Governorate,0.1462768855399816
+14.5,44.0,Dhamar Governorate,1.0
+14.5,44.1,Ibb Governorate,0.018821845084297423
+14.5,44.1,Dhamar Governorate,0.9811781549157025
+14.5,44.2,Ibb Governorate,0.012498973719379589
+14.5,44.2,Dhamar Governorate,0.9875010262806204
+14.5,44.3,Dhamar Governorate,1.0
+14.5,44.4,Dhamar Governorate,1.0
+14.5,44.5,Dhamar Governorate,1.0
+14.5,44.6,Dhamar Governorate,1.0
+14.5,44.7,Al Bayda' Governorate,0.25657165251882097
+14.5,44.7,Dhamar Governorate,0.7434283474811791
+14.5,44.8,Al Bayda' Governorate,1.0
+14.5,44.9,Al Bayda' Governorate,1.0
+14.5,45.0,Al Bayda' Governorate,1.0
+14.5,45.1,Al Bayda' Governorate,0.9065833936146499
+14.5,45.1,Ma'rib Governorate,0.0934166063853502
+14.5,45.2,Al Bayda' Governorate,0.8027905600022773
+14.5,45.2,Ma'rib Governorate,0.19720943999772256
+14.5,45.3,Al Bayda' Governorate,0.9538901173976473
+14.5,45.3,Ma'rib Governorate,0.046109882602352735
+14.5,45.4,Al Bayda' Governorate,1.0
+14.5,45.5,Al Bayda' Governorate,1.0
+14.5,45.6,Al Bayda' Governorate,1.0
+14.5,45.7,Al Bayda' Governorate,1.0
+14.5,45.8,Shabwah Governorate,0.40155000951245695
+14.5,45.8,Al Bayda' Governorate,0.5984499904875431
+14.5,45.9,Shabwah Governorate,1.0
+14.5,46.0,Shabwah Governorate,1.0
+14.5,46.1,Shabwah Governorate,1.0
+14.5,46.2,Shabwah Governorate,1.0
+14.5,46.3,Shabwah Governorate,1.0
+14.5,46.4,Shabwah Governorate,1.0
+14.5,46.5,Shabwah Governorate,1.0
+14.5,46.6,Shabwah Governorate,1.0
+14.5,46.7,Shabwah Governorate,1.0
+14.5,46.8,Shabwah Governorate,1.0
+14.5,46.9,Shabwah Governorate,1.0
+14.5,47.0,Shabwah Governorate,1.0
+14.5,47.1,Shabwah Governorate,1.0
+14.5,47.2,Shabwah Governorate,1.0
+14.5,47.3,Shabwah Governorate,1.0
+14.5,47.4,Shabwah Governorate,1.0
+14.5,47.5,Shabwah Governorate,1.0
+14.5,47.6,Shabwah Governorate,1.0
+14.5,47.7,Shabwah Governorate,0.9935147769503422
+14.5,47.7,Hadhramaut,0.00648522304965775
+14.5,47.8,Shabwah Governorate,0.6782195537769086
+14.5,47.8,Hadhramaut,0.32178044622309154
+14.5,47.9,Shabwah Governorate,0.2945935666990429
+14.5,47.9,Hadhramaut,0.7054064333009571
+14.5,48.0,Hadhramaut,1.0
+14.5,48.1,Hadhramaut,1.0
+14.5,48.2,Hadhramaut,1.0
+14.5,48.3,Hadhramaut,1.0
+14.5,48.4,Hadhramaut,1.0
+14.5,48.5,Hadhramaut,1.0
+14.5,48.6,Hadhramaut,1.0
+14.5,48.7,Hadhramaut,1.0
+14.5,48.8,Hadhramaut,1.0
+14.5,48.9,Hadhramaut,1.0
+14.5,49.0,Hadhramaut,0.9679722915190484
+14.6,43.0,Al Hudaydah Governorate,0.5493000338939463
+14.6,43.1,Al Hudaydah Governorate,1.0
+14.6,43.2,Al Hudaydah Governorate,1.0
+14.6,43.3,Al Hudaydah Governorate,1.0
+14.6,43.4,Al Hudaydah Governorate,1.0
+14.6,43.5,Al Hudaydah Governorate,0.43902675078963926
+14.6,43.5,Raymah Governorate,0.5609732492103606
+14.6,43.6,Raymah Governorate,1.0
+14.6,43.7,Raymah Governorate,1.0
+14.6,43.8,Raymah Governorate,1.0
+14.6,43.9,Dhamar Governorate,0.32481078642035344
+14.6,43.9,Raymah Governorate,0.6751892135796466
+14.6,44.0,Dhamar Governorate,1.0
+14.6,44.1,Dhamar Governorate,1.0
+14.6,44.2,Dhamar Governorate,1.0
+14.6,44.3,Dhamar Governorate,1.0
+14.6,44.4,Dhamar Governorate,1.0
+14.6,44.5,Dhamar Governorate,1.0
+14.6,44.6,Dhamar Governorate,1.0
+14.6,44.7,Al Bayda' Governorate,0.39378054161184395
+14.6,44.7,Dhamar Governorate,0.606219458388156
+14.6,44.8,Al Bayda' Governorate,1.0
+14.6,44.9,Al Bayda' Governorate,1.0
+14.6,45.0,Al Bayda' Governorate,1.0
+14.6,45.1,Al Bayda' Governorate,0.3094201418834096
+14.6,45.1,Ma'rib Governorate,0.6905798581165904
+14.6,45.2,Al Bayda' Governorate,0.02609570197105562
+14.6,45.2,Ma'rib Governorate,0.9739042980289444
+14.6,45.3,Al Bayda' Governorate,0.18607464026030623
+14.6,45.3,Ma'rib Governorate,0.8139253597396937
+14.6,45.4,Al Bayda' Governorate,0.5547409730417152
+14.6,45.4,Ma'rib Governorate,0.44525902695828457
+14.6,45.5,Al Bayda' Governorate,0.7832168507635283
+14.6,45.5,Ma'rib Governorate,0.21678314923647163
+14.6,45.6,Shabwah Governorate,0.0058751132389039526
+14.6,45.6,Al Bayda' Governorate,0.994124886761096
+14.6,45.7,Shabwah Governorate,0.5618383615286943
+14.6,45.7,Al Bayda' Governorate,0.4381616384713058
+14.6,45.8,Shabwah Governorate,0.887662043647591
+14.6,45.8,Al Bayda' Governorate,0.1123379563524089
+14.6,45.9,Shabwah Governorate,1.0
+14.6,46.0,Shabwah Governorate,1.0
+14.6,46.1,Shabwah Governorate,1.0
+14.6,46.2,Shabwah Governorate,1.0
+14.6,46.3,Shabwah Governorate,1.0
+14.6,46.4,Shabwah Governorate,1.0
+14.6,46.5,Shabwah Governorate,1.0
+14.6,46.6,Shabwah Governorate,1.0
+14.6,46.7,Shabwah Governorate,1.0
+14.6,46.8,Shabwah Governorate,1.0
+14.6,46.9,Shabwah Governorate,1.0
+14.6,47.0,Shabwah Governorate,1.0
+14.6,47.1,Shabwah Governorate,1.0
+14.6,47.2,Shabwah Governorate,1.0
+14.6,47.3,Shabwah Governorate,1.0
+14.6,47.4,Shabwah Governorate,1.0
+14.6,47.5,Shabwah Governorate,1.0
+14.6,47.6,Shabwah Governorate,0.7730910897882489
+14.6,47.6,Hadhramaut,0.22690891021175097
+14.6,47.7,Shabwah Governorate,0.19596192931198878
+14.6,47.7,Hadhramaut,0.8040380706880113
+14.6,47.8,Hadhramaut,1.0
+14.6,47.9,Hadhramaut,1.0
+14.6,48.0,Hadhramaut,1.0
+14.6,48.1,Hadhramaut,1.0
+14.6,48.2,Hadhramaut,1.0
+14.6,48.3,Hadhramaut,1.0
+14.6,48.4,Hadhramaut,1.0
+14.6,48.5,Hadhramaut,1.0
+14.6,48.6,Hadhramaut,1.0
+14.6,48.7,Hadhramaut,1.0
+14.6,48.8,Hadhramaut,1.0
+14.6,48.9,Hadhramaut,1.0
+14.6,49.0,Hadhramaut,1.0
+14.6,49.1,Hadhramaut,1.0
+14.7,43.0,Al Hudaydah Governorate,0.8482995215649707
+14.7,43.1,Al Hudaydah Governorate,1.0
+14.7,43.2,Al Hudaydah Governorate,1.0
+14.7,43.3,Al Hudaydah Governorate,1.0
+14.7,43.4,Al Hudaydah Governorate,1.0
+14.7,43.5,Al Hudaydah Governorate,0.3505330474554335
+14.7,43.5,Raymah Governorate,0.6494669525445663
+14.7,43.6,Raymah Governorate,1.0
+14.7,43.7,Raymah Governorate,1.0
+14.7,43.8,Dhamar Governorate,0.006617236330476594
+14.7,43.8,Raymah Governorate,0.9933827636695234
+14.7,43.9,Dhamar Governorate,0.666505293528345
+14.7,43.9,Raymah Governorate,0.33349470647165524
+14.7,44.0,Dhamar Governorate,1.0
+14.7,44.1,Dhamar Governorate,1.0
+14.7,44.2,Dhamar Governorate,1.0
+14.7,44.3,Dhamar Governorate,1.0
+14.7,44.4,Dhamar Governorate,1.0
+14.7,44.5,Dhamar Governorate,1.0
+14.7,44.6,Dhamar Governorate,1.0
+14.7,44.7,Al Bayda' Governorate,0.054624800148161824
+14.7,44.7,Dhamar Governorate,0.9453751998518382
+14.7,44.8,Sanʿaʾ Governorate,0.0006803715242911837
+14.7,44.8,Al Bayda' Governorate,0.7287136754744318
+14.7,44.8,Dhamar Governorate,0.27060595300127704
+14.7,44.9,Al Bayda' Governorate,1.0
+14.7,45.0,Al Bayda' Governorate,1.0
+14.7,45.1,Al Bayda' Governorate,0.10222339002117001
+14.7,45.1,Ma'rib Governorate,0.89777660997883
+14.7,45.2,Ma'rib Governorate,1.0
+14.7,45.3,Ma'rib Governorate,1.0
+14.7,45.4,Ma'rib Governorate,1.0
+14.7,45.5,Shabwah Governorate,0.23850003507297188
+14.7,45.5,Al Bayda' Governorate,0.21205250231016107
+14.7,45.5,Ma'rib Governorate,0.549447462616867
+14.7,45.6,Shabwah Governorate,0.36683133994577927
+14.7,45.6,Al Bayda' Governorate,0.6331686600542207
+14.7,45.7,Shabwah Governorate,0.9562102480835774
+14.7,45.7,Al Bayda' Governorate,0.04378975191642285
+14.7,45.8,Shabwah Governorate,1.0
+14.7,45.9,Shabwah Governorate,1.0
+14.7,46.0,Shabwah Governorate,1.0
+14.7,46.1,Shabwah Governorate,1.0
+14.7,46.2,Shabwah Governorate,1.0
+14.7,46.3,Shabwah Governorate,1.0
+14.7,46.4,Shabwah Governorate,1.0
+14.7,46.5,Shabwah Governorate,1.0
+14.7,46.6,Shabwah Governorate,1.0
+14.7,46.7,Shabwah Governorate,1.0
+14.7,46.8,Shabwah Governorate,1.0
+14.7,46.9,Shabwah Governorate,1.0
+14.7,47.0,Shabwah Governorate,1.0
+14.7,47.1,Shabwah Governorate,1.0
+14.7,47.2,Shabwah Governorate,1.0
+14.7,47.3,Shabwah Governorate,1.0
+14.7,47.4,Shabwah Governorate,1.0
+14.7,47.5,Shabwah Governorate,0.9891529438352934
+14.7,47.5,Hadhramaut,0.010847056164706674
+14.7,47.6,Shabwah Governorate,0.2402870768155563
+14.7,47.6,Hadhramaut,0.7597129231844438
+14.7,47.7,Hadhramaut,1.0
+14.7,47.8,Hadhramaut,1.0
+14.7,47.9,Hadhramaut,1.0
+14.7,48.0,Hadhramaut,1.0
+14.7,48.1,Hadhramaut,1.0
+14.7,48.2,Hadhramaut,1.0
+14.7,48.3,Hadhramaut,1.0
+14.7,48.4,Hadhramaut,1.0
+14.7,48.5,Hadhramaut,1.0
+14.7,48.6,Hadhramaut,1.0
+14.7,48.7,Hadhramaut,1.0
+14.7,48.8,Hadhramaut,1.0
+14.7,48.9,Hadhramaut,1.0
+14.7,49.0,Hadhramaut,1.0
+14.7,49.1,Hadhramaut,1.0
+14.7,49.2,Hadhramaut,1.0
+14.7,49.3,Hadhramaut,1.0
+14.7,49.4,Hadhramaut,0.891721764698658
+14.7,49.5,Hadhramaut,0.48145217517037137
+14.8,43.0,Al Hudaydah Governorate,0.9925791988477242
+14.8,43.1,Al Hudaydah Governorate,1.0
+14.8,43.2,Al Hudaydah Governorate,1.0
+14.8,43.3,Al Hudaydah Governorate,1.0
+14.8,43.4,Al Hudaydah Governorate,1.0
+14.8,43.5,Al Hudaydah Governorate,0.3237966162754844
+14.8,43.5,Raymah Governorate,0.6762033837245155
+14.8,43.6,Raymah Governorate,1.0
+14.8,43.7,Sanʿaʾ Governorate,0.014524053764343034
+14.8,43.7,Raymah Governorate,0.9854759462356569
+14.8,43.8,Sanʿaʾ Governorate,0.006154616458595058
+14.8,43.8,Dhamar Governorate,0.6702063558758324
+14.8,43.8,Raymah Governorate,0.3236390276655725
+14.8,43.9,Sanʿaʾ Governorate,0.0016185366268210537
+14.8,43.9,Dhamar Governorate,0.9983814633731789
+14.8,44.0,Dhamar Governorate,1.0
+14.8,44.1,Dhamar Governorate,1.0
+14.8,44.2,Dhamar Governorate,1.0
+14.8,44.3,Dhamar Governorate,1.0
+14.8,44.4,Dhamar Governorate,1.0
+14.8,44.5,Dhamar Governorate,1.0
+14.8,44.6,Dhamar Governorate,1.0
+14.8,44.7,Dhamar Governorate,1.0
+14.8,44.8,Sanʿaʾ Governorate,0.4992382275801213
+14.8,44.8,Al Bayda' Governorate,0.003987545771623515
+14.8,44.8,Dhamar Governorate,0.4967742266482552
+14.8,44.9,Sanʿaʾ Governorate,0.4057436717620893
+14.8,44.9,Al Bayda' Governorate,0.3781769279890524
+14.8,44.9,Ma'rib Governorate,0.21607940024885838
+14.8,45.0,Al Bayda' Governorate,0.6515790393899473
+14.8,45.0,Ma'rib Governorate,0.3484209606100526
+14.8,45.1,Al Bayda' Governorate,0.017101585861128674
+14.8,45.1,Ma'rib Governorate,0.9828984141388714
+14.8,45.2,Ma'rib Governorate,1.0
+14.8,45.3,Ma'rib Governorate,1.0
+14.8,45.4,Ma'rib Governorate,1.0
+14.8,45.5,Shabwah Governorate,0.6633006565418442
+14.8,45.5,Ma'rib Governorate,0.3366993434581557
+14.8,45.6,Shabwah Governorate,1.0
+14.8,45.7,Shabwah Governorate,1.0
+14.8,45.8,Shabwah Governorate,1.0
+14.8,45.9,Shabwah Governorate,1.0
+14.8,46.0,Shabwah Governorate,1.0
+14.8,46.1,Shabwah Governorate,1.0
+14.8,46.2,Shabwah Governorate,1.0
+14.8,46.3,Shabwah Governorate,1.0
+14.8,46.4,Shabwah Governorate,1.0
+14.8,46.5,Shabwah Governorate,1.0
+14.8,46.6,Shabwah Governorate,1.0
+14.8,46.7,Shabwah Governorate,1.0
+14.8,46.8,Shabwah Governorate,1.0
+14.8,46.9,Shabwah Governorate,1.0
+14.8,47.0,Shabwah Governorate,1.0
+14.8,47.1,Shabwah Governorate,1.0
+14.8,47.2,Shabwah Governorate,1.0
+14.8,47.3,Shabwah Governorate,1.0
+14.8,47.4,Shabwah Governorate,0.980354984656818
+14.8,47.4,Hadhramaut,0.019645015343181926
+14.8,47.5,Shabwah Governorate,0.3526900579748488
+14.8,47.5,Hadhramaut,0.6473099420251512
+14.8,47.6,Hadhramaut,1.0
+14.8,47.7,Hadhramaut,1.0
+14.8,47.8,Hadhramaut,1.0
+14.8,47.9,Hadhramaut,1.0
+14.8,48.0,Hadhramaut,1.0
+14.8,48.1,Hadhramaut,1.0
+14.8,48.2,Hadhramaut,1.0
+14.8,48.3,Hadhramaut,1.0
+14.8,48.4,Hadhramaut,1.0
+14.8,48.5,Hadhramaut,1.0
+14.8,48.6,Hadhramaut,1.0
+14.8,48.7,Hadhramaut,1.0
+14.8,48.8,Hadhramaut,1.0
+14.8,48.9,Hadhramaut,1.0
+14.8,49.0,Hadhramaut,1.0
+14.8,49.1,Hadhramaut,1.0
+14.8,49.2,Hadhramaut,1.0
+14.8,49.3,Hadhramaut,1.0
+14.8,49.4,Hadhramaut,1.0
+14.8,49.5,Hadhramaut,1.0
+14.8,49.6,Hadhramaut,0.9635309422207244
+14.8,49.7,Hadhramaut,0.7443244376053109
+14.9,43.0,Al Hudaydah Governorate,0.995610626734565
+14.9,43.1,Al Hudaydah Governorate,1.0
+14.9,43.2,Al Hudaydah Governorate,1.0
+14.9,43.3,Al Hudaydah Governorate,1.0
+14.9,43.4,Al Hudaydah Governorate,1.0
+14.9,43.5,Al Hudaydah Governorate,0.8096640199152779
+14.9,43.5,Raymah Governorate,0.19033598008472205
+14.9,43.6,Sanʿaʾ Governorate,0.010241374550328567
+14.9,43.6,Al Hudaydah Governorate,0.16878284480047284
+14.9,43.6,Raymah Governorate,0.8209757806491986
+14.9,43.7,Sanʿaʾ Governorate,0.8136746871243802
+14.9,43.7,Raymah Governorate,0.18632531287561982
+14.9,43.8,Sanʿaʾ Governorate,0.9230068681133936
+14.9,43.8,Dhamar Governorate,0.07699313188660636
+14.9,43.9,Sanʿaʾ Governorate,0.7196390414909848
+14.9,43.9,Dhamar Governorate,0.28036095850901527
+14.9,44.0,Sanʿaʾ Governorate,0.08490214435033108
+14.9,44.0,Dhamar Governorate,0.9150978556496688
+14.9,44.1,Dhamar Governorate,1.0
+14.9,44.2,Sanʿaʾ Governorate,0.06266910882654055
+14.9,44.2,Dhamar Governorate,0.9373308911734595
+14.9,44.3,Sanʿaʾ Governorate,0.22332459563310966
+14.9,44.3,Dhamar Governorate,0.7766754043668903
+14.9,44.4,Sanʿaʾ Governorate,0.04314662515500411
+14.9,44.4,Dhamar Governorate,0.9568533748449958
+14.9,44.5,Sanʿaʾ Governorate,0.03081965719536877
+14.9,44.5,Dhamar Governorate,0.9691803428046313
+14.9,44.6,Dhamar Governorate,1.0
+14.9,44.7,Sanʿaʾ Governorate,0.3680277974449945
+14.9,44.7,Dhamar Governorate,0.6319722025550056
+14.9,44.8,Sanʿaʾ Governorate,0.9976542124785241
+14.9,44.8,Dhamar Governorate,0.002345787521475914
+14.9,44.9,Sanʿaʾ Governorate,0.7268513369808389
+14.9,44.9,Ma'rib Governorate,0.2731486630191611
+14.9,45.0,Ma'rib Governorate,1.0
+14.9,45.1,Ma'rib Governorate,1.0
+14.9,45.2,Ma'rib Governorate,1.0
+14.9,45.3,Ma'rib Governorate,1.0
+14.9,45.4,Ma'rib Governorate,1.0
+14.9,45.5,Shabwah Governorate,0.435476768586115
+14.9,45.5,Ma'rib Governorate,0.564523231413885
+14.9,45.6,Shabwah Governorate,1.0
+14.9,45.7,Shabwah Governorate,1.0
+14.9,45.8,Shabwah Governorate,1.0
+14.9,45.9,Shabwah Governorate,1.0
+14.9,46.0,Shabwah Governorate,1.0
+14.9,46.1,Shabwah Governorate,1.0
+14.9,46.2,Shabwah Governorate,1.0
+14.9,46.3,Shabwah Governorate,1.0
+14.9,46.4,Shabwah Governorate,1.0
+14.9,46.5,Shabwah Governorate,1.0
+14.9,46.6,Shabwah Governorate,1.0
+14.9,46.7,Shabwah Governorate,1.0
+14.9,46.8,Shabwah Governorate,1.0
+14.9,46.9,Shabwah Governorate,1.0
+14.9,47.0,Shabwah Governorate,1.0
+14.9,47.1,Shabwah Governorate,1.0
+14.9,47.2,Shabwah Governorate,1.0
+14.9,47.3,Shabwah Governorate,1.0
+14.9,47.4,Shabwah Governorate,0.9977897908940392
+14.9,47.4,Hadhramaut,0.0022102091059607925
+14.9,47.5,Shabwah Governorate,0.5185296728318393
+14.9,47.5,Hadhramaut,0.48147032716816074
+14.9,47.6,Shabwah Governorate,0.08245715120948481
+14.9,47.6,Hadhramaut,0.9175428487905152
+14.9,47.7,Hadhramaut,1.0
+14.9,47.8,Hadhramaut,1.0
+14.9,47.9,Hadhramaut,1.0
+14.9,48.0,Hadhramaut,1.0
+14.9,48.1,Hadhramaut,1.0
+14.9,48.2,Hadhramaut,1.0
+14.9,48.3,Hadhramaut,1.0
+14.9,48.4,Hadhramaut,1.0
+14.9,48.5,Hadhramaut,1.0
+14.9,48.6,Hadhramaut,1.0
+14.9,48.7,Hadhramaut,1.0
+14.9,48.8,Hadhramaut,1.0
+14.9,48.9,Hadhramaut,1.0
+14.9,49.0,Hadhramaut,1.0
+14.9,49.1,Hadhramaut,1.0
+14.9,49.2,Hadhramaut,1.0
+14.9,49.3,Hadhramaut,1.0
+14.9,49.4,Hadhramaut,1.0
+14.9,49.5,Hadhramaut,1.0
+14.9,49.6,Hadhramaut,1.0
+14.9,49.7,Hadhramaut,1.0
+14.9,49.8,Hadhramaut,1.0
+14.9,49.9,Hadhramaut,0.9992506574179374
+14.9,50.0,Hadhramaut,0.9924039542131768
+14.9,50.1,Hadhramaut,0.9999877477469267
+14.9,50.2,Hadhramaut,0.7826034080286386
+14.9,50.3,Hadhramaut,0.2900128441714897
+15.0,42.9,Al Hudaydah Governorate,0.5412544033182144
+15.0,43.0,Al Hudaydah Governorate,1.0
+15.0,43.1,Al Hudaydah Governorate,1.0
+15.0,43.2,Al Hudaydah Governorate,1.0
+15.0,43.3,Al Hudaydah Governorate,1.0
+15.0,43.4,Al Hudaydah Governorate,1.0
+15.0,43.5,Sanʿaʾ Governorate,0.10413371727777286
+15.0,43.5,Al Hudaydah Governorate,0.8955652516685497
+15.0,43.5,Al Mahwit Governorate,0.00030103105367749225
+15.0,43.6,Sanʿaʾ Governorate,0.4877638198853112
+15.0,43.6,Al Hudaydah Governorate,0.5122361801146886
+15.0,43.7,Sanʿaʾ Governorate,0.973574488116408
+15.0,43.7,Al Hudaydah Governorate,0.026425511883592153
+15.0,43.8,Sanʿaʾ Governorate,1.0
+15.0,43.9,Sanʿaʾ Governorate,1.0
+15.0,44.0,Sanʿaʾ Governorate,0.8575597867304645
+15.0,44.0,Dhamar Governorate,0.14244021326953568
+15.0,44.1,Sanʿaʾ Governorate,0.4978214364907985
+15.0,44.1,Dhamar Governorate,0.5021785635092015
+15.0,44.2,Sanʿaʾ Governorate,0.8057772302635758
+15.0,44.2,Dhamar Governorate,0.19422276973642416
+15.0,44.3,Sanʿaʾ Governorate,0.9937743981254411
+15.0,44.3,Dhamar Governorate,0.006225601874558937
+15.0,44.4,Sanʿaʾ Governorate,0.886534745938296
+15.0,44.4,Dhamar Governorate,0.11346525406170391
+15.0,44.5,Sanʿaʾ Governorate,0.9239165137922042
+15.0,44.5,Dhamar Governorate,0.07608348620779595
+15.0,44.6,Sanʿaʾ Governorate,0.4933190301317401
+15.0,44.6,Dhamar Governorate,0.5066809698682598
+15.0,44.7,Sanʿaʾ Governorate,0.6543434815690992
+15.0,44.7,Dhamar Governorate,0.34565651843090095
+15.0,44.8,Sanʿaʾ Governorate,1.0
+15.0,44.9,Sanʿaʾ Governorate,0.9942983277927789
+15.0,44.9,Ma'rib Governorate,0.005701672207221016
+15.0,45.0,Sanʿaʾ Governorate,0.23350203824498972
+15.0,45.0,Ma'rib Governorate,0.7664979617550104
+15.0,45.1,Ma'rib Governorate,1.0
+15.0,45.2,Ma'rib Governorate,1.0
+15.0,45.3,Ma'rib Governorate,1.0
+15.0,45.4,Ma'rib Governorate,1.0
+15.0,45.5,Shabwah Governorate,0.158167009948671
+15.0,45.5,Ma'rib Governorate,0.8418329900513289
+15.0,45.6,Shabwah Governorate,0.9871728962055072
+15.0,45.6,Ma'rib Governorate,0.012827103794492669
+15.0,45.7,Shabwah Governorate,1.0
+15.0,45.8,Shabwah Governorate,1.0
+15.0,45.9,Shabwah Governorate,1.0
+15.0,46.0,Shabwah Governorate,1.0
+15.0,46.1,Shabwah Governorate,1.0
+15.0,46.2,Shabwah Governorate,1.0
+15.0,46.3,Shabwah Governorate,1.0
+15.0,46.4,Shabwah Governorate,1.0
+15.0,46.5,Shabwah Governorate,1.0
+15.0,46.6,Shabwah Governorate,1.0
+15.0,46.7,Shabwah Governorate,1.0
+15.0,46.8,Shabwah Governorate,1.0
+15.0,46.9,Shabwah Governorate,1.0
+15.0,47.0,Shabwah Governorate,1.0
+15.0,47.1,Shabwah Governorate,1.0
+15.0,47.2,Shabwah Governorate,1.0
+15.0,47.3,Shabwah Governorate,1.0
+15.0,47.4,Shabwah Governorate,1.0
+15.0,47.5,Shabwah Governorate,1.0
+15.0,47.6,Shabwah Governorate,0.9324742483536084
+15.0,47.6,Hadhramaut,0.0675257516463916
+15.0,47.7,Shabwah Governorate,0.03894160656145665
+15.0,47.7,Hadhramaut,0.9610583934385434
+15.0,47.8,Hadhramaut,1.0
+15.0,47.9,Hadhramaut,1.0
+15.0,48.0,Hadhramaut,1.0
+15.0,48.1,Hadhramaut,1.0
+15.0,48.2,Hadhramaut,1.0
+15.0,48.3,Hadhramaut,1.0
+15.0,48.4,Hadhramaut,1.0
+15.0,48.5,Hadhramaut,1.0
+15.0,48.6,Hadhramaut,1.0
+15.0,48.7,Hadhramaut,1.0
+15.0,48.8,Hadhramaut,1.0
+15.0,48.9,Hadhramaut,1.0
+15.0,49.0,Hadhramaut,1.0
+15.0,49.1,Hadhramaut,1.0
+15.0,49.2,Hadhramaut,1.0
+15.0,49.3,Hadhramaut,1.0
+15.0,49.4,Hadhramaut,1.0
+15.0,49.5,Hadhramaut,1.0
+15.0,49.6,Hadhramaut,1.0
+15.0,49.7,Hadhramaut,1.0
+15.0,49.8,Hadhramaut,1.0
+15.0,49.9,Hadhramaut,1.0
+15.0,50.0,Hadhramaut,1.0
+15.0,50.1,Hadhramaut,1.0
+15.0,50.2,Hadhramaut,1.0
+15.0,50.3,Hadhramaut,1.0
+15.0,50.4,Hadhramaut,0.6922014291263289
+15.1,42.9,Al Hudaydah Governorate,0.8482592285827444
+15.1,43.0,Al Hudaydah Governorate,1.0
+15.1,43.1,Al Hudaydah Governorate,1.0
+15.1,43.2,Al Hudaydah Governorate,1.0
+15.1,43.3,Al Hudaydah Governorate,1.0
+15.1,43.4,Al Hudaydah Governorate,0.8921447299282161
+15.1,43.4,Al Mahwit Governorate,0.10785527007178386
+15.1,43.5,Sanʿaʾ Governorate,0.13050281828930135
+15.1,43.5,Al Hudaydah Governorate,0.08209413556962612
+15.1,43.5,Al Mahwit Governorate,0.7874030461410725
+15.1,43.6,Sanʿaʾ Governorate,0.9301577896836439
+15.1,43.6,Al Mahwit Governorate,0.06984221031635597
+15.1,43.7,Sanʿaʾ Governorate,1.0
+15.1,43.8,Sanʿaʾ Governorate,1.0
+15.1,43.9,Sanʿaʾ Governorate,1.0
+15.1,44.0,Sanʿaʾ Governorate,1.0
+15.1,44.1,Sanʿaʾ Governorate,1.0
+15.1,44.2,Sanʿaʾ Governorate,1.0
+15.1,44.3,Sanʿaʾ Governorate,1.0
+15.1,44.4,Sanʿaʾ Governorate,1.0
+15.1,44.5,Sanʿaʾ Governorate,1.0
+15.1,44.6,Sanʿaʾ Governorate,1.0
+15.1,44.7,Sanʿaʾ Governorate,1.0
+15.1,44.8,Sanʿaʾ Governorate,1.0
+15.1,44.9,Sanʿaʾ Governorate,1.0
+15.1,45.0,Sanʿaʾ Governorate,0.9206603815581584
+15.1,45.0,Ma'rib Governorate,0.07933961844184169
+15.1,45.1,Sanʿaʾ Governorate,0.14474200226744546
+15.1,45.1,Ma'rib Governorate,0.8552579977325546
+15.1,45.2,Ma'rib Governorate,1.0
+15.1,45.3,Ma'rib Governorate,1.0
+15.1,45.4,Ma'rib Governorate,1.0
+15.1,45.5,Ma'rib Governorate,1.0
+15.1,45.6,Shabwah Governorate,0.5199670075081175
+15.1,45.6,Ma'rib Governorate,0.4800329924918826
+15.1,45.7,Shabwah Governorate,1.0
+15.1,45.8,Shabwah Governorate,1.0
+15.1,45.9,Shabwah Governorate,1.0
+15.1,46.0,Shabwah Governorate,1.0
+15.1,46.1,Shabwah Governorate,1.0
+15.1,46.2,Shabwah Governorate,1.0
+15.1,46.3,Shabwah Governorate,1.0
+15.1,46.4,Shabwah Governorate,1.0
+15.1,46.5,Shabwah Governorate,1.0
+15.1,46.6,Shabwah Governorate,1.0
+15.1,46.7,Shabwah Governorate,1.0
+15.1,46.8,Shabwah Governorate,1.0
+15.1,46.9,Shabwah Governorate,1.0
+15.1,47.0,Shabwah Governorate,1.0
+15.1,47.1,Shabwah Governorate,1.0
+15.1,47.2,Shabwah Governorate,1.0
+15.1,47.3,Shabwah Governorate,1.0
+15.1,47.4,Shabwah Governorate,1.0
+15.1,47.5,Shabwah Governorate,1.0
+15.1,47.6,Shabwah Governorate,0.6742135609741082
+15.1,47.6,Hadhramaut,0.3257864390258917
+15.1,47.7,Shabwah Governorate,0.036981160283723384
+15.1,47.7,Hadhramaut,0.9630188397162768
+15.1,47.8,Hadhramaut,1.0
+15.1,47.9,Hadhramaut,1.0
+15.1,48.0,Hadhramaut,1.0
+15.1,48.1,Hadhramaut,1.0
+15.1,48.2,Hadhramaut,1.0
+15.1,48.3,Hadhramaut,1.0
+15.1,48.4,Hadhramaut,1.0
+15.1,48.5,Hadhramaut,1.0
+15.1,48.6,Hadhramaut,1.0
+15.1,48.7,Hadhramaut,1.0
+15.1,48.8,Hadhramaut,1.0
+15.1,48.9,Hadhramaut,1.0
+15.1,49.0,Hadhramaut,1.0
+15.1,49.1,Hadhramaut,1.0
+15.1,49.2,Hadhramaut,1.0
+15.1,49.3,Hadhramaut,1.0
+15.1,49.4,Hadhramaut,1.0
+15.1,49.5,Hadhramaut,1.0
+15.1,49.6,Hadhramaut,1.0
+15.1,49.7,Hadhramaut,1.0
+15.1,49.8,Hadhramaut,1.0
+15.1,49.9,Hadhramaut,1.0
+15.1,50.0,Hadhramaut,1.0
+15.1,50.1,Hadhramaut,1.0
+15.1,50.2,Hadhramaut,1.0
+15.1,50.3,Hadhramaut,1.0
+15.1,50.4,Hadhramaut,1.0
+15.1,50.5,Hadhramaut,1.0
+15.1,50.6,Hadhramaut,0.9569622148731874
+15.2,42.6,Al Hudaydah Governorate,0.22710921392965322
+15.2,42.7,Al Hudaydah Governorate,0.4093287189265067
+15.2,42.8,Al Hudaydah Governorate,0.6771063401680091
+15.2,42.9,Al Hudaydah Governorate,1.0
+15.2,43.0,Al Hudaydah Governorate,1.0
+15.2,43.1,Al Hudaydah Governorate,1.0
+15.2,43.2,Al Hudaydah Governorate,1.0
+15.2,43.3,Al Hudaydah Governorate,0.9080908400969256
+15.2,43.3,Al Mahwit Governorate,0.09190915990307434
+15.2,43.4,Al Hudaydah Governorate,0.25877929520820064
+15.2,43.4,Al Mahwit Governorate,0.7412207047917992
+15.2,43.5,Sanʿaʾ Governorate,0.027547192138382196
+15.2,43.5,Al Mahwit Governorate,0.9724528078616178
+15.2,43.6,Sanʿaʾ Governorate,0.8370370382617468
+15.2,43.6,Al Mahwit Governorate,0.16296296173825328
+15.2,43.7,Sanʿaʾ Governorate,1.0
+15.2,43.8,Sanʿaʾ Governorate,1.0
+15.2,43.9,Sanʿaʾ Governorate,1.0
+15.2,44.0,Sanʿaʾ Governorate,1.0
+15.2,44.1,Sanʿaʾ Governorate,1.0
+15.2,44.2,Sanʿaʾ,0.07534244397395083
+15.2,44.2,Sanʿaʾ Governorate,0.9246575560260493
+15.2,44.3,Sanʿaʾ,0.036186007152873095
+15.2,44.3,Sanʿaʾ Governorate,0.9638139928471268
+15.2,44.4,Sanʿaʾ Governorate,1.0
+15.2,44.5,Sanʿaʾ Governorate,1.0
+15.2,44.6,Sanʿaʾ Governorate,1.0
+15.2,44.7,Sanʿaʾ Governorate,1.0
+15.2,44.8,Sanʿaʾ Governorate,1.0
+15.2,44.9,Sanʿaʾ Governorate,1.0
+15.2,45.0,Sanʿaʾ Governorate,1.0
+15.2,45.1,Sanʿaʾ Governorate,0.4363705182035227
+15.2,45.1,Ma'rib Governorate,0.5636294817964774
+15.2,45.2,Ma'rib Governorate,1.0
+15.2,45.3,Ma'rib Governorate,1.0
+15.2,45.4,Ma'rib Governorate,1.0
+15.2,45.5,Ma'rib Governorate,1.0
+15.2,45.6,Shabwah Governorate,0.00015938339495113855
+15.2,45.6,Ma'rib Governorate,0.9998406166050489
+15.2,45.7,Shabwah Governorate,0.43311155083045955
+15.2,45.7,Ma'rib Governorate,0.5668884491695406
+15.2,45.8,Shabwah Governorate,0.9702956981453082
+15.2,45.8,Ma'rib Governorate,0.02970430185469174
+15.2,45.9,Shabwah Governorate,1.0
+15.2,46.0,Shabwah Governorate,1.0
+15.2,46.1,Shabwah Governorate,1.0
+15.2,46.2,Shabwah Governorate,1.0
+15.2,46.3,Shabwah Governorate,1.0
+15.2,46.4,Shabwah Governorate,1.0
+15.2,46.5,Shabwah Governorate,1.0
+15.2,46.6,Shabwah Governorate,1.0
+15.2,46.7,Shabwah Governorate,1.0
+15.2,46.8,Shabwah Governorate,1.0
+15.2,46.9,Shabwah Governorate,1.0
+15.2,47.0,Shabwah Governorate,1.0
+15.2,47.1,Shabwah Governorate,1.0
+15.2,47.2,Shabwah Governorate,1.0
+15.2,47.3,Shabwah Governorate,1.0
+15.2,47.4,Shabwah Governorate,1.0
+15.2,47.5,Shabwah Governorate,1.0
+15.2,47.6,Shabwah Governorate,0.4271426052699644
+15.2,47.6,Hadhramaut,0.5728573947300357
+15.2,47.7,Hadhramaut,1.0
+15.2,47.8,Hadhramaut,1.0
+15.2,47.9,Hadhramaut,1.0
+15.2,48.0,Hadhramaut,1.0
+15.2,48.1,Hadhramaut,1.0
+15.2,48.2,Hadhramaut,1.0
+15.2,48.3,Hadhramaut,1.0
+15.2,48.4,Hadhramaut,1.0
+15.2,48.5,Hadhramaut,1.0
+15.2,48.6,Hadhramaut,1.0
+15.2,48.7,Hadhramaut,1.0
+15.2,48.8,Hadhramaut,1.0
+15.2,48.9,Hadhramaut,1.0
+15.2,49.0,Hadhramaut,1.0
+15.2,49.1,Hadhramaut,1.0
+15.2,49.2,Hadhramaut,1.0
+15.2,49.3,Hadhramaut,1.0
+15.2,49.4,Hadhramaut,1.0
+15.2,49.5,Hadhramaut,1.0
+15.2,49.6,Hadhramaut,1.0
+15.2,49.7,Hadhramaut,1.0
+15.2,49.8,Hadhramaut,1.0
+15.2,49.9,Hadhramaut,1.0
+15.2,50.0,Hadhramaut,1.0
+15.2,50.1,Hadhramaut,1.0
+15.2,50.2,Hadhramaut,1.0
+15.2,50.3,Hadhramaut,1.0
+15.2,50.4,Hadhramaut,1.0
+15.2,50.5,Hadhramaut,1.0
+15.2,50.6,Hadhramaut,1.0
+15.2,50.7,Hadhramaut,0.7665839646514573
+15.2,50.7,Al Mahrah Governorate,0.23341603534854277
+15.2,50.8,Al Mahrah Governorate,1.0
+15.2,50.9,Al Mahrah Governorate,1.0
+15.2,51.0,Al Mahrah Governorate,0.9983815409062298
+15.2,51.1,Al Mahrah Governorate,0.8715895411252232
+15.2,51.2,Al Mahrah Governorate,0.614453132036016
+15.3,42.9,Al Hudaydah Governorate,1.0
+15.3,43.0,Al Hudaydah Governorate,1.0
+15.3,43.1,Al Hudaydah Governorate,1.0
+15.3,43.2,Al Hudaydah Governorate,0.983445036581439
+15.3,43.2,Al Mahwit Governorate,0.01655496341856094
+15.3,43.3,Al Hudaydah Governorate,0.18295358949906013
+15.3,43.3,Al Mahwit Governorate,0.81704641050094
+15.3,43.4,Al Mahwit Governorate,1.0
+15.3,43.5,Al Mahwit Governorate,1.0
+15.3,43.6,Sanʿaʾ Governorate,0.014557751783651181
+15.3,43.6,Al Mahwit Governorate,0.9854422482163486
+15.3,43.7,Sanʿaʾ Governorate,0.380724130581974
+15.3,43.7,Al Mahwit Governorate,0.619275869418026
+15.3,43.8,Sanʿaʾ Governorate,0.9165492028310196
+15.3,43.8,Al Mahwit Governorate,0.08345079716898023
+15.3,43.9,Sanʿaʾ Governorate,1.0
+15.3,44.0,Sanʿaʾ Governorate,1.0
+15.3,44.1,Sanʿaʾ,0.027254456069188065
+15.3,44.1,Sanʿaʾ Governorate,0.9727455439308119
+15.3,44.2,Sanʿaʾ,0.8739178917870328
+15.3,44.2,Sanʿaʾ Governorate,0.12608210821296711
+15.3,44.3,Sanʿaʾ,0.2785612191275723
+15.3,44.3,Sanʿaʾ Governorate,0.7214387808724275
+15.3,44.4,Sanʿaʾ Governorate,1.0
+15.3,44.5,Sanʿaʾ Governorate,1.0
+15.3,44.6,Sanʿaʾ Governorate,1.0
+15.3,44.7,Sanʿaʾ Governorate,0.8631767542509284
+15.3,44.7,Ma'rib Governorate,0.13682324574907176
+15.3,44.8,Sanʿaʾ Governorate,0.8722921095043117
+15.3,44.8,Ma'rib Governorate,0.1277078904956883
+15.3,44.9,Sanʿaʾ Governorate,1.0
+15.3,45.0,Sanʿaʾ Governorate,0.8360009705525003
+15.3,45.0,Ma'rib Governorate,0.1639990294474998
+15.3,45.1,Sanʿaʾ Governorate,0.2747436897321086
+15.3,45.1,Ma'rib Governorate,0.7252563102678914
+15.3,45.2,Ma'rib Governorate,1.0
+15.3,45.3,Ma'rib Governorate,1.0
+15.3,45.4,Ma'rib Governorate,1.0
+15.3,45.5,Ma'rib Governorate,1.0
+15.3,45.6,Ma'rib Governorate,1.0
+15.3,45.7,Ma'rib Governorate,1.0
+15.3,45.8,Shabwah Governorate,0.1677786338768818
+15.3,45.8,Ma'rib Governorate,0.8322213661231183
+15.3,45.9,Shabwah Governorate,0.7978626795343041
+15.3,45.9,Ma'rib Governorate,0.20213732046569582
+15.3,46.0,Shabwah Governorate,1.0
+15.3,46.1,Shabwah Governorate,1.0
+15.3,46.2,Shabwah Governorate,1.0
+15.3,46.3,Shabwah Governorate,1.0
+15.3,46.4,Shabwah Governorate,1.0
+15.3,46.5,Shabwah Governorate,1.0
+15.3,46.6,Shabwah Governorate,1.0
+15.3,46.7,Shabwah Governorate,1.0
+15.3,46.8,Shabwah Governorate,1.0
+15.3,46.9,Shabwah Governorate,1.0
+15.3,47.0,Shabwah Governorate,1.0
+15.3,47.1,Shabwah Governorate,1.0
+15.3,47.2,Shabwah Governorate,1.0
+15.3,47.3,Shabwah Governorate,1.0
+15.3,47.4,Shabwah Governorate,1.0
+15.3,47.5,Shabwah Governorate,1.0
+15.3,47.6,Shabwah Governorate,0.6166574269985109
+15.3,47.6,Hadhramaut,0.383342573001489
+15.3,47.7,Hadhramaut,1.0
+15.3,47.8,Hadhramaut,1.0
+15.3,47.9,Hadhramaut,1.0
+15.3,48.0,Hadhramaut,1.0
+15.3,48.1,Hadhramaut,1.0
+15.3,48.2,Hadhramaut,1.0
+15.3,48.3,Hadhramaut,1.0
+15.3,48.4,Hadhramaut,1.0
+15.3,48.5,Hadhramaut,1.0
+15.3,48.6,Hadhramaut,1.0
+15.3,48.7,Hadhramaut,1.0
+15.3,48.8,Hadhramaut,1.0
+15.3,48.9,Hadhramaut,1.0
+15.3,49.0,Hadhramaut,1.0
+15.3,49.1,Hadhramaut,1.0
+15.3,49.2,Hadhramaut,1.0
+15.3,49.3,Hadhramaut,1.0
+15.3,49.4,Hadhramaut,1.0
+15.3,49.5,Hadhramaut,1.0
+15.3,49.6,Hadhramaut,1.0
+15.3,49.7,Hadhramaut,1.0
+15.3,49.8,Hadhramaut,1.0
+15.3,49.9,Hadhramaut,1.0
+15.3,50.0,Hadhramaut,1.0
+15.3,50.1,Hadhramaut,1.0
+15.3,50.2,Hadhramaut,1.0
+15.3,50.3,Hadhramaut,1.0
+15.3,50.4,Hadhramaut,1.0
+15.3,50.5,Hadhramaut,1.0
+15.3,50.6,Hadhramaut,0.9209593428808448
+15.3,50.6,Al Mahrah Governorate,0.07904065711915524
+15.3,50.7,Hadhramaut,0.20748801978372072
+15.3,50.7,Al Mahrah Governorate,0.7925119802162792
+15.3,50.8,Al Mahrah Governorate,1.0
+15.3,50.9,Al Mahrah Governorate,1.0
+15.3,51.0,Al Mahrah Governorate,1.0
+15.3,51.1,Al Mahrah Governorate,1.0
+15.3,51.2,Al Mahrah Governorate,1.0
+15.3,51.3,Al Mahrah Governorate,1.0
+15.3,51.4,Al Mahrah Governorate,0.9112348314845249
+15.4,42.8,Al Hudaydah Governorate,0.7001640034000415
+15.4,42.9,Al Hudaydah Governorate,1.0
+15.4,43.0,Al Hudaydah Governorate,1.0
+15.4,43.1,Al Hudaydah Governorate,1.0
+15.4,43.2,Al Hudaydah Governorate,0.9962574524641493
+15.4,43.2,Al Mahwit Governorate,0.0037425475358506665
+15.4,43.3,Al Hudaydah Governorate,0.038475302889300664
+15.4,43.3,Al Mahwit Governorate,0.9615246971106994
+15.4,43.4,Al Mahwit Governorate,1.0
+15.4,43.5,Al Mahwit Governorate,1.0
+15.4,43.6,Al Mahwit Governorate,1.0
+15.4,43.7,Al Mahwit Governorate,1.0
+15.4,43.8,Sanʿaʾ Governorate,0.09622754387914992
+15.4,43.8,Al Mahwit Governorate,0.90377245612085
+15.4,43.9,Sanʿaʾ Governorate,0.699051255778188
+15.4,43.9,Al Mahwit Governorate,0.3009487442218119
+15.4,44.0,Sanʿaʾ Governorate,1.0
+15.4,44.1,Sanʿaʾ,0.196951669329538
+15.4,44.1,Sanʿaʾ Governorate,0.8030483306704621
+15.4,44.2,Sanʿaʾ,1.0
+15.4,44.3,Sanʿaʾ,0.08781846324270295
+15.4,44.3,Sanʿaʾ Governorate,0.9121815367572971
+15.4,44.4,Sanʿaʾ Governorate,1.0
+15.4,44.5,Sanʿaʾ Governorate,0.9039063512724688
+15.4,44.5,Ma'rib Governorate,0.09609364872753141
+15.4,44.6,Sanʿaʾ Governorate,0.6146249002198908
+15.4,44.6,Ma'rib Governorate,0.38537509978010914
+15.4,44.7,Sanʿaʾ Governorate,0.3605285282547901
+15.4,44.7,Ma'rib Governorate,0.6394714717452099
+15.4,44.8,Sanʿaʾ Governorate,0.2743593085245379
+15.4,44.8,Ma'rib Governorate,0.7256406914754621
+15.4,44.9,Sanʿaʾ Governorate,0.307402253988303
+15.4,44.9,Ma'rib Governorate,0.692597746011697
+15.4,45.0,Sanʿaʾ Governorate,0.005045025201494852
+15.4,45.0,Ma'rib Governorate,0.9949549747985051
+15.4,45.1,Ma'rib Governorate,1.0
+15.4,45.2,Ma'rib Governorate,1.0
+15.4,45.3,Ma'rib Governorate,1.0
+15.4,45.4,Ma'rib Governorate,1.0
+15.4,45.5,Ma'rib Governorate,1.0
+15.4,45.6,Ma'rib Governorate,1.0
+15.4,45.7,Ma'rib Governorate,1.0
+15.4,45.8,Ma'rib Governorate,1.0
+15.4,45.9,Shabwah Governorate,0.017475102749468646
+15.4,45.9,Ma'rib Governorate,0.9825248972505313
+15.4,46.0,Shabwah Governorate,0.492280575773659
+15.4,46.0,Ma'rib Governorate,0.5077194242263409
+15.4,46.1,Shabwah Governorate,0.9788327659434937
+15.4,46.1,Ma'rib Governorate,0.021167234056506373
+15.4,46.2,Shabwah Governorate,1.0
+15.4,46.3,Shabwah Governorate,1.0
+15.4,46.4,Shabwah Governorate,1.0
+15.4,46.5,Shabwah Governorate,1.0
+15.4,46.6,Shabwah Governorate,1.0
+15.4,46.7,Shabwah Governorate,1.0
+15.4,46.8,Shabwah Governorate,1.0
+15.4,46.9,Shabwah Governorate,1.0
+15.4,47.0,Shabwah Governorate,1.0
+15.4,47.1,Shabwah Governorate,1.0
+15.4,47.2,Shabwah Governorate,1.0
+15.4,47.3,Shabwah Governorate,1.0
+15.4,47.4,Shabwah Governorate,1.0
+15.4,47.5,Shabwah Governorate,1.0
+15.4,47.6,Shabwah Governorate,0.8974830614591474
+15.4,47.6,Hadhramaut,0.10251693854085255
+15.4,47.7,Shabwah Governorate,0.04246257191437123
+15.4,47.7,Hadhramaut,0.9575374280856288
+15.4,47.8,Hadhramaut,1.0
+15.4,47.9,Hadhramaut,1.0
+15.4,48.0,Hadhramaut,1.0
+15.4,48.1,Hadhramaut,1.0
+15.4,48.2,Hadhramaut,1.0
+15.4,48.3,Hadhramaut,1.0
+15.4,48.4,Hadhramaut,1.0
+15.4,48.5,Hadhramaut,1.0
+15.4,48.6,Hadhramaut,1.0
+15.4,48.7,Hadhramaut,1.0
+15.4,48.8,Hadhramaut,1.0
+15.4,48.9,Hadhramaut,1.0
+15.4,49.0,Hadhramaut,1.0
+15.4,49.1,Hadhramaut,1.0
+15.4,49.2,Hadhramaut,1.0
+15.4,49.3,Hadhramaut,1.0
+15.4,49.4,Hadhramaut,1.0
+15.4,49.5,Hadhramaut,1.0
+15.4,49.6,Hadhramaut,1.0
+15.4,49.7,Hadhramaut,1.0
+15.4,49.8,Hadhramaut,1.0
+15.4,49.9,Hadhramaut,1.0
+15.4,50.0,Hadhramaut,1.0
+15.4,50.1,Hadhramaut,1.0
+15.4,50.2,Hadhramaut,1.0
+15.4,50.3,Hadhramaut,0.9941874152198759
+15.4,50.3,Al Mahrah Governorate,0.005812584780124213
+15.4,50.4,Hadhramaut,0.7450262550122713
+15.4,50.4,Al Mahrah Governorate,0.2549737449877288
+15.4,50.5,Hadhramaut,0.3669811380352739
+15.4,50.5,Al Mahrah Governorate,0.633018861964726
+15.4,50.6,Hadhramaut,0.044788205844021704
+15.4,50.6,Al Mahrah Governorate,0.9552117941559782
+15.4,50.7,Al Mahrah Governorate,1.0
+15.4,50.8,Al Mahrah Governorate,1.0
+15.4,50.9,Al Mahrah Governorate,1.0
+15.4,51.0,Al Mahrah Governorate,1.0
+15.4,51.1,Al Mahrah Governorate,1.0
+15.4,51.2,Al Mahrah Governorate,1.0
+15.4,51.3,Al Mahrah Governorate,1.0
+15.4,51.4,Al Mahrah Governorate,1.0
+15.4,51.5,Al Mahrah Governorate,1.0
+15.4,51.6,Al Mahrah Governorate,0.9546556434519485
+15.5,42.8,Al Hudaydah Governorate,0.8975891831335839
+15.5,42.9,Al Hudaydah Governorate,1.0
+15.5,43.0,Al Hudaydah Governorate,1.0
+15.5,43.1,Al Hudaydah Governorate,1.0
+15.5,43.2,Al Hudaydah Governorate,0.8529751771016267
+15.5,43.2,Al Mahwit Governorate,0.04633985411256492
+15.5,43.2,Hajjah Governorate,0.10068496878580808
+15.5,43.3,Al Hudaydah Governorate,0.00045001735749493517
+15.5,43.3,Al Mahwit Governorate,0.7125871244992974
+15.5,43.3,Hajjah Governorate,0.28696285814320766
+15.5,43.4,Al Mahwit Governorate,0.8668950012103707
+15.5,43.4,Hajjah Governorate,0.13310499878962945
+15.5,43.5,Al Mahwit Governorate,0.9775436566102776
+15.5,43.5,Hajjah Governorate,0.022456343389722314
+15.5,43.6,Al Mahwit Governorate,0.8835165264931147
+15.5,43.6,Hajjah Governorate,0.09056210102976832
+15.5,43.6,'Amran Governorate,0.025921372477116664
+15.5,43.7,Al Mahwit Governorate,0.9175898665269828
+15.5,43.7,'Amran Governorate,0.08241013347301684
+15.5,43.8,Al Mahwit Governorate,0.9780252308311506
+15.5,43.8,'Amran Governorate,0.021974769168849283
+15.5,43.9,Sanʿaʾ Governorate,0.4329230573951783
+15.5,43.9,Al Mahwit Governorate,0.4907005788542017
+15.5,43.9,'Amran Governorate,0.07637636375062003
+15.5,44.0,Sanʿaʾ Governorate,1.0
+15.5,44.1,Sanʿaʾ,0.05418914645765059
+15.5,44.1,Sanʿaʾ Governorate,0.9458108535423493
+15.5,44.2,Sanʿaʾ,0.6735603441120416
+15.5,44.2,Sanʿaʾ Governorate,0.32643965588795854
+15.5,44.3,Sanʿaʾ,0.4744309913435518
+15.5,44.3,Sanʿaʾ Governorate,0.5255690086564481
+15.5,44.4,Sanʿaʾ,0.04396673660552456
+15.5,44.4,Sanʿaʾ Governorate,0.9560332633944756
+15.5,44.5,Sanʿaʾ Governorate,0.9255834733707952
+15.5,44.5,Ma'rib Governorate,0.07441652662920498
+15.5,44.6,Sanʿaʾ Governorate,0.6222420343242885
+15.5,44.6,Ma'rib Governorate,0.3777579656757115
+15.5,44.7,Sanʿaʾ Governorate,0.13975515365568852
+15.5,44.7,Ma'rib Governorate,0.8602448463443115
+15.5,44.8,Ma'rib Governorate,1.0
+15.5,44.9,Ma'rib Governorate,1.0
+15.5,45.0,Ma'rib Governorate,1.0
+15.5,45.1,Ma'rib Governorate,1.0
+15.5,45.2,Ma'rib Governorate,1.0
+15.5,45.3,Ma'rib Governorate,1.0
+15.5,45.4,Ma'rib Governorate,1.0
+15.5,45.5,Ma'rib Governorate,1.0
+15.5,45.6,Ma'rib Governorate,1.0
+15.5,45.7,Ma'rib Governorate,1.0
+15.5,45.8,Ma'rib Governorate,1.0
+15.5,45.9,Ma'rib Governorate,1.0
+15.5,46.0,Ma'rib Governorate,1.0
+15.5,46.1,Shabwah Governorate,0.1902629592928952
+15.5,46.1,Ma'rib Governorate,0.8097370407071048
+15.5,46.2,Shabwah Governorate,0.8206056156084395
+15.5,46.2,Ma'rib Governorate,0.17939438439156064
+15.5,46.3,Shabwah Governorate,1.0
+15.5,46.4,Shabwah Governorate,1.0
+15.5,46.5,Shabwah Governorate,1.0
+15.5,46.6,Shabwah Governorate,1.0
+15.5,46.7,Shabwah Governorate,1.0
+15.5,46.8,Shabwah Governorate,1.0
+15.5,46.9,Shabwah Governorate,1.0
+15.5,47.0,Shabwah Governorate,1.0
+15.5,47.1,Shabwah Governorate,1.0
+15.5,47.2,Shabwah Governorate,1.0
+15.5,47.3,Shabwah Governorate,1.0
+15.5,47.4,Shabwah Governorate,1.0
+15.5,47.5,Shabwah Governorate,1.0
+15.5,47.6,Shabwah Governorate,1.0
+15.5,47.7,Shabwah Governorate,0.6942187146046006
+15.5,47.7,Hadhramaut,0.3057812853953994
+15.5,47.8,Shabwah Governorate,0.011182440332077302
+15.5,47.8,Hadhramaut,0.9888175596679227
+15.5,47.9,Hadhramaut,1.0
+15.5,48.0,Hadhramaut,1.0
+15.5,48.1,Hadhramaut,1.0
+15.5,48.2,Hadhramaut,1.0
+15.5,48.3,Hadhramaut,1.0
+15.5,48.4,Hadhramaut,1.0
+15.5,48.5,Hadhramaut,1.0
+15.5,48.6,Hadhramaut,1.0
+15.5,48.7,Hadhramaut,1.0
+15.5,48.8,Hadhramaut,1.0
+15.5,48.9,Hadhramaut,1.0
+15.5,49.0,Hadhramaut,1.0
+15.5,49.1,Hadhramaut,1.0
+15.5,49.2,Hadhramaut,1.0
+15.5,49.3,Hadhramaut,1.0
+15.5,49.4,Hadhramaut,1.0
+15.5,49.5,Hadhramaut,1.0
+15.5,49.6,Hadhramaut,1.0
+15.5,49.7,Hadhramaut,1.0
+15.5,49.8,Hadhramaut,1.0
+15.5,49.9,Hadhramaut,1.0
+15.5,50.0,Hadhramaut,1.0
+15.5,50.1,Hadhramaut,1.0
+15.5,50.2,Hadhramaut,0.9979026810405045
+15.5,50.2,Al Mahrah Governorate,0.002097318959495516
+15.5,50.3,Hadhramaut,0.11163545100755844
+15.5,50.3,Al Mahrah Governorate,0.8883645489924414
+15.5,50.4,Al Mahrah Governorate,1.0
+15.5,50.5,Al Mahrah Governorate,1.0
+15.5,50.6,Al Mahrah Governorate,1.0
+15.5,50.7,Al Mahrah Governorate,1.0
+15.5,50.8,Al Mahrah Governorate,1.0
+15.5,50.9,Al Mahrah Governorate,1.0
+15.5,51.0,Al Mahrah Governorate,1.0
+15.5,51.1,Al Mahrah Governorate,1.0
+15.5,51.2,Al Mahrah Governorate,1.0
+15.5,51.3,Al Mahrah Governorate,1.0
+15.5,51.4,Al Mahrah Governorate,1.0
+15.5,51.5,Al Mahrah Governorate,1.0
+15.5,51.6,Al Mahrah Governorate,1.0
+15.5,51.7,Al Mahrah Governorate,1.0
+15.5,51.8,Al Mahrah Governorate,0.961358836852305
+15.6,42.8,Al Hudaydah Governorate,1.0
+15.6,42.9,Al Hudaydah Governorate,1.0
+15.6,43.0,Al Hudaydah Governorate,1.0
+15.6,43.1,Al Hudaydah Governorate,1.0
+15.6,43.2,Al Hudaydah Governorate,0.7564263754184113
+15.6,43.2,Hajjah Governorate,0.24357362458158868
+15.6,43.3,Hajjah Governorate,1.0
+15.6,43.4,Hajjah Governorate,1.0
+15.6,43.5,Al Mahwit Governorate,0.004849628555683857
+15.6,43.5,Hajjah Governorate,0.9951503714443162
+15.6,43.6,Hajjah Governorate,0.9544583797029589
+15.6,43.6,'Amran Governorate,0.045541620297041
+15.6,43.7,Al Mahwit Governorate,0.003428034397455377
+15.6,43.7,Hajjah Governorate,0.03542243153457044
+15.6,43.7,'Amran Governorate,0.9611495340679742
+15.6,43.8,Al Mahwit Governorate,0.08024727051372162
+15.6,43.8,'Amran Governorate,0.9197527294862783
+15.6,43.9,Sanʿaʾ Governorate,0.1450338273085451
+15.6,43.9,'Amran Governorate,0.8549661726914548
+15.6,44.0,Sanʿaʾ Governorate,0.21182221820257005
+15.6,44.0,'Amran Governorate,0.7881777817974298
+15.6,44.1,Sanʿaʾ Governorate,0.8748629109057272
+15.6,44.1,'Amran Governorate,0.1251370890942726
+15.6,44.2,Sanʿaʾ,0.05021936639911955
+15.6,44.2,Sanʿaʾ Governorate,0.9497806336008805
+15.6,44.3,Sanʿaʾ,0.49508776943761096
+15.6,44.3,Sanʿaʾ Governorate,0.504912230562389
+15.6,44.4,Sanʿaʾ,0.13135966586439243
+15.6,44.4,Sanʿaʾ Governorate,0.8686403341356077
+15.6,44.5,Sanʿaʾ Governorate,1.0
+15.6,44.6,Sanʿaʾ Governorate,1.0
+15.6,44.7,Sanʿaʾ Governorate,0.974347560612986
+15.6,44.7,Ma'rib Governorate,0.025652439387013955
+15.6,44.8,Sanʿaʾ Governorate,0.3000123684135405
+15.6,44.8,Ma'rib Governorate,0.6999876315864597
+15.6,44.9,Ma'rib Governorate,1.0
+15.6,45.0,Ma'rib Governorate,1.0
+15.6,45.1,Ma'rib Governorate,1.0
+15.6,45.2,Ma'rib Governorate,1.0
+15.6,45.3,Ma'rib Governorate,1.0
+15.6,45.4,Ma'rib Governorate,1.0
+15.6,45.5,Ma'rib Governorate,1.0
+15.6,45.6,Ma'rib Governorate,1.0
+15.6,45.7,Ma'rib Governorate,1.0
+15.6,45.8,Ma'rib Governorate,1.0
+15.6,45.9,Ma'rib Governorate,1.0
+15.6,46.0,Ma'rib Governorate,1.0
+15.6,46.1,Ma'rib Governorate,1.0
+15.6,46.2,Shabwah Governorate,0.024967189062104534
+15.6,46.2,Ma'rib Governorate,0.9750328109378955
+15.6,46.3,Shabwah Governorate,0.46587023049414444
+15.6,46.3,Hadhramaut,0.0957792662236548
+15.6,46.3,Ma'rib Governorate,0.43835050328220077
+15.6,46.4,Shabwah Governorate,0.6472508873123268
+15.6,46.4,Hadhramaut,0.3527491126876733
+15.6,46.5,Shabwah Governorate,0.735384745092504
+15.6,46.5,Hadhramaut,0.26461525490749616
+15.6,46.6,Shabwah Governorate,0.8235041245079051
+15.6,46.6,Hadhramaut,0.17649587549209478
+15.6,46.7,Shabwah Governorate,0.9116174286643122
+15.6,46.7,Hadhramaut,0.08838257133568798
+15.6,46.8,Shabwah Governorate,0.9888486496638264
+15.6,46.8,Hadhramaut,0.011151350336173708
+15.6,46.9,Shabwah Governorate,1.0
+15.6,47.0,Shabwah Governorate,1.0
+15.6,47.1,Shabwah Governorate,1.0
+15.6,47.2,Shabwah Governorate,1.0
+15.6,47.3,Shabwah Governorate,1.0
+15.6,47.4,Shabwah Governorate,1.0
+15.6,47.5,Shabwah Governorate,1.0
+15.6,47.6,Shabwah Governorate,1.0
+15.6,47.7,Shabwah Governorate,1.0
+15.6,47.8,Shabwah Governorate,0.501085119869427
+15.6,47.8,Hadhramaut,0.498914880130573
+15.6,47.9,Hadhramaut,1.0
+15.6,48.0,Hadhramaut,1.0
+15.6,48.1,Hadhramaut,1.0
+15.6,48.2,Hadhramaut,1.0
+15.6,48.3,Hadhramaut,1.0
+15.6,48.4,Hadhramaut,1.0
+15.6,48.5,Hadhramaut,1.0
+15.6,48.6,Hadhramaut,1.0
+15.6,48.7,Hadhramaut,1.0
+15.6,48.8,Hadhramaut,1.0
+15.6,48.9,Hadhramaut,1.0
+15.6,49.0,Hadhramaut,1.0
+15.6,49.1,Hadhramaut,1.0
+15.6,49.2,Hadhramaut,1.0
+15.6,49.3,Hadhramaut,1.0
+15.6,49.4,Hadhramaut,1.0
+15.6,49.5,Hadhramaut,1.0
+15.6,49.6,Hadhramaut,1.0
+15.6,49.7,Hadhramaut,1.0
+15.6,49.8,Hadhramaut,1.0
+15.6,49.9,Hadhramaut,1.0
+15.6,50.0,Hadhramaut,1.0
+15.6,50.1,Hadhramaut,0.9625740017546309
+15.6,50.1,Al Mahrah Governorate,0.03742599824536916
+15.6,50.2,Hadhramaut,0.5257304729477397
+15.6,50.2,Al Mahrah Governorate,0.47426952705226044
+15.6,50.3,Hadhramaut,0.053717763421184096
+15.6,50.3,Al Mahrah Governorate,0.9462822365788159
+15.6,50.4,Al Mahrah Governorate,1.0
+15.6,50.5,Al Mahrah Governorate,1.0
+15.6,50.6,Al Mahrah Governorate,1.0
+15.6,50.7,Al Mahrah Governorate,1.0
+15.6,50.8,Al Mahrah Governorate,1.0
+15.6,50.9,Al Mahrah Governorate,1.0
+15.6,51.0,Al Mahrah Governorate,1.0
+15.6,51.1,Al Mahrah Governorate,1.0
+15.6,51.2,Al Mahrah Governorate,1.0
+15.6,51.3,Al Mahrah Governorate,1.0
+15.6,51.4,Al Mahrah Governorate,1.0
+15.6,51.5,Al Mahrah Governorate,1.0
+15.6,51.6,Al Mahrah Governorate,1.0
+15.6,51.7,Al Mahrah Governorate,1.0
+15.6,51.8,Al Mahrah Governorate,1.0
+15.6,51.9,Al Mahrah Governorate,1.0
+15.6,52.0,Al Mahrah Governorate,0.9692118392049902
+15.7,42.8,Al Hudaydah Governorate,1.0
+15.7,42.9,Al Hudaydah Governorate,1.0
+15.7,43.0,Al Hudaydah Governorate,1.0
+15.7,43.1,Al Hudaydah Governorate,1.0
+15.7,43.2,Al Hudaydah Governorate,0.7617011440165423
+15.7,43.2,Hajjah Governorate,0.23829885598345776
+15.7,43.3,Hajjah Governorate,1.0
+15.7,43.4,Hajjah Governorate,1.0
+15.7,43.5,Hajjah Governorate,1.0
+15.7,43.6,Hajjah Governorate,0.9999959362707542
+15.7,43.6,'Amran Governorate,4.063729245651412e-06
+15.7,43.7,Hajjah Governorate,0.7772736859398873
+15.7,43.7,'Amran Governorate,0.2227263140601128
+15.7,43.8,Hajjah Governorate,0.004502798407294359
+15.7,43.8,'Amran Governorate,0.9954972015927057
+15.7,43.9,'Amran Governorate,1.0
+15.7,44.0,'Amran Governorate,1.0
+15.7,44.1,Sanʿaʾ Governorate,0.47333397162855867
+15.7,44.1,'Amran Governorate,0.5266660283714414
+15.7,44.2,Sanʿaʾ Governorate,1.0
+15.7,44.3,Sanʿaʾ Governorate,1.0
+15.7,44.4,Sanʿaʾ Governorate,1.0
+15.7,44.5,Sanʿaʾ Governorate,1.0
+15.7,44.6,Sanʿaʾ Governorate,1.0
+15.7,44.7,Sanʿaʾ Governorate,0.4993078817116302
+15.7,44.7,Ma'rib Governorate,0.5006921182883699
+15.7,44.8,Ma'rib Governorate,1.0
+15.7,44.9,Ma'rib Governorate,1.0
+15.7,45.0,Ma'rib Governorate,1.0
+15.7,45.1,Ma'rib Governorate,1.0
+15.7,45.2,Ma'rib Governorate,1.0
+15.7,45.3,Ma'rib Governorate,1.0
+15.7,45.4,Ma'rib Governorate,1.0
+15.7,45.5,Ma'rib Governorate,1.0
+15.7,45.6,Ma'rib Governorate,1.0
+15.7,45.7,Ma'rib Governorate,1.0
+15.7,45.8,Ma'rib Governorate,1.0
+15.7,45.9,Ma'rib Governorate,1.0
+15.7,46.0,Ma'rib Governorate,1.0
+15.7,46.1,Ma'rib Governorate,1.0
+15.7,46.2,Ma'rib Governorate,1.0
+15.7,46.3,Hadhramaut,0.0009572024224810873
+15.7,46.3,Ma'rib Governorate,0.9990427975775189
+15.7,46.4,Hadhramaut,0.5867570974837248
+15.7,46.4,Ma'rib Governorate,0.4132429025162751
+15.7,46.5,Hadhramaut,1.0
+15.7,46.6,Hadhramaut,1.0
+15.7,46.7,Hadhramaut,1.0
+15.7,46.8,Shabwah Governorate,0.010880727856034254
+15.7,46.8,Hadhramaut,0.9891192721439658
+15.7,46.9,Shabwah Governorate,0.08786679281568995
+15.7,46.9,Hadhramaut,0.9121332071843101
+15.7,47.0,Shabwah Governorate,0.17598057428001312
+15.7,47.0,Hadhramaut,0.8240194257199869
+15.7,47.1,Shabwah Governorate,0.2533616860621415
+15.7,47.1,Hadhramaut,0.7466383139378585
+15.7,47.2,Shabwah Governorate,0.3217568151075085
+15.7,47.2,Hadhramaut,0.6782431848924916
+15.7,47.3,Shabwah Governorate,0.39014533122815626
+15.7,47.3,Hadhramaut,0.6098546687718438
+15.7,47.4,Shabwah Governorate,0.4585272256148623
+15.7,47.4,Hadhramaut,0.5414727743851376
+15.7,47.5,Shabwah Governorate,0.5269057706547879
+15.7,47.5,Hadhramaut,0.473094229345212
+15.7,47.6,Shabwah Governorate,0.5952806328485677
+15.7,47.6,Hadhramaut,0.40471936715143236
+15.7,47.7,Shabwah Governorate,0.6636504317486712
+15.7,47.7,Hadhramaut,0.33634956825132895
+15.7,47.8,Shabwah Governorate,0.6730942483299043
+15.7,47.8,Hadhramaut,0.32690575167009583
+15.7,47.9,Shabwah Governorate,0.03525632822111389
+15.7,47.9,Hadhramaut,0.9647436717788862
+15.7,48.0,Hadhramaut,1.0
+15.7,48.1,Hadhramaut,1.0
+15.7,48.2,Hadhramaut,1.0
+15.7,48.3,Hadhramaut,1.0
+15.7,48.4,Hadhramaut,1.0
+15.7,48.5,Hadhramaut,1.0
+15.7,48.6,Hadhramaut,1.0
+15.7,48.7,Hadhramaut,1.0
+15.7,48.8,Hadhramaut,1.0
+15.7,48.9,Hadhramaut,1.0
+15.7,49.0,Hadhramaut,1.0
+15.7,49.1,Hadhramaut,1.0
+15.7,49.2,Hadhramaut,1.0
+15.7,49.3,Hadhramaut,1.0
+15.7,49.4,Hadhramaut,1.0
+15.7,49.5,Hadhramaut,1.0
+15.7,49.6,Hadhramaut,1.0
+15.7,49.7,Hadhramaut,1.0
+15.7,49.8,Hadhramaut,1.0
+15.7,49.9,Hadhramaut,1.0
+15.7,50.0,Hadhramaut,1.0
+15.7,50.1,Hadhramaut,0.8442200891539481
+15.7,50.1,Al Mahrah Governorate,0.15577991084605203
+15.7,50.2,Al Mahrah Governorate,1.0
+15.7,50.3,Al Mahrah Governorate,1.0
+15.7,50.4,Al Mahrah Governorate,1.0
+15.7,50.5,Al Mahrah Governorate,1.0
+15.7,50.6,Al Mahrah Governorate,1.0
+15.7,50.7,Al Mahrah Governorate,1.0
+15.7,50.8,Al Mahrah Governorate,1.0
+15.7,50.9,Al Mahrah Governorate,1.0
+15.7,51.0,Al Mahrah Governorate,1.0
+15.7,51.1,Al Mahrah Governorate,1.0
+15.7,51.2,Al Mahrah Governorate,1.0
+15.7,51.3,Al Mahrah Governorate,1.0
+15.7,51.4,Al Mahrah Governorate,1.0
+15.7,51.5,Al Mahrah Governorate,1.0
+15.7,51.6,Al Mahrah Governorate,1.0
+15.7,51.7,Al Mahrah Governorate,1.0
+15.7,51.8,Al Mahrah Governorate,1.0
+15.7,51.9,Al Mahrah Governorate,1.0
+15.7,52.0,Al Mahrah Governorate,1.0
+15.7,52.1,Al Mahrah Governorate,1.0
+15.7,52.2,Al Mahrah Governorate,0.5388942775392717
+15.8,42.8,Al Hudaydah Governorate,0.846636161711187
+15.8,42.8,Hajjah Governorate,0.0028940622154826185
+15.8,42.9,Al Hudaydah Governorate,0.7041257052969022
+15.8,42.9,Hajjah Governorate,0.29587429470309784
+15.8,43.0,Al Hudaydah Governorate,0.6702052644126805
+15.8,43.0,Hajjah Governorate,0.32979473558731953
+15.8,43.1,Al Hudaydah Governorate,0.9219178025159033
+15.8,43.1,Hajjah Governorate,0.07808219748409667
+15.8,43.2,Al Hudaydah Governorate,0.9181082599311448
+15.8,43.2,Hajjah Governorate,0.0818917400688551
+15.8,43.3,Hajjah Governorate,1.0
+15.8,43.4,Hajjah Governorate,1.0
+15.8,43.5,Hajjah Governorate,1.0
+15.8,43.6,Hajjah Governorate,1.0
+15.8,43.7,Hajjah Governorate,0.6820050803600398
+15.8,43.7,'Amran Governorate,0.3179949196399601
+15.8,43.8,'Amran Governorate,1.0
+15.8,43.9,'Amran Governorate,1.0
+15.8,44.0,'Amran Governorate,1.0
+15.8,44.1,Sanʿaʾ Governorate,0.0532377875735192
+15.8,44.1,'Amran Governorate,0.9467622124264807
+15.8,44.2,Sanʿaʾ Governorate,0.8750328242704557
+15.8,44.2,'Amran Governorate,0.12496717572954441
+15.8,44.3,Sanʿaʾ Governorate,1.0
+15.8,44.4,Sanʿaʾ Governorate,1.0
+15.8,44.5,Sanʿaʾ Governorate,1.0
+15.8,44.6,Sanʿaʾ Governorate,1.0
+15.8,44.7,Sanʿaʾ Governorate,0.2838280837247705
+15.8,44.7,Ma'rib Governorate,0.7161719162752295
+15.8,44.8,Ma'rib Governorate,1.0
+15.8,44.9,Ma'rib Governorate,1.0
+15.8,45.0,Ma'rib Governorate,1.0
+15.8,45.1,Al Jawf Governorate,0.049216825730689986
+15.8,45.1,Ma'rib Governorate,0.95078317426931
+15.8,45.2,Al Jawf Governorate,0.5837064819157171
+15.8,45.2,Ma'rib Governorate,0.416293518084283
+15.8,45.3,Al Jawf Governorate,0.8408976510814047
+15.8,45.3,Ma'rib Governorate,0.15910234891859532
+15.8,45.4,Al Jawf Governorate,0.8679510305378669
+15.8,45.4,Ma'rib Governorate,0.13204896946213288
+15.8,45.5,Al Jawf Governorate,0.6897490278912896
+15.8,45.5,Ma'rib Governorate,0.3102509721087104
+15.8,45.6,Al Jawf Governorate,0.027395284341702582
+15.8,45.6,Ma'rib Governorate,0.9726047156582973
+15.8,45.7,Ma'rib Governorate,1.0
+15.8,45.8,Ma'rib Governorate,1.0
+15.8,45.9,Ma'rib Governorate,1.0
+15.8,46.0,Ma'rib Governorate,1.0
+15.8,46.1,Ma'rib Governorate,1.0
+15.8,46.2,Ma'rib Governorate,1.0
+15.8,46.3,Ma'rib Governorate,1.0
+15.8,46.4,Hadhramaut,0.009850697059426991
+15.8,46.4,Ma'rib Governorate,0.9901493029405729
+15.8,46.5,Hadhramaut,0.6698473259925051
+15.8,46.5,Ma'rib Governorate,0.33015267400749476
+15.8,46.6,Hadhramaut,1.0
+15.8,46.7,Hadhramaut,1.0
+15.8,46.8,Hadhramaut,1.0
+15.8,46.9,Hadhramaut,1.0
+15.8,47.0,Hadhramaut,1.0
+15.8,47.1,Hadhramaut,1.0
+15.8,47.2,Hadhramaut,1.0
+15.8,47.3,Hadhramaut,1.0
+15.8,47.4,Hadhramaut,1.0
+15.8,47.5,Hadhramaut,1.0
+15.8,47.6,Hadhramaut,1.0
+15.8,47.7,Hadhramaut,1.0
+15.8,47.8,Hadhramaut,1.0
+15.8,47.9,Hadhramaut,1.0
+15.8,48.0,Hadhramaut,1.0
+15.8,48.1,Hadhramaut,1.0
+15.8,48.2,Hadhramaut,1.0
+15.8,48.3,Hadhramaut,1.0
+15.8,48.4,Hadhramaut,1.0
+15.8,48.5,Hadhramaut,1.0
+15.8,48.6,Hadhramaut,1.0
+15.8,48.7,Hadhramaut,1.0
+15.8,48.8,Hadhramaut,1.0
+15.8,48.9,Hadhramaut,1.0
+15.8,49.0,Hadhramaut,1.0
+15.8,49.1,Hadhramaut,1.0
+15.8,49.2,Hadhramaut,1.0
+15.8,49.3,Hadhramaut,1.0
+15.8,49.4,Hadhramaut,1.0
+15.8,49.5,Hadhramaut,1.0
+15.8,49.6,Hadhramaut,1.0
+15.8,49.7,Hadhramaut,1.0
+15.8,49.8,Hadhramaut,1.0
+15.8,49.9,Hadhramaut,1.0
+15.8,50.0,Hadhramaut,1.0
+15.8,50.1,Hadhramaut,0.9681414905906067
+15.8,50.1,Al Mahrah Governorate,0.031858509409393304
+15.8,50.2,Hadhramaut,0.00012862102748650012
+15.8,50.2,Al Mahrah Governorate,0.9998713789725134
+15.8,50.3,Al Mahrah Governorate,1.0
+15.8,50.4,Al Mahrah Governorate,1.0
+15.8,50.5,Al Mahrah Governorate,1.0
+15.8,50.6,Al Mahrah Governorate,1.0
+15.8,50.7,Al Mahrah Governorate,1.0
+15.8,50.8,Al Mahrah Governorate,1.0
+15.8,50.9,Al Mahrah Governorate,1.0
+15.8,51.0,Al Mahrah Governorate,1.0
+15.8,51.1,Al Mahrah Governorate,1.0
+15.8,51.2,Al Mahrah Governorate,1.0
+15.8,51.3,Al Mahrah Governorate,1.0
+15.8,51.4,Al Mahrah Governorate,1.0
+15.8,51.5,Al Mahrah Governorate,1.0
+15.8,51.6,Al Mahrah Governorate,1.0
+15.8,51.7,Al Mahrah Governorate,1.0
+15.8,51.8,Al Mahrah Governorate,1.0
+15.8,51.9,Al Mahrah Governorate,1.0
+15.8,52.0,Al Mahrah Governorate,1.0
+15.8,52.1,Al Mahrah Governorate,1.0
+15.9,42.9,Hajjah Governorate,1.0
+15.9,43.0,Hajjah Governorate,1.0
+15.9,43.1,Al Hudaydah Governorate,0.01940467118192196
+15.9,43.1,Hajjah Governorate,0.9805953288180781
+15.9,43.2,Al Hudaydah Governorate,0.18353435053924436
+15.9,43.2,Hajjah Governorate,0.8164656494607556
+15.9,43.3,Hajjah Governorate,1.0
+15.9,43.4,Hajjah Governorate,1.0
+15.9,43.5,Hajjah Governorate,1.0
+15.9,43.6,Hajjah Governorate,0.9697709920365809
+15.9,43.6,'Amran Governorate,0.03022900796341909
+15.9,43.7,Hajjah Governorate,0.5921218166183884
+15.9,43.7,'Amran Governorate,0.40787818338161164
+15.9,43.8,'Amran Governorate,1.0
+15.9,43.9,'Amran Governorate,1.0
+15.9,44.0,'Amran Governorate,1.0
+15.9,44.1,Sanʿaʾ Governorate,0.006851871309498385
+15.9,44.1,'Amran Governorate,0.9931481286905016
+15.9,44.2,Sanʿaʾ Governorate,0.9447243833790859
+15.9,44.2,'Amran Governorate,0.05527561662091412
+15.9,44.3,Sanʿaʾ Governorate,1.0
+15.9,44.4,Sanʿaʾ Governorate,1.0
+15.9,44.5,Sanʿaʾ Governorate,1.0
+15.9,44.6,Sanʿaʾ Governorate,0.9542696362205644
+15.9,44.6,Ma'rib Governorate,0.04573036377943558
+15.9,44.7,Sanʿaʾ Governorate,0.06030442417034146
+15.9,44.7,Ma'rib Governorate,0.9396955758296585
+15.9,44.8,Ma'rib Governorate,1.0
+15.9,44.9,Ma'rib Governorate,1.0
+15.9,45.0,Al Jawf Governorate,0.25788732648350804
+15.9,45.0,Ma'rib Governorate,0.742112673516492
+15.9,45.1,Al Jawf Governorate,0.8728233885385899
+15.9,45.1,Ma'rib Governorate,0.1271766114614101
+15.9,45.2,Al Jawf Governorate,1.0
+15.9,45.3,Al Jawf Governorate,1.0
+15.9,45.4,Al Jawf Governorate,1.0
+15.9,45.5,Al Jawf Governorate,1.0
+15.9,45.6,Al Jawf Governorate,0.5971283488871791
+15.9,45.6,Ma'rib Governorate,0.4028716511128209
+15.9,45.7,Al Jawf Governorate,0.0178283180837146
+15.9,45.7,Ma'rib Governorate,0.9821716819162855
+15.9,45.8,Ma'rib Governorate,1.0
+15.9,45.9,Ma'rib Governorate,1.0
+15.9,46.0,Ma'rib Governorate,1.0
+15.9,46.1,Ma'rib Governorate,1.0
+15.9,46.2,Ma'rib Governorate,1.0
+15.9,46.3,Ma'rib Governorate,1.0
+15.9,46.4,Ma'rib Governorate,1.0
+15.9,46.5,Hadhramaut,0.027961800576017604
+15.9,46.5,Ma'rib Governorate,0.9720381994239825
+15.9,46.6,Hadhramaut,0.7431065387737736
+15.9,46.6,Ma'rib Governorate,0.25689346122622636
+15.9,46.7,Hadhramaut,1.0
+15.9,46.8,Hadhramaut,1.0
+15.9,46.9,Hadhramaut,1.0
+15.9,47.0,Hadhramaut,1.0
+15.9,47.1,Hadhramaut,1.0
+15.9,47.2,Hadhramaut,1.0
+15.9,47.3,Hadhramaut,1.0
+15.9,47.4,Hadhramaut,1.0
+15.9,47.5,Hadhramaut,1.0
+15.9,47.6,Hadhramaut,1.0
+15.9,47.7,Hadhramaut,1.0
+15.9,47.8,Hadhramaut,1.0
+15.9,47.9,Hadhramaut,1.0
+15.9,48.0,Hadhramaut,1.0
+15.9,48.1,Hadhramaut,1.0
+15.9,48.2,Hadhramaut,1.0
+15.9,48.3,Hadhramaut,1.0
+15.9,48.4,Hadhramaut,1.0
+15.9,48.5,Hadhramaut,1.0
+15.9,48.6,Hadhramaut,1.0
+15.9,48.7,Hadhramaut,1.0
+15.9,48.8,Hadhramaut,1.0
+15.9,48.9,Hadhramaut,1.0
+15.9,49.0,Hadhramaut,1.0
+15.9,49.1,Hadhramaut,1.0
+15.9,49.2,Hadhramaut,1.0
+15.9,49.3,Hadhramaut,1.0
+15.9,49.4,Hadhramaut,1.0
+15.9,49.5,Hadhramaut,1.0
+15.9,49.6,Hadhramaut,1.0
+15.9,49.7,Hadhramaut,1.0
+15.9,49.8,Hadhramaut,1.0
+15.9,49.9,Hadhramaut,1.0
+15.9,50.0,Hadhramaut,1.0
+15.9,50.1,Hadhramaut,1.0
+15.9,50.2,Hadhramaut,0.14246882329641516
+15.9,50.2,Al Mahrah Governorate,0.8575311767035848
+15.9,50.3,Al Mahrah Governorate,1.0
+15.9,50.4,Al Mahrah Governorate,1.0
+15.9,50.5,Al Mahrah Governorate,1.0
+15.9,50.6,Al Mahrah Governorate,1.0
+15.9,50.7,Al Mahrah Governorate,1.0
+15.9,50.8,Al Mahrah Governorate,1.0
+15.9,50.9,Al Mahrah Governorate,1.0
+15.9,51.0,Al Mahrah Governorate,1.0
+15.9,51.1,Al Mahrah Governorate,1.0
+15.9,51.2,Al Mahrah Governorate,1.0
+15.9,51.3,Al Mahrah Governorate,1.0
+15.9,51.4,Al Mahrah Governorate,1.0
+15.9,51.5,Al Mahrah Governorate,1.0
+15.9,51.6,Al Mahrah Governorate,1.0
+15.9,51.7,Al Mahrah Governorate,1.0
+15.9,51.8,Al Mahrah Governorate,1.0
+15.9,51.9,Al Mahrah Governorate,1.0
+15.9,52.0,Al Mahrah Governorate,1.0
+15.9,52.1,Al Mahrah Governorate,0.9998409669230428
+16.0,42.9,Hajjah Governorate,1.0
+16.0,43.0,Hajjah Governorate,1.0
+16.0,43.1,Hajjah Governorate,1.0
+16.0,43.2,Hajjah Governorate,1.0
+16.0,43.3,Hajjah Governorate,1.0
+16.0,43.4,Hajjah Governorate,1.0
+16.0,43.5,Hajjah Governorate,1.0
+16.0,43.6,Hajjah Governorate,0.6506649034897659
+16.0,43.6,'Amran Governorate,0.3493350965102342
+16.0,43.7,Hajjah Governorate,0.20963767298170183
+16.0,43.7,'Amran Governorate,0.790362327018298
+16.0,43.8,'Amran Governorate,1.0
+16.0,43.9,'Amran Governorate,1.0
+16.0,44.0,'Amran Governorate,1.0
+16.0,44.1,'Amran Governorate,1.0
+16.0,44.2,Sanʿaʾ Governorate,0.4258329752918106
+16.0,44.2,'Amran Governorate,0.5741670247081895
+16.0,44.3,Sanʿaʾ Governorate,0.812462303868041
+16.0,44.3,Al Jawf Governorate,0.0004211044398290151
+16.0,44.3,'Amran Governorate,0.1871165916921297
+16.0,44.4,Sanʿaʾ Governorate,0.8371424018046039
+16.0,44.4,Al Jawf Governorate,0.16285759819539616
+16.0,44.5,Sanʿaʾ Governorate,0.6706058451351725
+16.0,44.5,Al Jawf Governorate,0.32939415486482754
+16.0,44.6,Sanʿaʾ Governorate,0.34722545590396187
+16.0,44.6,Al Jawf Governorate,0.2888624345052389
+16.0,44.6,Ma'rib Governorate,0.3639121095907992
+16.0,44.7,Al Jawf Governorate,0.1957979090868092
+16.0,44.7,Ma'rib Governorate,0.8042020909131908
+16.0,44.8,Al Jawf Governorate,0.1964658214777166
+16.0,44.8,Ma'rib Governorate,0.8035341785222835
+16.0,44.9,Al Jawf Governorate,0.5841190055666599
+16.0,44.9,Ma'rib Governorate,0.4158809944333401
+16.0,45.0,Al Jawf Governorate,0.995039144885173
+16.0,45.0,Ma'rib Governorate,0.004960855114827004
+16.0,45.1,Al Jawf Governorate,1.0
+16.0,45.2,Al Jawf Governorate,1.0
+16.0,45.3,Al Jawf Governorate,1.0
+16.0,45.4,Al Jawf Governorate,1.0
+16.0,45.5,Al Jawf Governorate,1.0
+16.0,45.6,Al Jawf Governorate,1.0
+16.0,45.7,Al Jawf Governorate,0.8446129102614639
+16.0,45.7,Ma'rib Governorate,0.1553870897385362
+16.0,45.8,Al Jawf Governorate,0.4675721722372065
+16.0,45.8,Ma'rib Governorate,0.5324278277627935
+16.0,45.9,Al Jawf Governorate,0.2569775208846574
+16.0,45.9,Ma'rib Governorate,0.7430224791153427
+16.0,46.0,Al Jawf Governorate,0.105978780181471
+16.0,46.0,Ma'rib Governorate,0.894021219818529
+16.0,46.1,Al Jawf Governorate,0.003076979318071793
+16.0,46.1,Ma'rib Governorate,0.9969230206819283
+16.0,46.2,Ma'rib Governorate,1.0
+16.0,46.3,Ma'rib Governorate,1.0
+16.0,46.4,Ma'rib Governorate,1.0
+16.0,46.5,Ma'rib Governorate,1.0
+16.0,46.6,Hadhramaut,0.05514291800498359
+16.0,46.6,Ma'rib Governorate,0.9448570819950164
+16.0,46.7,Hadhramaut,0.8068027857326607
+16.0,46.7,Ma'rib Governorate,0.19319721426733918
+16.0,46.8,Hadhramaut,1.0
+16.0,46.9,Hadhramaut,1.0
+16.0,47.0,Hadhramaut,1.0
+16.0,47.1,Hadhramaut,1.0
+16.0,47.2,Hadhramaut,1.0
+16.0,47.3,Hadhramaut,1.0
+16.0,47.4,Hadhramaut,1.0
+16.0,47.5,Hadhramaut,1.0
+16.0,47.6,Hadhramaut,1.0
+16.0,47.7,Hadhramaut,1.0
+16.0,47.8,Hadhramaut,1.0
+16.0,47.9,Hadhramaut,1.0
+16.0,48.0,Hadhramaut,1.0
+16.0,48.1,Hadhramaut,1.0
+16.0,48.2,Hadhramaut,1.0
+16.0,48.3,Hadhramaut,1.0
+16.0,48.4,Hadhramaut,1.0
+16.0,48.5,Hadhramaut,1.0
+16.0,48.6,Hadhramaut,1.0
+16.0,48.7,Hadhramaut,1.0
+16.0,48.8,Hadhramaut,1.0
+16.0,48.9,Hadhramaut,1.0
+16.0,49.0,Hadhramaut,1.0
+16.0,49.1,Hadhramaut,1.0
+16.0,49.2,Hadhramaut,1.0
+16.0,49.3,Hadhramaut,1.0
+16.0,49.4,Hadhramaut,1.0
+16.0,49.5,Hadhramaut,1.0
+16.0,49.6,Hadhramaut,1.0
+16.0,49.7,Hadhramaut,1.0
+16.0,49.8,Hadhramaut,1.0
+16.0,49.9,Hadhramaut,1.0
+16.0,50.0,Hadhramaut,1.0
+16.0,50.1,Hadhramaut,1.0
+16.0,50.2,Hadhramaut,0.6026361307732165
+16.0,50.2,Al Mahrah Governorate,0.3973638692267835
+16.0,50.3,Al Mahrah Governorate,1.0
+16.0,50.4,Al Mahrah Governorate,1.0
+16.0,50.5,Al Mahrah Governorate,1.0
+16.0,50.6,Al Mahrah Governorate,1.0
+16.0,50.7,Al Mahrah Governorate,1.0
+16.0,50.8,Al Mahrah Governorate,1.0
+16.0,50.9,Al Mahrah Governorate,1.0
+16.0,51.0,Al Mahrah Governorate,1.0
+16.0,51.1,Al Mahrah Governorate,1.0
+16.0,51.2,Al Mahrah Governorate,1.0
+16.0,51.3,Al Mahrah Governorate,1.0
+16.0,51.4,Al Mahrah Governorate,1.0
+16.0,51.5,Al Mahrah Governorate,1.0
+16.0,51.6,Al Mahrah Governorate,1.0
+16.0,51.7,Al Mahrah Governorate,1.0
+16.0,51.8,Al Mahrah Governorate,1.0
+16.0,51.9,Al Mahrah Governorate,1.0
+16.0,52.0,Al Mahrah Governorate,1.0
+16.0,52.1,Al Mahrah Governorate,0.9936906142454346
+16.1,42.9,Hajjah Governorate,1.0
+16.1,43.0,Hajjah Governorate,1.0
+16.1,43.1,Hajjah Governorate,1.0
+16.1,43.2,Hajjah Governorate,1.0
+16.1,43.3,Hajjah Governorate,1.0
+16.1,43.4,Hajjah Governorate,1.0
+16.1,43.5,Hajjah Governorate,1.0
+16.1,43.6,Hajjah Governorate,0.32119577321344644
+16.1,43.6,'Amran Governorate,0.6788042267865536
+16.1,43.7,'Amran Governorate,1.0
+16.1,43.8,'Amran Governorate,1.0
+16.1,43.9,'Amran Governorate,1.0
+16.1,44.0,'Amran Governorate,1.0
+16.1,44.1,'Amran Governorate,1.0
+16.1,44.2,'Amran Governorate,1.0
+16.1,44.3,Al Jawf Governorate,0.28646953125387653
+16.1,44.3,'Amran Governorate,0.7135304687461235
+16.1,44.4,Al Jawf Governorate,1.0
+16.1,44.5,Al Jawf Governorate,1.0
+16.1,44.6,Al Jawf Governorate,1.0
+16.1,44.7,Al Jawf Governorate,1.0
+16.1,44.8,Al Jawf Governorate,1.0
+16.1,44.9,Al Jawf Governorate,1.0
+16.1,45.0,Al Jawf Governorate,1.0
+16.1,45.1,Al Jawf Governorate,1.0
+16.1,45.2,Al Jawf Governorate,1.0
+16.1,45.3,Al Jawf Governorate,1.0
+16.1,45.4,Al Jawf Governorate,1.0
+16.1,45.5,Al Jawf Governorate,1.0
+16.1,45.6,Al Jawf Governorate,1.0
+16.1,45.7,Al Jawf Governorate,1.0
+16.1,45.8,Al Jawf Governorate,1.0
+16.1,45.9,Al Jawf Governorate,1.0
+16.1,46.0,Al Jawf Governorate,1.0
+16.1,46.1,Al Jawf Governorate,0.9518902159255167
+16.1,46.1,Ma'rib Governorate,0.04810978407448323
+16.1,46.2,Al Jawf Governorate,0.8039262524195143
+16.1,46.2,Ma'rib Governorate,0.1960737475804856
+16.1,46.3,Al Jawf Governorate,0.6529161902429635
+16.1,46.3,Ma'rib Governorate,0.3470838097570364
+16.1,46.4,Al Jawf Governorate,0.501928443278213
+16.1,46.4,Ma'rib Governorate,0.49807155672178705
+16.1,46.5,Al Jawf Governorate,0.35096172439064593
+16.1,46.5,Ma'rib Governorate,0.649038275609354
+16.1,46.6,Al Jawf Governorate,0.20002705162886925
+16.1,46.6,Ma'rib Governorate,0.7999729483711308
+16.1,46.7,Hadhramaut,0.09114095735487478
+16.1,46.7,Al Jawf Governorate,0.05140836311074739
+16.1,46.7,Ma'rib Governorate,0.8574506795343778
+16.1,46.8,Hadhramaut,0.8612649309277933
+16.1,46.8,Ma'rib Governorate,0.1387350690722066
+16.1,46.9,Hadhramaut,1.0
+16.1,47.0,Hadhramaut,1.0
+16.1,47.1,Hadhramaut,1.0
+16.1,47.2,Hadhramaut,1.0
+16.1,47.3,Hadhramaut,1.0
+16.1,47.4,Hadhramaut,1.0
+16.1,47.5,Hadhramaut,1.0
+16.1,47.6,Hadhramaut,1.0
+16.1,47.7,Hadhramaut,1.0
+16.1,47.8,Hadhramaut,1.0
+16.1,47.9,Hadhramaut,1.0
+16.1,48.0,Hadhramaut,1.0
+16.1,48.1,Hadhramaut,1.0
+16.1,48.2,Hadhramaut,1.0
+16.1,48.3,Hadhramaut,1.0
+16.1,48.4,Hadhramaut,1.0
+16.1,48.5,Hadhramaut,1.0
+16.1,48.6,Hadhramaut,1.0
+16.1,48.7,Hadhramaut,1.0
+16.1,48.8,Hadhramaut,1.0
+16.1,48.9,Hadhramaut,1.0
+16.1,49.0,Hadhramaut,1.0
+16.1,49.1,Hadhramaut,1.0
+16.1,49.2,Hadhramaut,1.0
+16.1,49.3,Hadhramaut,1.0
+16.1,49.4,Hadhramaut,1.0
+16.1,49.5,Hadhramaut,1.0
+16.1,49.6,Hadhramaut,1.0
+16.1,49.7,Hadhramaut,1.0
+16.1,49.8,Hadhramaut,1.0
+16.1,49.9,Hadhramaut,1.0
+16.1,50.0,Hadhramaut,1.0
+16.1,50.1,Hadhramaut,1.0
+16.1,50.2,Hadhramaut,0.7376137013557708
+16.1,50.2,Al Mahrah Governorate,0.2623862986442292
+16.1,50.3,Hadhramaut,0.008580933360765274
+16.1,50.3,Al Mahrah Governorate,0.9914190666392346
+16.1,50.4,Al Mahrah Governorate,1.0
+16.1,50.5,Al Mahrah Governorate,1.0
+16.1,50.6,Al Mahrah Governorate,1.0
+16.1,50.7,Al Mahrah Governorate,1.0
+16.1,50.8,Al Mahrah Governorate,1.0
+16.1,50.9,Al Mahrah Governorate,1.0
+16.1,51.0,Al Mahrah Governorate,1.0
+16.1,51.1,Al Mahrah Governorate,1.0
+16.1,51.2,Al Mahrah Governorate,1.0
+16.1,51.3,Al Mahrah Governorate,1.0
+16.1,51.4,Al Mahrah Governorate,1.0
+16.1,51.5,Al Mahrah Governorate,1.0
+16.1,51.6,Al Mahrah Governorate,1.0
+16.1,51.7,Al Mahrah Governorate,1.0
+16.1,51.8,Al Mahrah Governorate,1.0
+16.1,51.9,Al Mahrah Governorate,1.0
+16.1,52.0,Al Mahrah Governorate,1.0
+16.1,52.1,Al Mahrah Governorate,1.0
+16.2,42.9,Hajjah Governorate,1.0
+16.2,43.0,Hajjah Governorate,1.0
+16.2,43.1,Hajjah Governorate,1.0
+16.2,43.2,Hajjah Governorate,1.0
+16.2,43.3,Hajjah Governorate,1.0
+16.2,43.4,Hajjah Governorate,1.0
+16.2,43.5,Hajjah Governorate,0.923949519580817
+16.2,43.5,'Amran Governorate,0.07605048041918312
+16.2,43.6,Hajjah Governorate,0.09499159160849009
+16.2,43.6,'Amran Governorate,0.90500840839151
+16.2,43.7,'Amran Governorate,1.0
+16.2,43.8,'Amran Governorate,1.0
+16.2,43.9,'Amran Governorate,1.0
+16.2,44.0,'Amran Governorate,1.0
+16.2,44.1,'Amran Governorate,1.0
+16.2,44.2,'Amran Governorate,1.0
+16.2,44.3,Al Jawf Governorate,0.7196620296999784
+16.2,44.3,'Amran Governorate,0.2803379703000216
+16.2,44.4,Al Jawf Governorate,1.0
+16.2,44.5,Al Jawf Governorate,1.0
+16.2,44.6,Al Jawf Governorate,1.0
+16.2,44.7,Al Jawf Governorate,1.0
+16.2,44.8,Al Jawf Governorate,1.0
+16.2,44.9,Al Jawf Governorate,1.0
+16.2,45.0,Al Jawf Governorate,1.0
+16.2,45.1,Al Jawf Governorate,1.0
+16.2,45.2,Al Jawf Governorate,1.0
+16.2,45.3,Al Jawf Governorate,1.0
+16.2,45.4,Al Jawf Governorate,1.0
+16.2,45.5,Al Jawf Governorate,1.0
+16.2,45.6,Al Jawf Governorate,1.0
+16.2,45.7,Al Jawf Governorate,1.0
+16.2,45.8,Al Jawf Governorate,1.0
+16.2,45.9,Al Jawf Governorate,1.0
+16.2,46.0,Al Jawf Governorate,1.0
+16.2,46.1,Al Jawf Governorate,1.0
+16.2,46.2,Al Jawf Governorate,1.0
+16.2,46.3,Al Jawf Governorate,1.0
+16.2,46.4,Al Jawf Governorate,1.0
+16.2,46.5,Al Jawf Governorate,1.0
+16.2,46.6,Al Jawf Governorate,1.0
+16.2,46.7,Al Jawf Governorate,0.9976987893059948
+16.2,46.7,Ma'rib Governorate,0.0023012106940052553
+16.2,46.8,Hadhramaut,0.13769693654992154
+16.2,46.8,Al Jawf Governorate,0.8245004104864848
+16.2,46.8,Ma'rib Governorate,0.037802652963593614
+16.2,46.9,Hadhramaut,0.9116430818354627
+16.2,46.9,Al Jawf Governorate,0.08835691816453727
+16.2,47.0,Hadhramaut,1.0
+16.2,47.1,Hadhramaut,1.0
+16.2,47.2,Hadhramaut,1.0
+16.2,47.3,Hadhramaut,1.0
+16.2,47.4,Hadhramaut,1.0
+16.2,47.5,Hadhramaut,1.0
+16.2,47.6,Hadhramaut,1.0
+16.2,47.7,Hadhramaut,1.0
+16.2,47.8,Hadhramaut,1.0
+16.2,47.9,Hadhramaut,1.0
+16.2,48.0,Hadhramaut,1.0
+16.2,48.1,Hadhramaut,1.0
+16.2,48.2,Hadhramaut,1.0
+16.2,48.3,Hadhramaut,1.0
+16.2,48.4,Hadhramaut,1.0
+16.2,48.5,Hadhramaut,1.0
+16.2,48.6,Hadhramaut,1.0
+16.2,48.7,Hadhramaut,1.0
+16.2,48.8,Hadhramaut,1.0
+16.2,48.9,Hadhramaut,1.0
+16.2,49.0,Hadhramaut,1.0
+16.2,49.1,Hadhramaut,1.0
+16.2,49.2,Hadhramaut,1.0
+16.2,49.3,Hadhramaut,1.0
+16.2,49.4,Hadhramaut,1.0
+16.2,49.5,Hadhramaut,1.0
+16.2,49.6,Hadhramaut,1.0
+16.2,49.7,Hadhramaut,1.0
+16.2,49.8,Hadhramaut,1.0
+16.2,49.9,Hadhramaut,1.0
+16.2,50.0,Hadhramaut,1.0
+16.2,50.1,Hadhramaut,1.0
+16.2,50.2,Hadhramaut,0.18852208841981766
+16.2,50.2,Al Mahrah Governorate,0.8114779115801823
+16.2,50.3,Al Mahrah Governorate,1.0
+16.2,50.4,Al Mahrah Governorate,1.0
+16.2,50.5,Al Mahrah Governorate,1.0
+16.2,50.6,Al Mahrah Governorate,1.0
+16.2,50.7,Al Mahrah Governorate,1.0
+16.2,50.8,Al Mahrah Governorate,1.0
+16.2,50.9,Al Mahrah Governorate,1.0
+16.2,51.0,Al Mahrah Governorate,1.0
+16.2,51.1,Al Mahrah Governorate,1.0
+16.2,51.2,Al Mahrah Governorate,1.0
+16.2,51.3,Al Mahrah Governorate,1.0
+16.2,51.4,Al Mahrah Governorate,1.0
+16.2,51.5,Al Mahrah Governorate,1.0
+16.2,51.6,Al Mahrah Governorate,1.0
+16.2,51.7,Al Mahrah Governorate,1.0
+16.2,51.8,Al Mahrah Governorate,1.0
+16.2,51.9,Al Mahrah Governorate,1.0
+16.2,52.0,Al Mahrah Governorate,1.0
+16.2,52.1,Al Mahrah Governorate,1.0
+16.2,52.2,Al Mahrah Governorate,0.871391313592717
+16.3,42.8,Hajjah Governorate,0.543790550790708
+16.3,42.9,Hajjah Governorate,1.0
+16.3,43.0,Hajjah Governorate,1.0
+16.3,43.1,Hajjah Governorate,1.0
+16.3,43.2,Hajjah Governorate,1.0
+16.3,43.3,Hajjah Governorate,1.0
+16.3,43.4,Hajjah Governorate,1.0
+16.3,43.5,Hajjah Governorate,0.6888383792935522
+16.3,43.5,'Amran Governorate,0.31116162070644793
+16.3,43.6,'Amran Governorate,1.0
+16.3,43.7,'Amran Governorate,1.0
+16.3,43.8,'Amran Governorate,1.0
+16.3,43.9,'Amran Governorate,1.0
+16.3,44.0,'Amran Governorate,1.0
+16.3,44.1,'Amran Governorate,1.0
+16.3,44.2,'Amran Governorate,1.0
+16.3,44.3,Al Jawf Governorate,0.6939196496413307
+16.3,44.3,'Amran Governorate,0.3060803503586694
+16.3,44.4,Al Jawf Governorate,1.0
+16.3,44.5,Al Jawf Governorate,1.0
+16.3,44.6,Al Jawf Governorate,1.0
+16.3,44.7,Al Jawf Governorate,1.0
+16.3,44.8,Al Jawf Governorate,1.0
+16.3,44.9,Al Jawf Governorate,1.0
+16.3,45.0,Al Jawf Governorate,1.0
+16.3,45.1,Al Jawf Governorate,1.0
+16.3,45.2,Al Jawf Governorate,1.0
+16.3,45.3,Al Jawf Governorate,1.0
+16.3,45.4,Al Jawf Governorate,1.0
+16.3,45.5,Al Jawf Governorate,1.0
+16.3,45.6,Al Jawf Governorate,1.0
+16.3,45.7,Al Jawf Governorate,1.0
+16.3,45.8,Al Jawf Governorate,1.0
+16.3,45.9,Al Jawf Governorate,1.0
+16.3,46.0,Al Jawf Governorate,1.0
+16.3,46.1,Al Jawf Governorate,1.0
+16.3,46.2,Al Jawf Governorate,1.0
+16.3,46.3,Al Jawf Governorate,1.0
+16.3,46.4,Al Jawf Governorate,1.0
+16.3,46.5,Al Jawf Governorate,1.0
+16.3,46.6,Al Jawf Governorate,1.0
+16.3,46.7,Al Jawf Governorate,1.0
+16.3,46.8,Al Jawf Governorate,1.0
+16.3,46.9,Hadhramaut,0.20346405476554616
+16.3,46.9,Al Jawf Governorate,0.7965359452344539
+16.3,47.0,Hadhramaut,0.9528708115839805
+16.3,47.0,Al Jawf Governorate,0.04712918841601947
+16.3,47.1,Hadhramaut,1.0
+16.3,47.2,Hadhramaut,1.0
+16.3,47.3,Hadhramaut,1.0
+16.3,47.4,Hadhramaut,1.0
+16.3,47.5,Hadhramaut,1.0
+16.3,47.6,Hadhramaut,1.0
+16.3,47.7,Hadhramaut,1.0
+16.3,47.8,Hadhramaut,1.0
+16.3,47.9,Hadhramaut,1.0
+16.3,48.0,Hadhramaut,1.0
+16.3,48.1,Hadhramaut,1.0
+16.3,48.2,Hadhramaut,1.0
+16.3,48.3,Hadhramaut,1.0
+16.3,48.4,Hadhramaut,1.0
+16.3,48.5,Hadhramaut,1.0
+16.3,48.6,Hadhramaut,1.0
+16.3,48.7,Hadhramaut,1.0
+16.3,48.8,Hadhramaut,1.0
+16.3,48.9,Hadhramaut,1.0
+16.3,49.0,Hadhramaut,1.0
+16.3,49.1,Hadhramaut,1.0
+16.3,49.2,Hadhramaut,1.0
+16.3,49.3,Hadhramaut,1.0
+16.3,49.4,Hadhramaut,1.0
+16.3,49.5,Hadhramaut,1.0
+16.3,49.6,Hadhramaut,1.0
+16.3,49.7,Hadhramaut,1.0
+16.3,49.8,Hadhramaut,1.0
+16.3,49.9,Hadhramaut,1.0
+16.3,50.0,Hadhramaut,1.0
+16.3,50.1,Hadhramaut,1.0
+16.3,50.2,Hadhramaut,0.5311918113369817
+16.3,50.2,Al Mahrah Governorate,0.4688081886630183
+16.3,50.3,Al Mahrah Governorate,1.0
+16.3,50.4,Al Mahrah Governorate,1.0
+16.3,50.5,Al Mahrah Governorate,1.0
+16.3,50.6,Al Mahrah Governorate,1.0
+16.3,50.7,Al Mahrah Governorate,1.0
+16.3,50.8,Al Mahrah Governorate,1.0
+16.3,50.9,Al Mahrah Governorate,1.0
+16.3,51.0,Al Mahrah Governorate,1.0
+16.3,51.1,Al Mahrah Governorate,1.0
+16.3,51.2,Al Mahrah Governorate,1.0
+16.3,51.3,Al Mahrah Governorate,1.0
+16.3,51.4,Al Mahrah Governorate,1.0
+16.3,51.5,Al Mahrah Governorate,1.0
+16.3,51.6,Al Mahrah Governorate,1.0
+16.3,51.7,Al Mahrah Governorate,1.0
+16.3,51.8,Al Mahrah Governorate,1.0
+16.3,51.9,Al Mahrah Governorate,1.0
+16.3,52.0,Al Mahrah Governorate,1.0
+16.3,52.1,Al Mahrah Governorate,1.0
+16.3,52.2,Al Mahrah Governorate,1.0
+16.4,42.8,Hajjah Governorate,0.3494277060766273
+16.4,42.9,Hajjah Governorate,0.4491755131748581
+16.4,43.0,Hajjah Governorate,0.9997039564671619
+16.4,43.1,Hajjah Governorate,1.0
+16.4,43.2,Hajjah Governorate,1.0
+16.4,43.3,Hajjah Governorate,1.0
+16.4,43.4,Hajjah Governorate,1.0
+16.4,43.5,Hajjah Governorate,0.7105256378570901
+16.4,43.5,'Amran Governorate,0.2894743621429099
+16.4,43.6,'Amran Governorate,1.0
+16.4,43.7,'Amran Governorate,1.0
+16.4,43.8,'Amran Governorate,1.0
+16.4,43.9,'Amran Governorate,1.0
+16.4,44.0,'Amran Governorate,1.0
+16.4,44.1,'Amran Governorate,1.0
+16.4,44.2,'Amran Governorate,1.0
+16.4,44.3,Al Jawf Governorate,0.8625024444765707
+16.4,44.3,'Amran Governorate,0.13749755552342938
+16.4,44.4,Al Jawf Governorate,1.0
+16.4,44.5,Al Jawf Governorate,1.0
+16.4,44.6,Al Jawf Governorate,1.0
+16.4,44.7,Al Jawf Governorate,1.0
+16.4,44.8,Al Jawf Governorate,1.0
+16.4,44.9,Al Jawf Governorate,1.0
+16.4,45.0,Al Jawf Governorate,1.0
+16.4,45.1,Al Jawf Governorate,1.0
+16.4,45.2,Al Jawf Governorate,1.0
+16.4,45.3,Al Jawf Governorate,1.0
+16.4,45.4,Al Jawf Governorate,1.0
+16.4,45.5,Al Jawf Governorate,1.0
+16.4,45.6,Al Jawf Governorate,1.0
+16.4,45.7,Al Jawf Governorate,1.0
+16.4,45.8,Al Jawf Governorate,1.0
+16.4,45.9,Al Jawf Governorate,1.0
+16.4,46.0,Al Jawf Governorate,1.0
+16.4,46.1,Al Jawf Governorate,1.0
+16.4,46.2,Al Jawf Governorate,1.0
+16.4,46.3,Al Jawf Governorate,1.0
+16.4,46.4,Al Jawf Governorate,1.0
+16.4,46.5,Al Jawf Governorate,1.0
+16.4,46.6,Al Jawf Governorate,1.0
+16.4,46.7,Al Jawf Governorate,1.0
+16.4,46.8,Al Jawf Governorate,1.0
+16.4,46.9,Al Jawf Governorate,1.0
+16.4,47.0,Hadhramaut,0.5442445843506586
+16.4,47.0,Al Jawf Governorate,0.45575541564934136
+16.4,47.1,Hadhramaut,1.0
+16.4,47.2,Hadhramaut,1.0
+16.4,47.3,Hadhramaut,1.0
+16.4,47.4,Hadhramaut,1.0
+16.4,47.5,Hadhramaut,1.0
+16.4,47.6,Hadhramaut,1.0
+16.4,47.7,Hadhramaut,1.0
+16.4,47.8,Hadhramaut,1.0
+16.4,47.9,Hadhramaut,1.0
+16.4,48.0,Hadhramaut,1.0
+16.4,48.1,Hadhramaut,1.0
+16.4,48.2,Hadhramaut,1.0
+16.4,48.3,Hadhramaut,1.0
+16.4,48.4,Hadhramaut,1.0
+16.4,48.5,Hadhramaut,1.0
+16.4,48.6,Hadhramaut,1.0
+16.4,48.7,Hadhramaut,1.0
+16.4,48.8,Hadhramaut,1.0
+16.4,48.9,Hadhramaut,1.0
+16.4,49.0,Hadhramaut,1.0
+16.4,49.1,Hadhramaut,1.0
+16.4,49.2,Hadhramaut,1.0
+16.4,49.3,Hadhramaut,1.0
+16.4,49.4,Hadhramaut,1.0
+16.4,49.5,Hadhramaut,1.0
+16.4,49.6,Hadhramaut,1.0
+16.4,49.7,Hadhramaut,1.0
+16.4,49.8,Hadhramaut,1.0
+16.4,49.9,Hadhramaut,1.0
+16.4,50.0,Hadhramaut,1.0
+16.4,50.1,Hadhramaut,1.0
+16.4,50.2,Hadhramaut,0.8097745808142743
+16.4,50.2,Al Mahrah Governorate,0.19022541918572564
+16.4,50.3,Al Mahrah Governorate,1.0
+16.4,50.4,Al Mahrah Governorate,1.0
+16.4,50.5,Al Mahrah Governorate,1.0
+16.4,50.6,Al Mahrah Governorate,1.0
+16.4,50.7,Al Mahrah Governorate,1.0
+16.4,50.8,Al Mahrah Governorate,1.0
+16.4,50.9,Al Mahrah Governorate,1.0
+16.4,51.0,Al Mahrah Governorate,1.0
+16.4,51.1,Al Mahrah Governorate,1.0
+16.4,51.2,Al Mahrah Governorate,1.0
+16.4,51.3,Al Mahrah Governorate,1.0
+16.4,51.4,Al Mahrah Governorate,1.0
+16.4,51.5,Al Mahrah Governorate,1.0
+16.4,51.6,Al Mahrah Governorate,1.0
+16.4,51.7,Al Mahrah Governorate,1.0
+16.4,51.8,Al Mahrah Governorate,1.0
+16.4,51.9,Al Mahrah Governorate,1.0
+16.4,52.0,Al Mahrah Governorate,1.0
+16.4,52.1,Al Mahrah Governorate,1.0
+16.4,52.2,Al Mahrah Governorate,1.0
+16.4,52.3,Al Mahrah Governorate,1.0
+16.4,52.4,Al Mahrah Governorate,0.6919882753855919
+16.5,42.9,Hajjah Governorate,0.03721155787671436
+16.5,43.0,Hajjah Governorate,0.6802142892102413
+16.5,43.1,Hajjah Governorate,0.8610016353157068
+16.5,43.2,Hajjah Governorate,1.0
+16.5,43.3,Hajjah Governorate,1.0
+16.5,43.4,Hajjah Governorate,1.0
+16.5,43.5,Hajjah Governorate,0.855951901149786
+16.5,43.5,'Amran Governorate,0.14404809885021402
+16.5,43.6,'Amran Governorate,1.0
+16.5,43.7,'Amran Governorate,1.0
+16.5,43.8,'Amran Governorate,1.0
+16.5,43.9,'Amran Governorate,1.0
+16.5,44.0,'Amran Governorate,1.0
+16.5,44.1,'Amran Governorate,1.0
+16.5,44.2,Al Jawf Governorate,0.00015891572685564618
+16.5,44.2,'Amran Governorate,0.9998410842731443
+16.5,44.3,Al Jawf Governorate,0.787284876213789
+16.5,44.3,'Amran Governorate,0.21271512378621094
+16.5,44.4,Al Jawf Governorate,1.0
+16.5,44.5,Al Jawf Governorate,1.0
+16.5,44.6,Al Jawf Governorate,1.0
+16.5,44.7,Al Jawf Governorate,1.0
+16.5,44.8,Al Jawf Governorate,1.0
+16.5,44.9,Al Jawf Governorate,1.0
+16.5,45.0,Al Jawf Governorate,1.0
+16.5,45.1,Al Jawf Governorate,1.0
+16.5,45.2,Al Jawf Governorate,1.0
+16.5,45.3,Al Jawf Governorate,1.0
+16.5,45.4,Al Jawf Governorate,1.0
+16.5,45.5,Al Jawf Governorate,1.0
+16.5,45.6,Al Jawf Governorate,1.0
+16.5,45.7,Al Jawf Governorate,1.0
+16.5,45.8,Al Jawf Governorate,1.0
+16.5,45.9,Al Jawf Governorate,1.0
+16.5,46.0,Al Jawf Governorate,1.0
+16.5,46.1,Al Jawf Governorate,1.0
+16.5,46.2,Al Jawf Governorate,1.0
+16.5,46.3,Al Jawf Governorate,1.0
+16.5,46.4,Al Jawf Governorate,1.0
+16.5,46.5,Al Jawf Governorate,1.0
+16.5,46.6,Al Jawf Governorate,1.0
+16.5,46.7,Al Jawf Governorate,1.0
+16.5,46.8,Al Jawf Governorate,1.0
+16.5,46.9,Al Jawf Governorate,1.0
+16.5,47.0,Hadhramaut,0.5209516099213097
+16.5,47.0,Al Jawf Governorate,0.4790483900786902
+16.5,47.1,Hadhramaut,1.0
+16.5,47.2,Hadhramaut,1.0
+16.5,47.3,Hadhramaut,1.0
+16.5,47.4,Hadhramaut,1.0
+16.5,47.5,Hadhramaut,1.0
+16.5,47.6,Hadhramaut,1.0
+16.5,47.7,Hadhramaut,1.0
+16.5,47.8,Hadhramaut,1.0
+16.5,47.9,Hadhramaut,1.0
+16.5,48.0,Hadhramaut,1.0
+16.5,48.1,Hadhramaut,1.0
+16.5,48.2,Hadhramaut,1.0
+16.5,48.3,Hadhramaut,1.0
+16.5,48.4,Hadhramaut,1.0
+16.5,48.5,Hadhramaut,1.0
+16.5,48.6,Hadhramaut,1.0
+16.5,48.7,Hadhramaut,1.0
+16.5,48.8,Hadhramaut,1.0
+16.5,48.9,Hadhramaut,1.0
+16.5,49.0,Hadhramaut,1.0
+16.5,49.1,Hadhramaut,1.0
+16.5,49.2,Hadhramaut,1.0
+16.5,49.3,Hadhramaut,1.0
+16.5,49.4,Hadhramaut,1.0
+16.5,49.5,Hadhramaut,1.0
+16.5,49.6,Hadhramaut,1.0
+16.5,49.7,Hadhramaut,1.0
+16.5,49.8,Hadhramaut,1.0
+16.5,49.9,Hadhramaut,1.0
+16.5,50.0,Hadhramaut,1.0
+16.5,50.1,Hadhramaut,1.0
+16.5,50.2,Hadhramaut,0.9772671239432239
+16.5,50.2,Al Mahrah Governorate,0.02273287605677602
+16.5,50.3,Hadhramaut,0.08682282742179827
+16.5,50.3,Al Mahrah Governorate,0.9131771725782017
+16.5,50.4,Al Mahrah Governorate,1.0
+16.5,50.5,Al Mahrah Governorate,1.0
+16.5,50.6,Al Mahrah Governorate,1.0
+16.5,50.7,Al Mahrah Governorate,1.0
+16.5,50.8,Al Mahrah Governorate,1.0
+16.5,50.9,Al Mahrah Governorate,1.0
+16.5,51.0,Al Mahrah Governorate,1.0
+16.5,51.1,Al Mahrah Governorate,1.0
+16.5,51.2,Al Mahrah Governorate,1.0
+16.5,51.3,Al Mahrah Governorate,1.0
+16.5,51.4,Al Mahrah Governorate,1.0
+16.5,51.5,Al Mahrah Governorate,1.0
+16.5,51.6,Al Mahrah Governorate,1.0
+16.5,51.7,Al Mahrah Governorate,1.0
+16.5,51.8,Al Mahrah Governorate,1.0
+16.5,51.9,Al Mahrah Governorate,1.0
+16.5,52.0,Al Mahrah Governorate,1.0
+16.5,52.1,Al Mahrah Governorate,1.0
+16.5,52.2,Al Mahrah Governorate,1.0
+16.5,52.3,Al Mahrah Governorate,1.0
+16.5,52.4,Al Mahrah Governorate,1.0
+16.5,52.5,Al Mahrah Governorate,0.9809883933712243
+16.6,43.1,Hajjah Governorate,0.17179088569161272
+16.6,43.2,Sa'dah Governorate,0.01912073169738206
+16.6,43.2,Hajjah Governorate,0.9802889836159797
+16.6,43.3,Sa'dah Governorate,0.3131979594622065
+16.6,43.3,Hajjah Governorate,0.6868020405377936
+16.6,43.4,Sa'dah Governorate,0.15467393001512747
+16.6,43.4,Hajjah Governorate,0.8453260699848724
+16.6,43.5,Sa'dah Governorate,0.13293539243508415
+16.6,43.5,Hajjah Governorate,0.7190358649623908
+16.6,43.5,'Amran Governorate,0.14802874260252513
+16.6,43.6,Sa'dah Governorate,0.052811424797974356
+16.6,43.6,'Amran Governorate,0.9471885752020255
+16.6,43.7,'Amran Governorate,1.0
+16.6,43.8,'Amran Governorate,1.0
+16.6,43.9,'Amran Governorate,1.0
+16.6,44.0,'Amran Governorate,1.0
+16.6,44.1,Al Jawf Governorate,0.03067702113546097
+16.6,44.1,'Amran Governorate,0.9693229788645391
+16.6,44.2,Al Jawf Governorate,0.49243782907344924
+16.6,44.2,'Amran Governorate,0.5075621709265508
+16.6,44.3,Al Jawf Governorate,1.0
+16.6,44.4,Al Jawf Governorate,1.0
+16.6,44.5,Al Jawf Governorate,1.0
+16.6,44.6,Al Jawf Governorate,1.0
+16.6,44.7,Al Jawf Governorate,1.0
+16.6,44.8,Al Jawf Governorate,1.0
+16.6,44.9,Al Jawf Governorate,1.0
+16.6,45.0,Al Jawf Governorate,1.0
+16.6,45.1,Al Jawf Governorate,1.0
+16.6,45.2,Al Jawf Governorate,1.0
+16.6,45.3,Al Jawf Governorate,1.0
+16.6,45.4,Al Jawf Governorate,1.0
+16.6,45.5,Al Jawf Governorate,1.0
+16.6,45.6,Al Jawf Governorate,1.0
+16.6,45.7,Al Jawf Governorate,1.0
+16.6,45.8,Al Jawf Governorate,1.0
+16.6,45.9,Al Jawf Governorate,1.0
+16.6,46.0,Al Jawf Governorate,1.0
+16.6,46.1,Al Jawf Governorate,1.0
+16.6,46.2,Al Jawf Governorate,1.0
+16.6,46.3,Al Jawf Governorate,1.0
+16.6,46.4,Al Jawf Governorate,1.0
+16.6,46.5,Al Jawf Governorate,1.0
+16.6,46.6,Al Jawf Governorate,1.0
+16.6,46.7,Al Jawf Governorate,1.0
+16.6,46.8,Al Jawf Governorate,1.0
+16.6,46.9,Al Jawf Governorate,1.0
+16.6,47.0,Hadhramaut,0.5162947879533742
+16.6,47.0,Al Jawf Governorate,0.4837052120466257
+16.6,47.1,Hadhramaut,1.0
+16.6,47.2,Hadhramaut,1.0
+16.6,47.3,Hadhramaut,1.0
+16.6,47.4,Hadhramaut,1.0
+16.6,47.5,Hadhramaut,1.0
+16.6,47.6,Hadhramaut,1.0
+16.6,47.7,Hadhramaut,1.0
+16.6,47.8,Hadhramaut,1.0
+16.6,47.9,Hadhramaut,1.0
+16.6,48.0,Hadhramaut,1.0
+16.6,48.1,Hadhramaut,1.0
+16.6,48.2,Hadhramaut,1.0
+16.6,48.3,Hadhramaut,1.0
+16.6,48.4,Hadhramaut,1.0
+16.6,48.5,Hadhramaut,1.0
+16.6,48.6,Hadhramaut,1.0
+16.6,48.7,Hadhramaut,1.0
+16.6,48.8,Hadhramaut,1.0
+16.6,48.9,Hadhramaut,1.0
+16.6,49.0,Hadhramaut,1.0
+16.6,49.1,Hadhramaut,1.0
+16.6,49.2,Hadhramaut,1.0
+16.6,49.3,Hadhramaut,1.0
+16.6,49.4,Hadhramaut,1.0
+16.6,49.5,Hadhramaut,1.0
+16.6,49.6,Hadhramaut,1.0
+16.6,49.7,Hadhramaut,1.0
+16.6,49.8,Hadhramaut,1.0
+16.6,49.9,Hadhramaut,1.0
+16.6,50.0,Hadhramaut,1.0
+16.6,50.1,Hadhramaut,1.0
+16.6,50.2,Hadhramaut,0.9838620460013863
+16.6,50.2,Al Mahrah Governorate,0.016137953998613664
+16.6,50.3,Hadhramaut,0.07251971011706557
+16.6,50.3,Al Mahrah Governorate,0.9274802898829344
+16.6,50.4,Al Mahrah Governorate,1.0
+16.6,50.5,Al Mahrah Governorate,1.0
+16.6,50.6,Al Mahrah Governorate,1.0
+16.6,50.7,Al Mahrah Governorate,1.0
+16.6,50.8,Al Mahrah Governorate,1.0
+16.6,50.9,Al Mahrah Governorate,1.0
+16.6,51.0,Al Mahrah Governorate,1.0
+16.6,51.1,Al Mahrah Governorate,1.0
+16.6,51.2,Al Mahrah Governorate,1.0
+16.6,51.3,Al Mahrah Governorate,1.0
+16.6,51.4,Al Mahrah Governorate,1.0
+16.6,51.5,Al Mahrah Governorate,1.0
+16.6,51.6,Al Mahrah Governorate,1.0
+16.6,51.7,Al Mahrah Governorate,1.0
+16.6,51.8,Al Mahrah Governorate,1.0
+16.6,51.9,Al Mahrah Governorate,1.0
+16.6,52.0,Al Mahrah Governorate,1.0
+16.6,52.1,Al Mahrah Governorate,1.0
+16.6,52.2,Al Mahrah Governorate,1.0
+16.6,52.3,Al Mahrah Governorate,1.0
+16.6,52.4,Al Mahrah Governorate,1.0
+16.6,52.5,Al Mahrah Governorate,1.0
+16.6,52.6,Al Mahrah Governorate,1.0
+16.6,52.7,Al Mahrah Governorate,1.0
+16.6,52.8,Al Mahrah Governorate,0.9449400171645531
+16.6,52.9,Al Mahrah Governorate,0.5773961113283744
+16.7,43.1,Hajjah Governorate,0.028538936260248688
+16.7,43.2,Sa'dah Governorate,0.23656010923845247
+16.7,43.2,Hajjah Governorate,0.07558128588265793
+16.7,43.3,Sa'dah Governorate,0.9995442367991084
+16.7,43.4,Sa'dah Governorate,1.0
+16.7,43.5,Sa'dah Governorate,1.0
+16.7,43.6,Sa'dah Governorate,0.9992191333162727
+16.7,43.6,'Amran Governorate,0.0007808666837273133
+16.7,43.7,Sa'dah Governorate,0.7860942474909627
+16.7,43.7,'Amran Governorate,0.2139057525090371
+16.7,43.8,Sa'dah Governorate,0.6719706075560626
+16.7,43.8,'Amran Governorate,0.3280293924439373
+16.7,43.9,Sa'dah Governorate,0.8768127402052491
+16.7,43.9,'Amran Governorate,0.12318725979475093
+16.7,44.0,Al Jawf Governorate,0.00013582907542681227
+16.7,44.0,Sa'dah Governorate,0.9554119392241547
+16.7,44.0,'Amran Governorate,0.04445223170041849
+16.7,44.1,Al Jawf Governorate,0.5360734076806766
+16.7,44.1,Sa'dah Governorate,0.4456238013007137
+16.7,44.1,'Amran Governorate,0.018302791018609706
+16.7,44.2,Al Jawf Governorate,0.9965880532675824
+16.7,44.2,Sa'dah Governorate,0.003023914270055792
+16.7,44.2,'Amran Governorate,0.0003880324623619267
+16.7,44.3,Al Jawf Governorate,1.0
+16.7,44.4,Al Jawf Governorate,1.0
+16.7,44.5,Al Jawf Governorate,1.0
+16.7,44.6,Al Jawf Governorate,1.0
+16.7,44.7,Al Jawf Governorate,1.0
+16.7,44.8,Al Jawf Governorate,1.0
+16.7,44.9,Al Jawf Governorate,1.0
+16.7,45.0,Al Jawf Governorate,1.0
+16.7,45.1,Al Jawf Governorate,1.0
+16.7,45.2,Al Jawf Governorate,1.0
+16.7,45.3,Al Jawf Governorate,1.0
+16.7,45.4,Al Jawf Governorate,1.0
+16.7,45.5,Al Jawf Governorate,1.0
+16.7,45.6,Al Jawf Governorate,1.0
+16.7,45.7,Al Jawf Governorate,1.0
+16.7,45.8,Al Jawf Governorate,1.0
+16.7,45.9,Al Jawf Governorate,1.0
+16.7,46.0,Al Jawf Governorate,1.0
+16.7,46.1,Al Jawf Governorate,1.0
+16.7,46.2,Al Jawf Governorate,1.0
+16.7,46.3,Al Jawf Governorate,1.0
+16.7,46.4,Al Jawf Governorate,1.0
+16.7,46.5,Al Jawf Governorate,1.0
+16.7,46.6,Al Jawf Governorate,1.0
+16.7,46.7,Al Jawf Governorate,1.0
+16.7,46.8,Al Jawf Governorate,1.0
+16.7,46.9,Al Jawf Governorate,1.0
+16.7,47.0,Hadhramaut,0.5114910086026748
+16.7,47.0,Al Jawf Governorate,0.4885089913973252
+16.7,47.1,Hadhramaut,1.0
+16.7,47.2,Hadhramaut,1.0
+16.7,47.3,Hadhramaut,1.0
+16.7,47.4,Hadhramaut,1.0
+16.7,47.5,Hadhramaut,1.0
+16.7,47.6,Hadhramaut,1.0
+16.7,47.7,Hadhramaut,1.0
+16.7,47.8,Hadhramaut,1.0
+16.7,47.9,Hadhramaut,1.0
+16.7,48.0,Hadhramaut,1.0
+16.7,48.1,Hadhramaut,1.0
+16.7,48.2,Hadhramaut,1.0
+16.7,48.3,Hadhramaut,1.0
+16.7,48.4,Hadhramaut,1.0
+16.7,48.5,Hadhramaut,1.0
+16.7,48.6,Hadhramaut,1.0
+16.7,48.7,Hadhramaut,1.0
+16.7,48.8,Hadhramaut,1.0
+16.7,48.9,Hadhramaut,1.0
+16.7,49.0,Hadhramaut,1.0
+16.7,49.1,Hadhramaut,1.0
+16.7,49.2,Hadhramaut,1.0
+16.7,49.3,Hadhramaut,1.0
+16.7,49.4,Hadhramaut,1.0
+16.7,49.5,Hadhramaut,1.0
+16.7,49.6,Hadhramaut,1.0
+16.7,49.7,Hadhramaut,1.0
+16.7,49.8,Hadhramaut,1.0
+16.7,49.9,Hadhramaut,1.0
+16.7,50.0,Hadhramaut,1.0
+16.7,50.1,Hadhramaut,1.0
+16.7,50.2,Hadhramaut,1.0
+16.7,50.3,Hadhramaut,0.8738729698614965
+16.7,50.3,Al Mahrah Governorate,0.12612703013850338
+16.7,50.4,Hadhramaut,0.4520848847111911
+16.7,50.4,Al Mahrah Governorate,0.547915115288809
+16.7,50.5,Hadhramaut,0.2742473645095187
+16.7,50.5,Al Mahrah Governorate,0.7257526354904813
+16.7,50.6,Hadhramaut,0.021694903269247064
+16.7,50.6,Al Mahrah Governorate,0.9783050967307529
+16.7,50.7,Al Mahrah Governorate,1.0
+16.7,50.8,Al Mahrah Governorate,1.0
+16.7,50.9,Al Mahrah Governorate,1.0
+16.7,51.0,Al Mahrah Governorate,1.0
+16.7,51.1,Al Mahrah Governorate,1.0
+16.7,51.2,Al Mahrah Governorate,1.0
+16.7,51.3,Al Mahrah Governorate,1.0
+16.7,51.4,Al Mahrah Governorate,1.0
+16.7,51.5,Al Mahrah Governorate,1.0
+16.7,51.6,Al Mahrah Governorate,1.0
+16.7,51.7,Al Mahrah Governorate,1.0
+16.7,51.8,Al Mahrah Governorate,1.0
+16.7,51.9,Al Mahrah Governorate,1.0
+16.7,52.0,Al Mahrah Governorate,1.0
+16.7,52.1,Al Mahrah Governorate,1.0
+16.7,52.2,Al Mahrah Governorate,1.0
+16.7,52.3,Al Mahrah Governorate,1.0
+16.7,52.4,Al Mahrah Governorate,1.0
+16.7,52.5,Al Mahrah Governorate,1.0
+16.7,52.6,Al Mahrah Governorate,1.0
+16.7,52.7,Al Mahrah Governorate,1.0
+16.7,52.8,Al Mahrah Governorate,1.0
+16.7,52.9,Al Mahrah Governorate,1.0
+16.7,53.0,Al Mahrah Governorate,1.0
+16.7,53.1,Al Mahrah Governorate,0.3578263941274038
+16.8,43.2,Sa'dah Governorate,0.12482288590334659
+16.8,43.3,Sa'dah Governorate,0.9693748509496708
+16.8,43.4,Sa'dah Governorate,1.0
+16.8,43.5,Sa'dah Governorate,1.0
+16.8,43.6,Sa'dah Governorate,1.0
+16.8,43.7,Sa'dah Governorate,1.0
+16.8,43.8,Sa'dah Governorate,1.0
+16.8,43.9,Sa'dah Governorate,1.0
+16.8,44.0,Sa'dah Governorate,1.0
+16.8,44.1,Sa'dah Governorate,1.0
+16.8,44.2,Al Jawf Governorate,0.39653466089572714
+16.8,44.2,Sa'dah Governorate,0.6034653391042729
+16.8,44.3,Al Jawf Governorate,0.9802598490790349
+16.8,44.3,Sa'dah Governorate,0.01974015092096521
+16.8,44.4,Al Jawf Governorate,1.0
+16.8,44.5,Al Jawf Governorate,1.0
+16.8,44.6,Al Jawf Governorate,1.0
+16.8,44.7,Al Jawf Governorate,1.0
+16.8,44.8,Al Jawf Governorate,1.0
+16.8,44.9,Al Jawf Governorate,1.0
+16.8,45.0,Al Jawf Governorate,1.0
+16.8,45.1,Al Jawf Governorate,1.0
+16.8,45.2,Al Jawf Governorate,1.0
+16.8,45.3,Al Jawf Governorate,1.0
+16.8,45.4,Al Jawf Governorate,1.0
+16.8,45.5,Al Jawf Governorate,1.0
+16.8,45.6,Al Jawf Governorate,1.0
+16.8,45.7,Al Jawf Governorate,1.0
+16.8,45.8,Al Jawf Governorate,1.0
+16.8,45.9,Al Jawf Governorate,1.0
+16.8,46.0,Al Jawf Governorate,1.0
+16.8,46.1,Al Jawf Governorate,1.0
+16.8,46.2,Al Jawf Governorate,1.0
+16.8,46.3,Al Jawf Governorate,1.0
+16.8,46.4,Al Jawf Governorate,1.0
+16.8,46.5,Al Jawf Governorate,1.0
+16.8,46.6,Al Jawf Governorate,1.0
+16.8,46.7,Al Jawf Governorate,1.0
+16.8,46.8,Al Jawf Governorate,1.0
+16.8,46.9,Al Jawf Governorate,1.0
+16.8,47.0,Hadhramaut,0.5060631914125368
+16.8,47.0,Al Jawf Governorate,0.49393680858746325
+16.8,47.1,Hadhramaut,1.0
+16.8,47.2,Hadhramaut,1.0
+16.8,47.3,Hadhramaut,1.0
+16.8,47.4,Hadhramaut,1.0
+16.8,47.5,Hadhramaut,1.0
+16.8,47.6,Hadhramaut,1.0
+16.8,47.7,Hadhramaut,1.0
+16.8,47.8,Hadhramaut,1.0
+16.8,47.9,Hadhramaut,1.0
+16.8,48.0,Hadhramaut,1.0
+16.8,48.1,Hadhramaut,1.0
+16.8,48.2,Hadhramaut,1.0
+16.8,48.3,Hadhramaut,1.0
+16.8,48.4,Hadhramaut,1.0
+16.8,48.5,Hadhramaut,1.0
+16.8,48.6,Hadhramaut,1.0
+16.8,48.7,Hadhramaut,1.0
+16.8,48.8,Hadhramaut,1.0
+16.8,48.9,Hadhramaut,1.0
+16.8,49.0,Hadhramaut,1.0
+16.8,49.1,Hadhramaut,1.0
+16.8,49.2,Hadhramaut,1.0
+16.8,49.3,Hadhramaut,1.0
+16.8,49.4,Hadhramaut,1.0
+16.8,49.5,Hadhramaut,1.0
+16.8,49.6,Hadhramaut,1.0
+16.8,49.7,Hadhramaut,1.0
+16.8,49.8,Hadhramaut,1.0
+16.8,49.9,Hadhramaut,1.0
+16.8,50.0,Hadhramaut,1.0
+16.8,50.1,Hadhramaut,1.0
+16.8,50.2,Hadhramaut,1.0
+16.8,50.3,Hadhramaut,1.0
+16.8,50.4,Hadhramaut,1.0
+16.8,50.5,Hadhramaut,1.0
+16.8,50.6,Hadhramaut,0.7966282896275045
+16.8,50.6,Al Mahrah Governorate,0.20337171037249552
+16.8,50.7,Hadhramaut,0.010321502561022126
+16.8,50.7,Al Mahrah Governorate,0.9896784974389777
+16.8,50.8,Al Mahrah Governorate,1.0
+16.8,50.9,Al Mahrah Governorate,1.0
+16.8,51.0,Al Mahrah Governorate,1.0
+16.8,51.1,Al Mahrah Governorate,1.0
+16.8,51.2,Al Mahrah Governorate,1.0
+16.8,51.3,Al Mahrah Governorate,1.0
+16.8,51.4,Al Mahrah Governorate,1.0
+16.8,51.5,Al Mahrah Governorate,1.0
+16.8,51.6,Al Mahrah Governorate,1.0
+16.8,51.7,Al Mahrah Governorate,1.0
+16.8,51.8,Al Mahrah Governorate,1.0
+16.8,51.9,Al Mahrah Governorate,1.0
+16.8,52.0,Al Mahrah Governorate,1.0
+16.8,52.1,Al Mahrah Governorate,1.0
+16.8,52.2,Al Mahrah Governorate,1.0
+16.8,52.3,Al Mahrah Governorate,1.0
+16.8,52.4,Al Mahrah Governorate,1.0
+16.8,52.5,Al Mahrah Governorate,1.0
+16.8,52.6,Al Mahrah Governorate,1.0
+16.8,52.7,Al Mahrah Governorate,1.0
+16.8,52.8,Al Mahrah Governorate,1.0
+16.8,52.9,Al Mahrah Governorate,1.0
+16.8,53.0,Al Mahrah Governorate,0.874701042915673
+16.8,53.1,Al Mahrah Governorate,0.0166413050677297
+16.9,43.1,Sa'dah Governorate,0.029149622922299456
+16.9,43.2,Sa'dah Governorate,0.8649567575862032
+16.9,43.3,Sa'dah Governorate,1.0
+16.9,43.4,Sa'dah Governorate,1.0
+16.9,43.5,Sa'dah Governorate,1.0
+16.9,43.6,Sa'dah Governorate,1.0
+16.9,43.7,Sa'dah Governorate,1.0
+16.9,43.8,Sa'dah Governorate,1.0
+16.9,43.9,Sa'dah Governorate,1.0
+16.9,44.0,Sa'dah Governorate,1.0
+16.9,44.1,Sa'dah Governorate,1.0
+16.9,44.2,Sa'dah Governorate,1.0
+16.9,44.3,Al Jawf Governorate,0.31244770791391235
+16.9,44.3,Sa'dah Governorate,0.6875522920860876
+16.9,44.4,Al Jawf Governorate,0.9679084480696134
+16.9,44.4,Sa'dah Governorate,0.0320915519303865
+16.9,44.5,Al Jawf Governorate,1.0
+16.9,44.6,Al Jawf Governorate,1.0
+16.9,44.7,Al Jawf Governorate,1.0
+16.9,44.8,Al Jawf Governorate,1.0
+16.9,44.9,Al Jawf Governorate,1.0
+16.9,45.0,Al Jawf Governorate,1.0
+16.9,45.1,Al Jawf Governorate,1.0
+16.9,45.2,Al Jawf Governorate,1.0
+16.9,45.3,Al Jawf Governorate,1.0
+16.9,45.4,Al Jawf Governorate,1.0
+16.9,45.5,Al Jawf Governorate,1.0
+16.9,45.6,Al Jawf Governorate,1.0
+16.9,45.7,Al Jawf Governorate,1.0
+16.9,45.8,Al Jawf Governorate,1.0
+16.9,45.9,Al Jawf Governorate,1.0
+16.9,46.0,Al Jawf Governorate,1.0
+16.9,46.1,Al Jawf Governorate,1.0
+16.9,46.2,Al Jawf Governorate,1.0
+16.9,46.3,Al Jawf Governorate,1.0
+16.9,46.4,Al Jawf Governorate,1.0
+16.9,46.5,Al Jawf Governorate,1.0
+16.9,46.6,Al Jawf Governorate,1.0
+16.9,46.7,Al Jawf Governorate,1.0
+16.9,46.8,Al Jawf Governorate,1.0
+16.9,46.9,Al Jawf Governorate,1.0
+16.9,47.0,Hadhramaut,0.5005653576451369
+16.9,47.0,Al Jawf Governorate,0.4994346423548632
+16.9,47.1,Hadhramaut,1.0
+16.9,47.2,Hadhramaut,0.9999998265096214
+16.9,47.3,Hadhramaut,1.0
+16.9,47.4,Hadhramaut,1.0
+16.9,47.5,Hadhramaut,1.0
+16.9,47.6,Hadhramaut,1.0
+16.9,47.7,Hadhramaut,1.0
+16.9,47.8,Hadhramaut,1.0
+16.9,47.9,Hadhramaut,1.0
+16.9,48.0,Hadhramaut,1.0
+16.9,48.1,Hadhramaut,1.0
+16.9,48.2,Hadhramaut,1.0
+16.9,48.3,Hadhramaut,1.0
+16.9,48.4,Hadhramaut,1.0
+16.9,48.5,Hadhramaut,1.0
+16.9,48.6,Hadhramaut,1.0
+16.9,48.7,Hadhramaut,1.0
+16.9,48.8,Hadhramaut,1.0
+16.9,48.9,Hadhramaut,1.0
+16.9,49.0,Hadhramaut,1.0
+16.9,49.1,Hadhramaut,1.0
+16.9,49.2,Hadhramaut,1.0
+16.9,49.3,Hadhramaut,1.0
+16.9,49.4,Hadhramaut,1.0
+16.9,49.5,Hadhramaut,1.0
+16.9,49.6,Hadhramaut,1.0
+16.9,49.7,Hadhramaut,1.0
+16.9,49.8,Hadhramaut,1.0
+16.9,49.9,Hadhramaut,1.0
+16.9,50.0,Hadhramaut,1.0
+16.9,50.1,Hadhramaut,1.0
+16.9,50.2,Hadhramaut,1.0
+16.9,50.3,Hadhramaut,1.0
+16.9,50.4,Hadhramaut,1.0
+16.9,50.5,Hadhramaut,1.0
+16.9,50.6,Hadhramaut,1.0
+16.9,50.7,Hadhramaut,0.398255177588565
+16.9,50.7,Al Mahrah Governorate,0.6017448224114349
+16.9,50.8,Al Mahrah Governorate,1.0
+16.9,50.9,Al Mahrah Governorate,1.0
+16.9,51.0,Al Mahrah Governorate,1.0
+16.9,51.1,Al Mahrah Governorate,1.0
+16.9,51.2,Al Mahrah Governorate,1.0
+16.9,51.3,Al Mahrah Governorate,1.0
+16.9,51.4,Al Mahrah Governorate,1.0
+16.9,51.5,Al Mahrah Governorate,1.0
+16.9,51.6,Al Mahrah Governorate,1.0
+16.9,51.7,Al Mahrah Governorate,1.0
+16.9,51.8,Al Mahrah Governorate,1.0
+16.9,51.9,Al Mahrah Governorate,1.0
+16.9,52.0,Al Mahrah Governorate,1.0
+16.9,52.1,Al Mahrah Governorate,1.0
+16.9,52.2,Al Mahrah Governorate,1.0
+16.9,52.3,Al Mahrah Governorate,1.0
+16.9,52.4,Al Mahrah Governorate,1.0
+16.9,52.5,Al Mahrah Governorate,1.0
+16.9,52.6,Al Mahrah Governorate,1.0
+16.9,52.7,Al Mahrah Governorate,1.0
+16.9,52.8,Al Mahrah Governorate,1.0
+16.9,52.9,Al Mahrah Governorate,1.0
+16.9,53.0,Al Mahrah Governorate,0.42462318184636844
+17.0,43.2,Sa'dah Governorate,0.5087883747810346
+17.0,43.3,Sa'dah Governorate,1.0
+17.0,43.4,Sa'dah Governorate,1.0
+17.0,43.5,Sa'dah Governorate,1.0
+17.0,43.6,Sa'dah Governorate,1.0
+17.0,43.7,Sa'dah Governorate,1.0
+17.0,43.8,Sa'dah Governorate,1.0
+17.0,43.9,Sa'dah Governorate,1.0
+17.0,44.0,Sa'dah Governorate,1.0
+17.0,44.1,Sa'dah Governorate,1.0
+17.0,44.2,Sa'dah Governorate,1.0
+17.0,44.3,Sa'dah Governorate,1.0
+17.0,44.4,Al Jawf Governorate,0.19733648195953832
+17.0,44.4,Sa'dah Governorate,0.8026635180404615
+17.0,44.5,Al Jawf Governorate,0.8001401714096172
+17.0,44.5,Sa'dah Governorate,0.19985982859038273
+17.0,44.6,Al Jawf Governorate,0.9987967028933753
+17.0,44.6,Sa'dah Governorate,0.001203297106624716
+17.0,44.7,Al Jawf Governorate,1.0
+17.0,44.8,Al Jawf Governorate,1.0
+17.0,44.9,Al Jawf Governorate,1.0
+17.0,45.0,Al Jawf Governorate,1.0
+17.0,45.1,Al Jawf Governorate,1.0
+17.0,45.2,Al Jawf Governorate,1.0
+17.0,45.3,Al Jawf Governorate,1.0
+17.0,45.4,Al Jawf Governorate,1.0
+17.0,45.5,Al Jawf Governorate,1.0
+17.0,45.6,Al Jawf Governorate,1.0
+17.0,45.7,Al Jawf Governorate,1.0
+17.0,45.8,Al Jawf Governorate,1.0
+17.0,45.9,Al Jawf Governorate,1.0
+17.0,46.0,Al Jawf Governorate,1.0
+17.0,46.1,Al Jawf Governorate,1.0
+17.0,46.2,Al Jawf Governorate,1.0
+17.0,46.3,Al Jawf Governorate,1.0
+17.0,46.4,Al Jawf Governorate,1.0
+17.0,46.5,Al Jawf Governorate,1.0
+17.0,46.6,Al Jawf Governorate,1.0
+17.0,46.7,Al Jawf Governorate,1.0
+17.0,46.8,Al Jawf Governorate,1.0
+17.0,46.9,Al Jawf Governorate,0.9601930282062364
+17.0,47.0,Hadhramaut,0.004413785578804119
+17.0,47.0,Al Jawf Governorate,0.17217151791193908
+17.0,47.1,Hadhramaut,0.004648308062859973
+17.0,47.2,Hadhramaut,0.131161589003072
+17.0,47.3,Hadhramaut,0.6865969192739138
+17.0,47.4,Hadhramaut,0.9996828824372533
+17.0,47.5,Hadhramaut,1.0
+17.0,47.6,Hadhramaut,1.0
+17.0,47.7,Hadhramaut,1.0
+17.0,47.8,Hadhramaut,1.0
+17.0,47.9,Hadhramaut,1.0
+17.0,48.0,Hadhramaut,1.0
+17.0,48.1,Hadhramaut,1.0
+17.0,48.2,Hadhramaut,1.0
+17.0,48.3,Hadhramaut,1.0
+17.0,48.4,Hadhramaut,1.0
+17.0,48.5,Hadhramaut,1.0
+17.0,48.6,Hadhramaut,1.0
+17.0,48.7,Hadhramaut,1.0
+17.0,48.8,Hadhramaut,1.0
+17.0,48.9,Hadhramaut,1.0
+17.0,49.0,Hadhramaut,1.0
+17.0,49.1,Hadhramaut,1.0
+17.0,49.2,Hadhramaut,1.0
+17.0,49.3,Hadhramaut,1.0
+17.0,49.4,Hadhramaut,1.0
+17.0,49.5,Hadhramaut,1.0
+17.0,49.6,Hadhramaut,1.0
+17.0,49.7,Hadhramaut,1.0
+17.0,49.8,Hadhramaut,1.0
+17.0,49.9,Hadhramaut,1.0
+17.0,50.0,Hadhramaut,1.0
+17.0,50.1,Hadhramaut,1.0
+17.0,50.2,Hadhramaut,1.0
+17.0,50.3,Hadhramaut,1.0
+17.0,50.4,Hadhramaut,1.0
+17.0,50.5,Hadhramaut,1.0
+17.0,50.6,Hadhramaut,1.0
+17.0,50.7,Hadhramaut,0.9994737073182277
+17.0,50.7,Al Mahrah Governorate,0.0005262926817722536
+17.0,50.8,Hadhramaut,0.6276961085183953
+17.0,50.8,Al Mahrah Governorate,0.37230389148160464
+17.0,50.9,Hadhramaut,0.06497248535789556
+17.0,50.9,Al Mahrah Governorate,0.9350275146421044
+17.0,51.0,Al Mahrah Governorate,1.0
+17.0,51.1,Al Mahrah Governorate,1.0
+17.0,51.2,Al Mahrah Governorate,1.0
+17.0,51.3,Al Mahrah Governorate,1.0
+17.0,51.4,Al Mahrah Governorate,1.0
+17.0,51.5,Al Mahrah Governorate,1.0
+17.0,51.6,Al Mahrah Governorate,1.0
+17.0,51.7,Al Mahrah Governorate,1.0
+17.0,51.8,Al Mahrah Governorate,1.0
+17.0,51.9,Al Mahrah Governorate,1.0
+17.0,52.0,Al Mahrah Governorate,1.0
+17.0,52.1,Al Mahrah Governorate,1.0
+17.0,52.2,Al Mahrah Governorate,1.0
+17.0,52.3,Al Mahrah Governorate,1.0
+17.0,52.4,Al Mahrah Governorate,1.0
+17.0,52.5,Al Mahrah Governorate,1.0
+17.0,52.6,Al Mahrah Governorate,1.0
+17.0,52.7,Al Mahrah Governorate,1.0
+17.0,52.8,Al Mahrah Governorate,1.0
+17.0,52.9,Al Mahrah Governorate,0.9184721002041947
+17.0,53.0,Al Mahrah Governorate,0.039094766054785596
+17.1,43.2,Sa'dah Governorate,0.6119301309271484
+17.1,43.3,Sa'dah Governorate,1.0
+17.1,43.4,Sa'dah Governorate,1.0
+17.1,43.5,Sa'dah Governorate,1.0
+17.1,43.6,Sa'dah Governorate,1.0
+17.1,43.7,Sa'dah Governorate,1.0
+17.1,43.8,Sa'dah Governorate,1.0
+17.1,43.9,Sa'dah Governorate,1.0
+17.1,44.0,Sa'dah Governorate,1.0
+17.1,44.1,Sa'dah Governorate,1.0
+17.1,44.2,Sa'dah Governorate,1.0
+17.1,44.3,Sa'dah Governorate,1.0
+17.1,44.4,Sa'dah Governorate,1.0
+17.1,44.5,Sa'dah Governorate,1.0
+17.1,44.6,Al Jawf Governorate,0.07369219423907934
+17.1,44.6,Sa'dah Governorate,0.9263078057609208
+17.1,44.7,Al Jawf Governorate,0.1366167582047021
+17.1,44.7,Sa'dah Governorate,0.8633832417952978
+17.1,44.8,Al Jawf Governorate,0.137795329822558
+17.1,44.8,Sa'dah Governorate,0.8622046701774418
+17.1,44.9,Al Jawf Governorate,0.6726337937097687
+17.1,44.9,Sa'dah Governorate,0.3273662062902313
+17.1,45.0,Al Jawf Governorate,1.0
+17.1,45.1,Al Jawf Governorate,1.0
+17.1,45.2,Al Jawf Governorate,1.0
+17.1,45.3,Al Jawf Governorate,1.0
+17.1,45.4,Al Jawf Governorate,1.0
+17.1,45.5,Al Jawf Governorate,1.0
+17.1,45.6,Al Jawf Governorate,1.0
+17.1,45.7,Al Jawf Governorate,1.0
+17.1,45.8,Al Jawf Governorate,1.0
+17.1,45.9,Al Jawf Governorate,1.0
+17.1,46.0,Al Jawf Governorate,1.0
+17.1,46.1,Al Jawf Governorate,1.0
+17.1,46.2,Al Jawf Governorate,1.0
+17.1,46.3,Al Jawf Governorate,1.0
+17.1,46.4,Al Jawf Governorate,1.0
+17.1,46.5,Al Jawf Governorate,1.0
+17.1,46.6,Al Jawf Governorate,1.0
+17.1,46.7,Al Jawf Governorate,1.0
+17.1,46.8,Al Jawf Governorate,1.0
+17.1,46.9,Al Jawf Governorate,0.37724377285989297
+17.1,47.4,Hadhramaut,0.2750801026838873
+17.1,47.5,Hadhramaut,0.9140027915284634
+17.1,47.6,Hadhramaut,1.0
+17.1,47.7,Hadhramaut,1.0
+17.1,47.8,Hadhramaut,1.0
+17.1,47.9,Hadhramaut,1.0
+17.1,48.0,Hadhramaut,1.0
+17.1,48.1,Hadhramaut,1.0
+17.1,48.2,Hadhramaut,1.0
+17.1,48.3,Hadhramaut,1.0
+17.1,48.4,Hadhramaut,1.0
+17.1,48.5,Hadhramaut,1.0
+17.1,48.6,Hadhramaut,1.0
+17.1,48.7,Hadhramaut,1.0
+17.1,48.8,Hadhramaut,1.0
+17.1,48.9,Hadhramaut,1.0
+17.1,49.0,Hadhramaut,1.0
+17.1,49.1,Hadhramaut,1.0
+17.1,49.2,Hadhramaut,1.0
+17.1,49.3,Hadhramaut,1.0
+17.1,49.4,Hadhramaut,1.0
+17.1,49.5,Hadhramaut,1.0
+17.1,49.6,Hadhramaut,1.0
+17.1,49.7,Hadhramaut,1.0
+17.1,49.8,Hadhramaut,1.0
+17.1,49.9,Hadhramaut,1.0
+17.1,50.0,Hadhramaut,1.0
+17.1,50.1,Hadhramaut,1.0
+17.1,50.2,Hadhramaut,1.0
+17.1,50.3,Hadhramaut,1.0
+17.1,50.4,Hadhramaut,1.0
+17.1,50.5,Hadhramaut,1.0
+17.1,50.6,Hadhramaut,1.0
+17.1,50.7,Hadhramaut,1.0
+17.1,50.8,Hadhramaut,1.0
+17.1,50.9,Hadhramaut,0.9400472091912877
+17.1,50.9,Al Mahrah Governorate,0.059952790808712235
+17.1,51.0,Hadhramaut,0.571898345579959
+17.1,51.0,Al Mahrah Governorate,0.4281016544200409
+17.1,51.1,Hadhramaut,0.07524281132140241
+17.1,51.1,Al Mahrah Governorate,0.9247571886785977
+17.1,51.2,Al Mahrah Governorate,1.0
+17.1,51.3,Al Mahrah Governorate,1.0
+17.1,51.4,Al Mahrah Governorate,1.0
+17.1,51.5,Al Mahrah Governorate,1.0
+17.1,51.6,Al Mahrah Governorate,1.0
+17.1,51.7,Al Mahrah Governorate,1.0
+17.1,51.8,Al Mahrah Governorate,1.0
+17.1,51.9,Al Mahrah Governorate,1.0
+17.1,52.0,Al Mahrah Governorate,1.0
+17.1,52.1,Al Mahrah Governorate,1.0
+17.1,52.2,Al Mahrah Governorate,1.0
+17.1,52.3,Al Mahrah Governorate,1.0
+17.1,52.4,Al Mahrah Governorate,1.0
+17.1,52.5,Al Mahrah Governorate,1.0
+17.1,52.6,Al Mahrah Governorate,1.0
+17.1,52.7,Al Mahrah Governorate,1.0
+17.1,52.8,Al Mahrah Governorate,1.0
+17.1,52.9,Al Mahrah Governorate,0.49038329673479497
+17.2,43.2,Sa'dah Governorate,0.5594408384452937
+17.2,43.3,Sa'dah Governorate,1.0
+17.2,43.4,Sa'dah Governorate,1.0
+17.2,43.5,Sa'dah Governorate,1.0
+17.2,43.6,Sa'dah Governorate,1.0
+17.2,43.7,Sa'dah Governorate,1.0
+17.2,43.8,Sa'dah Governorate,1.0
+17.2,43.9,Sa'dah Governorate,1.0
+17.2,44.0,Sa'dah Governorate,1.0
+17.2,44.1,Sa'dah Governorate,1.0
+17.2,44.2,Sa'dah Governorate,1.0
+17.2,44.3,Sa'dah Governorate,1.0
+17.2,44.4,Sa'dah Governorate,1.0
+17.2,44.5,Sa'dah Governorate,1.0
+17.2,44.6,Sa'dah Governorate,1.0
+17.2,44.7,Sa'dah Governorate,1.0
+17.2,44.8,Sa'dah Governorate,1.0
+17.2,44.9,Al Jawf Governorate,0.6182938723119101
+17.2,44.9,Sa'dah Governorate,0.38170612768808976
+17.2,45.0,Al Jawf Governorate,1.0
+17.2,45.1,Al Jawf Governorate,1.0
+17.2,45.2,Al Jawf Governorate,1.0
+17.2,45.3,Al Jawf Governorate,1.0
+17.2,45.4,Al Jawf Governorate,1.0
+17.2,45.5,Al Jawf Governorate,1.0
+17.2,45.6,Al Jawf Governorate,1.0
+17.2,45.7,Al Jawf Governorate,1.0
+17.2,45.8,Al Jawf Governorate,1.0
+17.2,45.9,Al Jawf Governorate,1.0
+17.2,46.0,Al Jawf Governorate,1.0
+17.2,46.1,Al Jawf Governorate,0.9921808263539036
+17.2,46.2,Al Jawf Governorate,0.9374109299151691
+17.2,46.3,Al Jawf Governorate,0.8748084097900626
+17.2,46.4,Al Jawf Governorate,0.8791512922849118
+17.2,46.5,Al Jawf Governorate,0.9869564183708417
+17.2,46.6,Al Jawf Governorate,1.0
+17.2,46.7,Al Jawf Governorate,1.0
+17.2,46.8,Al Jawf Governorate,0.6251304114067777
+17.2,46.9,Al Jawf Governorate,8.515664120185987e-08
+17.2,47.5,Hadhramaut,0.4994789694839345
+17.2,47.6,Hadhramaut,1.0
+17.2,47.7,Hadhramaut,1.0
+17.2,47.8,Hadhramaut,1.0
+17.2,47.9,Hadhramaut,1.0
+17.2,48.0,Hadhramaut,1.0
+17.2,48.1,Hadhramaut,1.0
+17.2,48.2,Hadhramaut,1.0
+17.2,48.3,Hadhramaut,1.0
+17.2,48.4,Hadhramaut,1.0
+17.2,48.5,Hadhramaut,1.0
+17.2,48.6,Hadhramaut,1.0
+17.2,48.7,Hadhramaut,1.0
+17.2,48.8,Hadhramaut,1.0
+17.2,48.9,Hadhramaut,1.0
+17.2,49.0,Hadhramaut,1.0
+17.2,49.1,Hadhramaut,1.0
+17.2,49.2,Hadhramaut,1.0
+17.2,49.3,Hadhramaut,1.0
+17.2,49.4,Hadhramaut,1.0
+17.2,49.5,Hadhramaut,1.0
+17.2,49.6,Hadhramaut,1.0
+17.2,49.7,Hadhramaut,1.0
+17.2,49.8,Hadhramaut,1.0
+17.2,49.9,Hadhramaut,1.0
+17.2,50.0,Hadhramaut,1.0
+17.2,50.1,Hadhramaut,1.0
+17.2,50.2,Hadhramaut,1.0
+17.2,50.3,Hadhramaut,1.0
+17.2,50.4,Hadhramaut,1.0
+17.2,50.5,Hadhramaut,1.0
+17.2,50.6,Hadhramaut,1.0
+17.2,50.7,Hadhramaut,1.0
+17.2,50.8,Hadhramaut,1.0
+17.2,50.9,Hadhramaut,1.0
+17.2,51.0,Hadhramaut,1.0
+17.2,51.1,Hadhramaut,0.6401463161080722
+17.2,51.1,Al Mahrah Governorate,0.35985368389192784
+17.2,51.2,Hadhramaut,0.003590348902536033
+17.2,51.2,Al Mahrah Governorate,0.996409651097464
+17.2,51.3,Al Mahrah Governorate,1.0
+17.2,51.4,Al Mahrah Governorate,1.0
+17.2,51.5,Al Mahrah Governorate,1.0
+17.2,51.6,Al Mahrah Governorate,1.0
+17.2,51.7,Al Mahrah Governorate,1.0
+17.2,51.8,Al Mahrah Governorate,1.0
+17.2,51.9,Al Mahrah Governorate,1.0
+17.2,52.0,Al Mahrah Governorate,1.0
+17.2,52.1,Al Mahrah Governorate,1.0
+17.2,52.2,Al Mahrah Governorate,1.0
+17.2,52.3,Al Mahrah Governorate,1.0
+17.2,52.4,Al Mahrah Governorate,1.0
+17.2,52.5,Al Mahrah Governorate,1.0
+17.2,52.6,Al Mahrah Governorate,1.0
+17.2,52.7,Al Mahrah Governorate,1.0
+17.2,52.8,Al Mahrah Governorate,0.9524048769206073
+17.2,52.9,Al Mahrah Governorate,0.07041721922362916
+17.3,43.2,Sa'dah Governorate,0.08380912489732888
+17.3,43.3,Sa'dah Governorate,0.5863563768801395
+17.3,43.4,Sa'dah Governorate,1.0
+17.3,43.5,Sa'dah Governorate,1.0
+17.3,43.6,Sa'dah Governorate,1.0
+17.3,43.7,Sa'dah Governorate,1.0
+17.3,43.8,Sa'dah Governorate,0.9714418210927669
+17.3,43.9,Sa'dah Governorate,0.8931131721608043
+17.3,44.0,Sa'dah Governorate,0.9583919309006248
+17.3,44.1,Sa'dah Governorate,1.0
+17.3,44.2,Sa'dah Governorate,1.0
+17.3,44.3,Sa'dah Governorate,1.0
+17.3,44.4,Sa'dah Governorate,1.0
+17.3,44.5,Sa'dah Governorate,1.0
+17.3,44.6,Sa'dah Governorate,1.0
+17.3,44.7,Sa'dah Governorate,1.0
+17.3,44.8,Sa'dah Governorate,1.0
+17.3,44.9,Al Jawf Governorate,0.6165066110731333
+17.3,44.9,Sa'dah Governorate,0.3834933889268667
+17.3,45.0,Al Jawf Governorate,1.0
+17.3,45.1,Al Jawf Governorate,1.0
+17.3,45.2,Al Jawf Governorate,1.0
+17.3,45.3,Al Jawf Governorate,1.0
+17.3,45.4,Al Jawf Governorate,0.8772876217878318
+17.3,45.5,Al Jawf Governorate,0.7140727584022641
+17.3,45.6,Al Jawf Governorate,0.5950931745679288
+17.3,45.7,Al Jawf Governorate,0.4761061096398075
+17.3,45.8,Al Jawf Governorate,0.3571007957894205
+17.3,45.9,Al Jawf Governorate,0.23807820943576896
+17.3,46.0,Al Jawf Governorate,0.119039114924017
+17.3,46.1,Al Jawf Governorate,0.014876043797153527
+17.3,46.5,Al Jawf Governorate,0.019935676088556148
+17.3,46.6,Al Jawf Governorate,0.1373652353501264
+17.3,46.7,Al Jawf Governorate,0.2678252765827828
+17.3,46.8,Al Jawf Governorate,0.04161665359939902
+17.3,47.5,Hadhramaut,0.11186193174845495
+17.3,47.6,Hadhramaut,0.9872409154397689
+17.3,47.7,Hadhramaut,1.0
+17.3,47.8,Hadhramaut,1.0
+17.3,47.9,Hadhramaut,1.0
+17.3,48.0,Hadhramaut,1.0
+17.3,48.1,Hadhramaut,1.0
+17.3,48.2,Hadhramaut,1.0
+17.3,48.3,Hadhramaut,1.0
+17.3,48.4,Hadhramaut,1.0
+17.3,48.5,Hadhramaut,1.0
+17.3,48.6,Hadhramaut,1.0
+17.3,48.7,Hadhramaut,1.0
+17.3,48.8,Hadhramaut,1.0
+17.3,48.9,Hadhramaut,1.0
+17.3,49.0,Hadhramaut,1.0
+17.3,49.1,Hadhramaut,1.0
+17.3,49.2,Hadhramaut,1.0
+17.3,49.3,Hadhramaut,1.0
+17.3,49.4,Hadhramaut,1.0
+17.3,49.5,Hadhramaut,1.0
+17.3,49.6,Hadhramaut,1.0
+17.3,49.7,Hadhramaut,1.0
+17.3,49.8,Hadhramaut,1.0
+17.3,49.9,Hadhramaut,1.0
+17.3,50.0,Hadhramaut,1.0
+17.3,50.1,Hadhramaut,1.0
+17.3,50.2,Hadhramaut,1.0
+17.3,50.3,Hadhramaut,1.0
+17.3,50.4,Hadhramaut,1.0
+17.3,50.5,Hadhramaut,1.0
+17.3,50.6,Hadhramaut,1.0
+17.3,50.7,Hadhramaut,1.0
+17.3,50.8,Hadhramaut,1.0
+17.3,50.9,Hadhramaut,1.0
+17.3,51.0,Hadhramaut,1.0
+17.3,51.1,Hadhramaut,1.0
+17.3,51.2,Hadhramaut,0.5210967547305857
+17.3,51.2,Al Mahrah Governorate,0.4789032452694143
+17.3,51.3,Al Mahrah Governorate,1.0
+17.3,51.4,Al Mahrah Governorate,1.0
+17.3,51.5,Al Mahrah Governorate,1.0
+17.3,51.6,Al Mahrah Governorate,1.0
+17.3,51.7,Al Mahrah Governorate,1.0
+17.3,51.8,Al Mahrah Governorate,1.0
+17.3,51.9,Al Mahrah Governorate,1.0
+17.3,52.0,Al Mahrah Governorate,1.0
+17.3,52.1,Al Mahrah Governorate,1.0
+17.3,52.2,Al Mahrah Governorate,1.0
+17.3,52.3,Al Mahrah Governorate,1.0
+17.3,52.4,Al Mahrah Governorate,1.0
+17.3,52.5,Al Mahrah Governorate,1.0
+17.3,52.6,Al Mahrah Governorate,1.0
+17.3,52.7,Al Mahrah Governorate,0.9946980918930995
+17.3,52.8,Al Mahrah Governorate,0.3497768711661754
+17.4,43.2,Sa'dah Governorate,0.1022148463952464
+17.4,43.3,Sa'dah Governorate,0.9624782124905391
+17.4,43.4,Sa'dah Governorate,1.0
+17.4,43.5,Sa'dah Governorate,1.0
+17.4,43.6,Sa'dah Governorate,0.8508853275292273
+17.4,43.7,Sa'dah Governorate,0.23714382492361355
+17.4,43.8,Sa'dah Governorate,0.12403669980110553
+17.4,44.0,Sa'dah Governorate,0.27033741271361544
+17.4,44.1,Sa'dah Governorate,0.38554020595747496
+17.4,44.2,Sa'dah Governorate,0.6501010549597563
+17.4,44.3,Sa'dah Governorate,0.7566946315982999
+17.4,44.4,Sa'dah Governorate,0.8444452053530023
+17.4,44.5,Sa'dah Governorate,0.7548529443373562
+17.4,44.6,Sa'dah Governorate,0.6937821260499741
+17.4,44.7,Sa'dah Governorate,0.8479548455214215
+17.4,44.8,Sa'dah Governorate,0.8410758135410493
+17.4,44.9,Al Jawf Governorate,0.513287070042032
+17.4,44.9,Sa'dah Governorate,0.3220923136956174
+17.4,45.0,Al Jawf Governorate,0.8343048958749313
+17.4,45.1,Al Jawf Governorate,0.8375046720821038
+17.4,45.2,Al Jawf Governorate,0.8203456127328461
+17.4,45.3,Al Jawf Governorate,0.4043387604975923
+17.4,45.4,Al Jawf Governorate,0.01239201522423655
+17.4,47.6,Hadhramaut,0.6994959077147985
+17.4,47.7,Hadhramaut,1.0
+17.4,47.8,Hadhramaut,1.0
+17.4,47.9,Hadhramaut,1.0
+17.4,48.0,Hadhramaut,1.0
+17.4,48.1,Hadhramaut,1.0
+17.4,48.2,Hadhramaut,1.0
+17.4,48.3,Hadhramaut,1.0
+17.4,48.4,Hadhramaut,1.0
+17.4,48.5,Hadhramaut,1.0
+17.4,48.6,Hadhramaut,1.0
+17.4,48.7,Hadhramaut,1.0
+17.4,48.8,Hadhramaut,1.0
+17.4,48.9,Hadhramaut,1.0
+17.4,49.0,Hadhramaut,1.0
+17.4,49.1,Hadhramaut,1.0
+17.4,49.2,Hadhramaut,1.0
+17.4,49.3,Hadhramaut,1.0
+17.4,49.4,Hadhramaut,1.0
+17.4,49.5,Hadhramaut,1.0
+17.4,49.6,Hadhramaut,1.0
+17.4,49.7,Hadhramaut,1.0
+17.4,49.8,Hadhramaut,1.0
+17.4,49.9,Hadhramaut,1.0
+17.4,50.0,Hadhramaut,1.0
+17.4,50.1,Hadhramaut,1.0
+17.4,50.2,Hadhramaut,1.0
+17.4,50.3,Hadhramaut,1.0
+17.4,50.4,Hadhramaut,1.0
+17.4,50.5,Hadhramaut,1.0
+17.4,50.6,Hadhramaut,1.0
+17.4,50.7,Hadhramaut,1.0
+17.4,50.8,Hadhramaut,1.0
+17.4,50.9,Hadhramaut,1.0
+17.4,51.0,Hadhramaut,1.0
+17.4,51.1,Hadhramaut,1.0
+17.4,51.2,Hadhramaut,0.9858015320054418
+17.4,51.2,Al Mahrah Governorate,0.014198467994558168
+17.4,51.3,Hadhramaut,0.16207395986933595
+17.4,51.3,Al Mahrah Governorate,0.8379260401306641
+17.4,51.4,Al Mahrah Governorate,1.0
+17.4,51.5,Al Mahrah Governorate,1.0
+17.4,51.6,Al Mahrah Governorate,1.0
+17.4,51.7,Al Mahrah Governorate,1.0
+17.4,51.8,Al Mahrah Governorate,1.0
+17.4,51.9,Al Mahrah Governorate,1.0
+17.4,52.0,Al Mahrah Governorate,1.0
+17.4,52.1,Al Mahrah Governorate,1.0
+17.4,52.2,Al Mahrah Governorate,1.0
+17.4,52.3,Al Mahrah Governorate,1.0
+17.4,52.4,Al Mahrah Governorate,1.0
+17.4,52.5,Al Mahrah Governorate,1.0
+17.4,52.6,Al Mahrah Governorate,1.0
+17.4,52.7,Al Mahrah Governorate,0.9757463942749178
+17.4,52.8,Al Mahrah Governorate,0.10890635775730906
+17.5,43.2,Sa'dah Governorate,0.008202637419378987
+17.5,43.3,Sa'dah Governorate,0.703590069503149
+17.5,43.4,Sa'dah Governorate,0.9963808546153599
+17.5,43.5,Sa'dah Governorate,0.7799936960696685
+17.5,43.6,Sa'dah Governorate,0.116350825847856
+17.5,47.6,Hadhramaut,0.153840176219472
+17.5,47.7,Hadhramaut,0.9398828211905055
+17.5,47.8,Hadhramaut,1.0
+17.5,47.9,Hadhramaut,1.0
+17.5,48.0,Hadhramaut,1.0
+17.5,48.1,Hadhramaut,1.0
+17.5,48.2,Hadhramaut,1.0
+17.5,48.3,Hadhramaut,1.0
+17.5,48.4,Hadhramaut,1.0
+17.5,48.5,Hadhramaut,1.0
+17.5,48.6,Hadhramaut,1.0
+17.5,48.7,Hadhramaut,1.0
+17.5,48.8,Hadhramaut,1.0
+17.5,48.9,Hadhramaut,1.0
+17.5,49.0,Hadhramaut,1.0
+17.5,49.1,Hadhramaut,1.0
+17.5,49.2,Hadhramaut,1.0
+17.5,49.3,Hadhramaut,1.0
+17.5,49.4,Hadhramaut,1.0
+17.5,49.5,Hadhramaut,1.0
+17.5,49.6,Hadhramaut,1.0
+17.5,49.7,Hadhramaut,1.0
+17.5,49.8,Hadhramaut,1.0
+17.5,49.9,Hadhramaut,1.0
+17.5,50.0,Hadhramaut,1.0
+17.5,50.1,Hadhramaut,1.0
+17.5,50.2,Hadhramaut,1.0
+17.5,50.3,Hadhramaut,1.0
+17.5,50.4,Hadhramaut,1.0
+17.5,50.5,Hadhramaut,1.0
+17.5,50.6,Hadhramaut,1.0
+17.5,50.7,Hadhramaut,1.0
+17.5,50.8,Hadhramaut,1.0
+17.5,50.9,Hadhramaut,1.0
+17.5,51.0,Hadhramaut,1.0
+17.5,51.1,Hadhramaut,1.0
+17.5,51.2,Hadhramaut,1.0
+17.5,51.3,Hadhramaut,0.6800984482422334
+17.5,51.3,Al Mahrah Governorate,0.3199015517577667
+17.5,51.4,Al Mahrah Governorate,1.0
+17.5,51.5,Al Mahrah Governorate,1.0
+17.5,51.6,Al Mahrah Governorate,1.0
+17.5,51.7,Al Mahrah Governorate,1.0
+17.5,51.8,Al Mahrah Governorate,1.0
+17.5,51.9,Al Mahrah Governorate,1.0
+17.5,52.0,Al Mahrah Governorate,1.0
+17.5,52.1,Al Mahrah Governorate,1.0
+17.5,52.2,Al Mahrah Governorate,1.0
+17.5,52.3,Al Mahrah Governorate,1.0
+17.5,52.4,Al Mahrah Governorate,1.0
+17.5,52.5,Al Mahrah Governorate,1.0
+17.5,52.6,Al Mahrah Governorate,1.0
+17.5,52.7,Al Mahrah Governorate,0.612620422124394
+17.6,43.3,Sa'dah Governorate,0.00027125569440600674
+17.6,43.4,Sa'dah Governorate,0.06788441458449894
+17.6,43.5,Sa'dah Governorate,0.0037000603932129724
+17.6,47.7,Hadhramaut,0.29074447036987616
+17.6,47.8,Hadhramaut,0.9903177038570227
+17.6,47.9,Hadhramaut,1.0
+17.6,48.0,Hadhramaut,1.0
+17.6,48.1,Hadhramaut,1.0
+17.6,48.2,Hadhramaut,1.0
+17.6,48.3,Hadhramaut,1.0
+17.6,48.4,Hadhramaut,1.0
+17.6,48.5,Hadhramaut,1.0
+17.6,48.6,Hadhramaut,1.0
+17.6,48.7,Hadhramaut,1.0
+17.6,48.8,Hadhramaut,1.0
+17.6,48.9,Hadhramaut,1.0
+17.6,49.0,Hadhramaut,1.0
+17.6,49.1,Hadhramaut,1.0
+17.6,49.2,Hadhramaut,1.0
+17.6,49.3,Hadhramaut,1.0
+17.6,49.4,Hadhramaut,1.0
+17.6,49.5,Hadhramaut,1.0
+17.6,49.6,Hadhramaut,1.0
+17.6,49.7,Hadhramaut,1.0
+17.6,49.8,Hadhramaut,1.0
+17.6,49.9,Hadhramaut,1.0
+17.6,50.0,Hadhramaut,1.0
+17.6,50.1,Hadhramaut,1.0
+17.6,50.2,Hadhramaut,1.0
+17.6,50.3,Hadhramaut,1.0
+17.6,50.4,Hadhramaut,1.0
+17.6,50.5,Hadhramaut,1.0
+17.6,50.6,Hadhramaut,1.0
+17.6,50.7,Hadhramaut,1.0
+17.6,50.8,Hadhramaut,1.0
+17.6,50.9,Hadhramaut,1.0
+17.6,51.0,Hadhramaut,1.0
+17.6,51.1,Hadhramaut,1.0
+17.6,51.2,Hadhramaut,1.0
+17.6,51.3,Hadhramaut,0.9918407860442354
+17.6,51.3,Al Mahrah Governorate,0.008159213955764568
+17.6,51.4,Hadhramaut,0.14428998842568191
+17.6,51.4,Al Mahrah Governorate,0.855710011574318
+17.6,51.5,Al Mahrah Governorate,1.0
+17.6,51.6,Al Mahrah Governorate,1.0
+17.6,51.7,Al Mahrah Governorate,1.0
+17.6,51.8,Al Mahrah Governorate,1.0
+17.6,51.9,Al Mahrah Governorate,1.0
+17.6,52.0,Al Mahrah Governorate,1.0
+17.6,52.1,Al Mahrah Governorate,1.0
+17.6,52.2,Al Mahrah Governorate,1.0
+17.6,52.3,Al Mahrah Governorate,1.0
+17.6,52.4,Al Mahrah Governorate,1.0
+17.6,52.5,Al Mahrah Governorate,1.0
+17.6,52.6,Al Mahrah Governorate,0.990249616055362
+17.6,52.7,Al Mahrah Governorate,0.1500471974372245
+17.7,47.8,Hadhramaut,0.46785316204576477
+17.7,47.9,Hadhramaut,1.0
+17.7,48.0,Hadhramaut,1.0
+17.7,48.1,Hadhramaut,1.0
+17.7,48.2,Hadhramaut,1.0
+17.7,48.3,Hadhramaut,1.0
+17.7,48.4,Hadhramaut,1.0
+17.7,48.5,Hadhramaut,1.0
+17.7,48.6,Hadhramaut,1.0
+17.7,48.7,Hadhramaut,1.0
+17.7,48.8,Hadhramaut,1.0
+17.7,48.9,Hadhramaut,1.0
+17.7,49.0,Hadhramaut,1.0
+17.7,49.1,Hadhramaut,1.0
+17.7,49.2,Hadhramaut,1.0
+17.7,49.3,Hadhramaut,1.0
+17.7,49.4,Hadhramaut,1.0
+17.7,49.5,Hadhramaut,1.0
+17.7,49.6,Hadhramaut,1.0
+17.7,49.7,Hadhramaut,1.0
+17.7,49.8,Hadhramaut,1.0
+17.7,49.9,Hadhramaut,1.0
+17.7,50.0,Hadhramaut,1.0
+17.7,50.1,Hadhramaut,1.0
+17.7,50.2,Hadhramaut,1.0
+17.7,50.3,Hadhramaut,1.0
+17.7,50.4,Hadhramaut,1.0
+17.7,50.5,Hadhramaut,1.0
+17.7,50.6,Hadhramaut,1.0
+17.7,50.7,Hadhramaut,1.0
+17.7,50.8,Hadhramaut,1.0
+17.7,50.9,Hadhramaut,1.0
+17.7,51.0,Hadhramaut,1.0
+17.7,51.1,Hadhramaut,1.0
+17.7,51.2,Hadhramaut,1.0
+17.7,51.3,Hadhramaut,1.0
+17.7,51.4,Hadhramaut,0.5444557510882759
+17.7,51.4,Al Mahrah Governorate,0.455544248911724
+17.7,51.5,Al Mahrah Governorate,1.0
+17.7,51.6,Al Mahrah Governorate,1.0
+17.7,51.7,Al Mahrah Governorate,1.0
+17.7,51.8,Al Mahrah Governorate,1.0
+17.7,51.9,Al Mahrah Governorate,1.0
+17.7,52.0,Al Mahrah Governorate,1.0
+17.7,52.1,Al Mahrah Governorate,1.0
+17.7,52.2,Al Mahrah Governorate,1.0
+17.7,52.3,Al Mahrah Governorate,1.0
+17.7,52.4,Al Mahrah Governorate,1.0
+17.7,52.5,Al Mahrah Governorate,1.0
+17.7,52.6,Al Mahrah Governorate,0.6676864729692297
+17.8,47.8,Hadhramaut,0.002304339068297176
+17.8,47.9,Hadhramaut,0.6519233200273754
+17.8,48.0,Hadhramaut,1.0
+17.8,48.1,Hadhramaut,1.0
+17.8,48.2,Hadhramaut,1.0
+17.8,48.3,Hadhramaut,1.0
+17.8,48.4,Hadhramaut,1.0
+17.8,48.5,Hadhramaut,1.0
+17.8,48.6,Hadhramaut,1.0
+17.8,48.7,Hadhramaut,1.0
+17.8,48.8,Hadhramaut,1.0
+17.8,48.9,Hadhramaut,1.0
+17.8,49.0,Hadhramaut,1.0
+17.8,49.1,Hadhramaut,1.0
+17.8,49.2,Hadhramaut,1.0
+17.8,49.3,Hadhramaut,1.0
+17.8,49.4,Hadhramaut,1.0
+17.8,49.5,Hadhramaut,1.0
+17.8,49.6,Hadhramaut,1.0
+17.8,49.7,Hadhramaut,1.0
+17.8,49.8,Hadhramaut,1.0
+17.8,49.9,Hadhramaut,1.0
+17.8,50.0,Hadhramaut,1.0
+17.8,50.1,Hadhramaut,1.0
+17.8,50.2,Hadhramaut,1.0
+17.8,50.3,Hadhramaut,1.0
+17.8,50.4,Hadhramaut,1.0
+17.8,50.5,Hadhramaut,1.0
+17.8,50.6,Hadhramaut,1.0
+17.8,50.7,Hadhramaut,1.0
+17.8,50.8,Hadhramaut,1.0
+17.8,50.9,Hadhramaut,1.0
+17.8,51.0,Hadhramaut,1.0
+17.8,51.1,Hadhramaut,1.0
+17.8,51.2,Hadhramaut,1.0
+17.8,51.3,Hadhramaut,1.0
+17.8,51.4,Hadhramaut,0.9116993201994675
+17.8,51.4,Al Mahrah Governorate,0.08830067980053262
+17.8,51.5,Hadhramaut,0.014353560873721617
+17.8,51.5,Al Mahrah Governorate,0.9856464391262785
+17.8,51.6,Al Mahrah Governorate,1.0
+17.8,51.7,Al Mahrah Governorate,1.0
+17.8,51.8,Al Mahrah Governorate,1.0
+17.8,51.9,Al Mahrah Governorate,1.0
+17.8,52.0,Al Mahrah Governorate,1.0
+17.8,52.1,Al Mahrah Governorate,1.0
+17.8,52.2,Al Mahrah Governorate,1.0
+17.8,52.3,Al Mahrah Governorate,1.0
+17.8,52.4,Al Mahrah Governorate,1.0
+17.8,52.5,Al Mahrah Governorate,0.9981652511634334
+17.8,52.6,Al Mahrah Governorate,0.1967326021068135
+17.9,47.9,Hadhramaut,0.037531125923855435
+17.9,48.0,Hadhramaut,0.8026224496753802
+17.9,48.1,Hadhramaut,1.0
+17.9,48.2,Hadhramaut,1.0
+17.9,48.3,Hadhramaut,1.0
+17.9,48.4,Hadhramaut,1.0
+17.9,48.5,Hadhramaut,1.0
+17.9,48.6,Hadhramaut,1.0
+17.9,48.7,Hadhramaut,1.0
+17.9,48.8,Hadhramaut,1.0
+17.9,48.9,Hadhramaut,1.0
+17.9,49.0,Hadhramaut,1.0
+17.9,49.1,Hadhramaut,1.0
+17.9,49.2,Hadhramaut,1.0
+17.9,49.3,Hadhramaut,1.0
+17.9,49.4,Hadhramaut,1.0
+17.9,49.5,Hadhramaut,1.0
+17.9,49.6,Hadhramaut,1.0
+17.9,49.7,Hadhramaut,1.0
+17.9,49.8,Hadhramaut,1.0
+17.9,49.9,Hadhramaut,1.0
+17.9,50.0,Hadhramaut,1.0
+17.9,50.1,Hadhramaut,1.0
+17.9,50.2,Hadhramaut,1.0
+17.9,50.3,Hadhramaut,1.0
+17.9,50.4,Hadhramaut,1.0
+17.9,50.5,Hadhramaut,1.0
+17.9,50.6,Hadhramaut,1.0
+17.9,50.7,Hadhramaut,1.0
+17.9,50.8,Hadhramaut,1.0
+17.9,50.9,Hadhramaut,1.0
+17.9,51.0,Hadhramaut,1.0
+17.9,51.1,Hadhramaut,1.0
+17.9,51.2,Hadhramaut,1.0
+17.9,51.3,Hadhramaut,1.0
+17.9,51.4,Hadhramaut,1.0
+17.9,51.5,Hadhramaut,0.2105040398062972
+17.9,51.5,Al Mahrah Governorate,0.7894959601937029
+17.9,51.6,Al Mahrah Governorate,1.0
+17.9,51.7,Al Mahrah Governorate,1.0
+17.9,51.8,Al Mahrah Governorate,1.0
+17.9,51.9,Al Mahrah Governorate,1.0
+17.9,52.0,Al Mahrah Governorate,1.0
+17.9,52.1,Al Mahrah Governorate,1.0
+17.9,52.2,Al Mahrah Governorate,1.0
+17.9,52.3,Al Mahrah Governorate,1.0
+17.9,52.4,Al Mahrah Governorate,1.0
+17.9,52.5,Al Mahrah Governorate,0.7217643883693958
+18.0,48.0,Hadhramaut,0.11515420516422337
+18.0,48.1,Hadhramaut,0.9106403593435802
+18.0,48.2,Hadhramaut,1.0
+18.0,48.3,Hadhramaut,1.0
+18.0,48.4,Hadhramaut,1.0
+18.0,48.5,Hadhramaut,1.0
+18.0,48.6,Hadhramaut,1.0
+18.0,48.7,Hadhramaut,1.0
+18.0,48.8,Hadhramaut,1.0
+18.0,48.9,Hadhramaut,1.0
+18.0,49.0,Hadhramaut,1.0
+18.0,49.1,Hadhramaut,1.0
+18.0,49.2,Hadhramaut,1.0
+18.0,49.3,Hadhramaut,1.0
+18.0,49.4,Hadhramaut,1.0
+18.0,49.5,Hadhramaut,1.0
+18.0,49.6,Hadhramaut,1.0
+18.0,49.7,Hadhramaut,1.0
+18.0,49.8,Hadhramaut,1.0
+18.0,49.9,Hadhramaut,1.0
+18.0,50.0,Hadhramaut,1.0
+18.0,50.1,Hadhramaut,1.0
+18.0,50.2,Hadhramaut,1.0
+18.0,50.3,Hadhramaut,1.0
+18.0,50.4,Hadhramaut,1.0
+18.0,50.5,Hadhramaut,1.0
+18.0,50.6,Hadhramaut,1.0
+18.0,50.7,Hadhramaut,1.0
+18.0,50.8,Hadhramaut,1.0
+18.0,50.9,Hadhramaut,1.0
+18.0,51.0,Hadhramaut,1.0
+18.0,51.1,Hadhramaut,1.0
+18.0,51.2,Hadhramaut,1.0
+18.0,51.3,Hadhramaut,1.0
+18.0,51.4,Hadhramaut,1.0
+18.0,51.5,Hadhramaut,0.29914962925508326
+18.0,51.5,Al Mahrah Governorate,0.7008503707449169
+18.0,51.6,Al Mahrah Governorate,1.0
+18.0,51.7,Al Mahrah Governorate,1.0
+18.0,51.8,Al Mahrah Governorate,1.0
+18.0,51.9,Al Mahrah Governorate,1.0
+18.0,52.0,Al Mahrah Governorate,1.0
+18.0,52.1,Al Mahrah Governorate,1.0
+18.0,52.2,Al Mahrah Governorate,1.0
+18.0,52.3,Al Mahrah Governorate,1.0
+18.0,52.4,Al Mahrah Governorate,1.0
+18.0,52.5,Al Mahrah Governorate,0.24847202585130948
+18.1,48.1,Hadhramaut,0.23457865811215345
+18.1,48.2,Hadhramaut,0.9762410324068855
+18.1,48.3,Hadhramaut,1.0
+18.1,48.4,Hadhramaut,1.0
+18.1,48.5,Hadhramaut,1.0
+18.1,48.6,Hadhramaut,1.0
+18.1,48.7,Hadhramaut,1.0
+18.1,48.8,Hadhramaut,1.0
+18.1,48.9,Hadhramaut,1.0
+18.1,49.0,Hadhramaut,1.0
+18.1,49.1,Hadhramaut,1.0
+18.1,49.2,Hadhramaut,1.0
+18.1,49.3,Hadhramaut,1.0
+18.1,49.4,Hadhramaut,1.0
+18.1,49.5,Hadhramaut,1.0
+18.1,49.6,Hadhramaut,1.0
+18.1,49.7,Hadhramaut,1.0
+18.1,49.8,Hadhramaut,1.0
+18.1,49.9,Hadhramaut,1.0
+18.1,50.0,Hadhramaut,1.0
+18.1,50.1,Hadhramaut,1.0
+18.1,50.2,Hadhramaut,1.0
+18.1,50.3,Hadhramaut,1.0
+18.1,50.4,Hadhramaut,1.0
+18.1,50.5,Hadhramaut,1.0
+18.1,50.6,Hadhramaut,1.0
+18.1,50.7,Hadhramaut,1.0
+18.1,50.8,Hadhramaut,1.0
+18.1,50.9,Hadhramaut,1.0
+18.1,51.0,Hadhramaut,1.0
+18.1,51.1,Hadhramaut,1.0
+18.1,51.2,Hadhramaut,1.0
+18.1,51.3,Hadhramaut,1.0
+18.1,51.4,Hadhramaut,1.0
+18.1,51.5,Hadhramaut,0.35809786062734983
+18.1,51.5,Al Mahrah Governorate,0.6419021393726501
+18.1,51.6,Al Mahrah Governorate,1.0
+18.1,51.7,Al Mahrah Governorate,1.0
+18.1,51.8,Al Mahrah Governorate,1.0
+18.1,51.9,Al Mahrah Governorate,1.0
+18.1,52.0,Al Mahrah Governorate,1.0
+18.1,52.1,Al Mahrah Governorate,1.0
+18.1,52.2,Al Mahrah Governorate,1.0
+18.1,52.3,Al Mahrah Governorate,1.0
+18.1,52.4,Al Mahrah Governorate,0.7746506380277535
+18.1,52.5,Al Mahrah Governorate,0.00014286931510111808
+18.2,48.2,Hadhramaut,0.23035930400234808
+18.2,48.3,Hadhramaut,0.7313101512192764
+18.2,48.4,Hadhramaut,0.9992479108034071
+18.2,48.5,Hadhramaut,1.0
+18.2,48.6,Hadhramaut,1.0
+18.2,48.7,Hadhramaut,1.0
+18.2,48.8,Hadhramaut,1.0
+18.2,48.9,Hadhramaut,1.0
+18.2,49.0,Hadhramaut,1.0
+18.2,49.1,Hadhramaut,1.0
+18.2,49.2,Hadhramaut,1.0
+18.2,49.3,Hadhramaut,1.0
+18.2,49.4,Hadhramaut,1.0
+18.2,49.5,Hadhramaut,1.0
+18.2,49.6,Hadhramaut,1.0
+18.2,49.7,Hadhramaut,1.0
+18.2,49.8,Hadhramaut,1.0
+18.2,49.9,Hadhramaut,1.0
+18.2,50.0,Hadhramaut,1.0
+18.2,50.1,Hadhramaut,1.0
+18.2,50.2,Hadhramaut,1.0
+18.2,50.3,Hadhramaut,1.0
+18.2,50.4,Hadhramaut,1.0
+18.2,50.5,Hadhramaut,1.0
+18.2,50.6,Hadhramaut,1.0
+18.2,50.7,Hadhramaut,1.0
+18.2,50.8,Hadhramaut,1.0
+18.2,50.9,Hadhramaut,1.0
+18.2,51.0,Hadhramaut,1.0
+18.2,51.1,Hadhramaut,1.0
+18.2,51.2,Hadhramaut,1.0
+18.2,51.3,Hadhramaut,1.0
+18.2,51.4,Hadhramaut,1.0
+18.2,51.5,Hadhramaut,0.4175212143589974
+18.2,51.5,Al Mahrah Governorate,0.5824787856410025
+18.2,51.6,Al Mahrah Governorate,1.0
+18.2,51.7,Al Mahrah Governorate,1.0
+18.2,51.8,Al Mahrah Governorate,1.0
+18.2,51.9,Al Mahrah Governorate,1.0
+18.2,52.0,Al Mahrah Governorate,1.0
+18.2,52.1,Al Mahrah Governorate,1.0
+18.2,52.2,Al Mahrah Governorate,1.0
+18.2,52.3,Al Mahrah Governorate,1.0
+18.2,52.4,Al Mahrah Governorate,0.30089806515441236
+18.3,48.4,Hadhramaut,0.21556980955150398
+18.3,48.5,Hadhramaut,0.6983404412212194
+18.3,48.6,Hadhramaut,0.9962849388395086
+18.3,48.7,Hadhramaut,1.0
+18.3,48.8,Hadhramaut,1.0
+18.3,48.9,Hadhramaut,1.0
+18.3,49.0,Hadhramaut,1.0
+18.3,49.1,Hadhramaut,1.0
+18.3,49.2,Hadhramaut,1.0
+18.3,49.3,Hadhramaut,1.0
+18.3,49.4,Hadhramaut,1.0
+18.3,49.5,Hadhramaut,1.0
+18.3,49.6,Hadhramaut,1.0
+18.3,49.7,Hadhramaut,1.0
+18.3,49.8,Hadhramaut,1.0
+18.3,49.9,Hadhramaut,1.0
+18.3,50.0,Hadhramaut,1.0
+18.3,50.1,Hadhramaut,1.0
+18.3,50.2,Hadhramaut,1.0
+18.3,50.3,Hadhramaut,1.0
+18.3,50.4,Hadhramaut,1.0
+18.3,50.5,Hadhramaut,1.0
+18.3,50.6,Hadhramaut,1.0
+18.3,50.7,Hadhramaut,1.0
+18.3,50.8,Hadhramaut,1.0
+18.3,50.9,Hadhramaut,1.0
+18.3,51.0,Hadhramaut,1.0
+18.3,51.1,Hadhramaut,1.0
+18.3,51.2,Hadhramaut,1.0
+18.3,51.3,Hadhramaut,1.0
+18.3,51.4,Hadhramaut,1.0
+18.3,51.5,Hadhramaut,0.7125060267723934
+18.3,51.5,Al Mahrah Governorate,0.2874939732276065
+18.3,51.6,Hadhramaut,0.0020323708905191054
+18.3,51.6,Al Mahrah Governorate,0.9979676291094809
+18.3,51.7,Al Mahrah Governorate,1.0
+18.3,51.8,Al Mahrah Governorate,1.0
+18.3,51.9,Al Mahrah Governorate,1.0
+18.3,52.0,Al Mahrah Governorate,1.0
+18.3,52.1,Al Mahrah Governorate,1.0
+18.3,52.2,Al Mahrah Governorate,1.0
+18.3,52.3,Al Mahrah Governorate,0.8221286633727051
+18.3,52.4,Al Mahrah Governorate,0.004270304131116003
+18.4,48.6,Hadhramaut,0.1855570196798704
+18.4,48.7,Hadhramaut,0.6639520607162068
+18.4,48.8,Hadhramaut,0.9904673476591038
+18.4,48.9,Hadhramaut,1.0
+18.4,49.0,Hadhramaut,1.0
+18.4,49.1,Hadhramaut,1.0
+18.4,49.2,Hadhramaut,1.0
+18.4,49.3,Hadhramaut,1.0
+18.4,49.4,Hadhramaut,1.0
+18.4,49.5,Hadhramaut,1.0
+18.4,49.6,Hadhramaut,1.0
+18.4,49.7,Hadhramaut,1.0
+18.4,49.8,Hadhramaut,1.0
+18.4,49.9,Hadhramaut,1.0
+18.4,50.0,Hadhramaut,1.0
+18.4,50.1,Hadhramaut,1.0
+18.4,50.2,Hadhramaut,1.0
+18.4,50.3,Hadhramaut,1.0
+18.4,50.4,Hadhramaut,1.0
+18.4,50.5,Hadhramaut,1.0
+18.4,50.6,Hadhramaut,1.0
+18.4,50.7,Hadhramaut,1.0
+18.4,50.8,Hadhramaut,1.0
+18.4,50.9,Hadhramaut,1.0
+18.4,51.0,Hadhramaut,1.0
+18.4,51.1,Hadhramaut,1.0
+18.4,51.2,Hadhramaut,1.0
+18.4,51.3,Hadhramaut,1.0
+18.4,51.4,Hadhramaut,1.0
+18.4,51.5,Hadhramaut,1.0
+18.4,51.6,Hadhramaut,0.37493476245020807
+18.4,51.6,Al Mahrah Governorate,0.6250652375497919
+18.4,51.7,Al Mahrah Governorate,1.0
+18.4,51.8,Al Mahrah Governorate,1.0
+18.4,51.9,Al Mahrah Governorate,1.0
+18.4,52.0,Al Mahrah Governorate,1.0
+18.4,52.1,Al Mahrah Governorate,1.0
+18.4,52.2,Al Mahrah Governorate,1.0
+18.4,52.3,Al Mahrah Governorate,0.35186712302695033
+18.5,48.8,Hadhramaut,0.15416751531818151
+18.5,48.9,Hadhramaut,0.6253559165796054
+18.5,49.0,Hadhramaut,0.9812316144598286
+18.5,49.1,Hadhramaut,1.0
+18.5,49.2,Hadhramaut,1.0
+18.5,49.3,Hadhramaut,1.0
+18.5,49.4,Hadhramaut,1.0
+18.5,49.5,Hadhramaut,1.0
+18.5,49.6,Hadhramaut,1.0
+18.5,49.7,Hadhramaut,1.0
+18.5,49.8,Hadhramaut,1.0
+18.5,49.9,Hadhramaut,1.0
+18.5,50.0,Hadhramaut,1.0
+18.5,50.1,Hadhramaut,1.0
+18.5,50.2,Hadhramaut,1.0
+18.5,50.3,Hadhramaut,1.0
+18.5,50.4,Hadhramaut,1.0
+18.5,50.5,Hadhramaut,1.0
+18.5,50.6,Hadhramaut,1.0
+18.5,50.7,Hadhramaut,1.0
+18.5,50.8,Hadhramaut,1.0
+18.5,50.9,Hadhramaut,1.0
+18.5,51.0,Hadhramaut,1.0
+18.5,51.1,Hadhramaut,1.0
+18.5,51.2,Hadhramaut,1.0
+18.5,51.3,Hadhramaut,1.0
+18.5,51.4,Hadhramaut,1.0
+18.5,51.5,Hadhramaut,1.0
+18.5,51.6,Hadhramaut,0.8172618597864442
+18.5,51.6,Al Mahrah Governorate,0.182738140213556
+18.5,51.7,Hadhramaut,0.00021217390316374528
+18.5,51.7,Al Mahrah Governorate,0.9997878260968363
+18.5,51.8,Al Mahrah Governorate,1.0
+18.5,51.9,Al Mahrah Governorate,1.0
+18.5,52.0,Al Mahrah Governorate,1.0
+18.5,52.1,Al Mahrah Governorate,1.0
+18.5,52.2,Al Mahrah Governorate,0.8635129538289523
+18.5,52.3,Al Mahrah Governorate,0.013842460145605256
+18.6,49.0,Hadhramaut,0.12480219978346926
+18.6,49.1,Hadhramaut,0.565743902446762
+18.6,49.2,Hadhramaut,0.751534910491512
+18.6,49.3,Hadhramaut,0.8529464268431672
+18.6,49.4,Hadhramaut,0.9542261853426113
+18.6,49.5,Hadhramaut,1.0
+18.6,49.6,Hadhramaut,1.0
+18.6,49.7,Hadhramaut,1.0
+18.6,49.8,Hadhramaut,1.0
+18.6,49.9,Hadhramaut,1.0
+18.6,50.0,Hadhramaut,1.0
+18.6,50.1,Hadhramaut,1.0
+18.6,50.2,Hadhramaut,1.0
+18.6,50.3,Hadhramaut,1.0
+18.6,50.4,Hadhramaut,1.0
+18.6,50.5,Hadhramaut,1.0
+18.6,50.6,Hadhramaut,1.0
+18.6,50.7,Hadhramaut,1.0
+18.6,50.8,Hadhramaut,1.0
+18.6,50.9,Hadhramaut,1.0
+18.6,51.0,Hadhramaut,1.0
+18.6,51.1,Hadhramaut,1.0
+18.6,51.2,Hadhramaut,1.0
+18.6,51.3,Hadhramaut,1.0
+18.6,51.4,Hadhramaut,1.0
+18.6,51.5,Hadhramaut,1.0
+18.6,51.6,Hadhramaut,1.0
+18.6,51.7,Hadhramaut,0.231171403583655
+18.6,51.7,Al Mahrah Governorate,0.768828596416345
+18.6,51.8,Al Mahrah Governorate,1.0
+18.6,51.9,Al Mahrah Governorate,1.0
+18.6,52.0,Al Mahrah Governorate,1.0
+18.6,52.1,Al Mahrah Governorate,1.0
+18.6,52.2,Al Mahrah Governorate,0.40267399758529393
+18.7,49.4,Hadhramaut,0.00012599205097103502
+18.7,49.5,Hadhramaut,0.055783792387773326
+18.7,49.6,Hadhramaut,0.15723588221795406
+18.7,49.7,Hadhramaut,0.25868028522223424
+18.7,49.8,Hadhramaut,0.36009552791591354
+18.7,49.9,Hadhramaut,0.46149910089414237
+18.7,50.0,Hadhramaut,0.5628967471022472
+18.7,50.1,Hadhramaut,0.6642139533453837
+18.7,50.2,Hadhramaut,0.7630945392468621
+18.7,50.3,Hadhramaut,0.8607979936937759
+18.7,50.4,Hadhramaut,0.9582200229220936
+18.7,50.5,Hadhramaut,1.0
+18.7,50.6,Hadhramaut,1.0
+18.7,50.7,Hadhramaut,1.0
+18.7,50.8,Hadhramaut,1.0
+18.7,50.9,Hadhramaut,1.0
+18.7,51.0,Hadhramaut,1.0
+18.7,51.1,Hadhramaut,1.0
+18.7,51.2,Hadhramaut,1.0
+18.7,51.3,Hadhramaut,1.0
+18.7,51.4,Hadhramaut,1.0
+18.7,51.5,Hadhramaut,1.0
+18.7,51.6,Hadhramaut,1.0
+18.7,51.7,Hadhramaut,0.8685288115649096
+18.7,51.7,Al Mahrah Governorate,0.13147118843509048
+18.7,51.8,Hadhramaut,0.07319723430076622
+18.7,51.8,Al Mahrah Governorate,0.9268027656992337
+18.7,51.9,Al Mahrah Governorate,1.0
+18.7,52.0,Al Mahrah Governorate,1.0
+18.7,52.1,Al Mahrah Governorate,0.8987054829649423
+18.7,52.2,Al Mahrah Governorate,0.02865129909737856
+18.8,50.4,Hadhramaut,0.0002761646665095471
+18.8,50.5,Hadhramaut,0.056212970871337246
+18.8,50.6,Hadhramaut,0.15393808487869512
+18.8,50.7,Hadhramaut,0.25165771862469877
+18.8,50.8,Hadhramaut,0.3672505516371307
+18.8,50.9,Hadhramaut,0.540945324614936
+18.8,51.0,Hadhramaut,0.7190943878345513
+18.8,51.1,Hadhramaut,0.8972250233887367
+18.8,51.2,Hadhramaut,0.9994720128660454
+18.8,51.3,Hadhramaut,1.0
+18.8,51.4,Hadhramaut,1.0
+18.8,51.5,Hadhramaut,1.0
+18.8,51.6,Hadhramaut,1.0
+18.8,51.7,Hadhramaut,1.0
+18.8,51.8,Hadhramaut,0.7306360888672242
+18.8,51.8,Al Mahrah Governorate,0.26936391113277586
+18.8,51.9,Hadhramaut,0.013091608065146278
+18.8,51.9,Al Mahrah Governorate,0.9869083919348537
+18.8,52.0,Al Mahrah Governorate,1.0
+18.8,52.1,Al Mahrah Governorate,0.45188766766283867
+18.9,51.2,Hadhramaut,0.07590966252839372
+18.9,51.3,Hadhramaut,0.2535783715532392
+18.9,51.4,Hadhramaut,0.43175468663543104
+18.9,51.5,Hadhramaut,0.6098367981087278
+18.9,51.6,Hadhramaut,0.7878711691289731
+18.9,51.7,Hadhramaut,0.9574246851461142
+18.9,51.8,Hadhramaut,1.0
+18.9,51.9,Hadhramaut,0.5598937981087011
+18.9,51.9,Al Mahrah Governorate,0.44010620189129895
+18.9,52.0,Hadhramaut,0.0001222818153776967
+18.9,52.0,Al Mahrah Governorate,0.9277668370891107
+18.9,52.1,Al Mahrah Governorate,0.048092217653626264
+19.0,51.7,Hadhramaut,0.008468277188516268
+19.0,51.8,Hadhramaut,0.14396852316306483
+19.0,51.9,Hadhramaut,0.3220495955209087
+19.0,52.0,Hadhramaut,0.10661774203005521
+19.0,52.0,Al Mahrah Governorate,0.18067249702361476
