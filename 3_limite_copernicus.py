@@ -1,58 +1,73 @@
-import requests
-import geopandas as gpd
+import os
 import pandas as pd
-from shapely.geometry import box
-from pathlib import Path
+import geopandas as gpd
+import pyproj
 
-# ---------- 1. Contours des gouvernorats ----------
-chemin = Path("Data/raw/yemen_adm1.geojson")
-if not chemin.exists():
-    infos = requests.get("https://www.geoboundaries.org/api/current/gbOpen/YEM/ADM1/").json()
-    chemin.write_bytes(requests.get(infos["gjDownloadURL"]).content)
 
-gouv = gpd.read_file(chemin)[["shapeName", "geometry"]]
-print(gouv.crs)
+path_raw = os.path.join('Data', 'raw')
+path_processed = os.path.join('Data', 'processed')
+chemin_lourd = os.path.join(path_raw, 'Asia-Pacific_2016-2024_Aug30.csv')
+chemin_filtre = os.path.join(path_processed, 'Philippines_2016-2017.csv')
 
-# Comparaison des noms avec ACLED (pour le dictionnaire plus tard)
-acled = pd.read_csv("Data/raw/yemen_events.csv", encoding="utf-8-sig")
-noms_acled = set(acled.loc[acled["country"] == "Yemen", "admin1"])
-noms_geo = set(gouv["shapeName"])
-print("ACLED seulement :", sorted(noms_acled - noms_geo))
-print("geoBoundaries seulement :", sorted(noms_geo - noms_acled))
+if os.path.exists(chemin_filtre):
+    # Le petit fichier existe déjà : on le charge directement
+    df = pd.read_csv(chemin_filtre, parse_dates=["event_date"], dayfirst=True)
+else:
+    # Sinon, on lit le gros fichier, on filtre et on sauvegarde
+    df = pd.read_csv(chemin_lourd, parse_dates=["event_date"], dayfirst=True)
+    df = df[(df['iso'] == 608) & (df['year'].isin([2016, 2017]))].copy()
+    df.to_csv(chemin_filtre, index=False)
 
-# ---------- 2. Transformer chaque point de grille en carré ----------
-hebdo = pd.read_csv("Data/processed/temp_hebdo_grille.csv")
-grille = hebdo[["lat", "lon"]].drop_duplicates().round(1)
+#print(len(df))
+#print(df.value_counts(df['year']))
 
-demi = 0.05   # les coordonnées ERA5-Land sont le CENTRE du carré
-carres = gpd.GeoDataFrame(
-    grille,
-    geometry=[box(lon - demi, lat - demi, lon + demi, lat + demi)
-              for lat, lon in zip(grille["lat"], grille["lon"])],
-    crs="EPSG:4326",
-)
+colonnes = ["event_id_cnty", "event_date", "event_type", "sub_event_type",
+            "fatalities", "latitude", "longitude", "geo_precision", "admin1", "admin2"]
+df = df[colonnes]
 
-# ---------- 3. Intersection carrés x gouvernorats ----------
-morceaux = gpd.overlay(carres, gouv, how="intersection")
+events = gpd.GeoDataFrame(df, geometry=gpd.points_from_xy(df["longitude"], df["latitude"]), crs="EPSG:4326")
 
-# Surface de chaque morceau (projection à surfaces égales)
-morceaux["surface"] = morceaux.to_crs("EPSG:6933").area
+#print(events.head())
 
-# Surface totale de chaque carré (pour calculer la part)
-carres["surface_carre"] = carres.to_crs("EPSG:6933").area
-morceaux = morceaux.merge(carres[["lat", "lon", "surface_carre"]], on=["lat", "lon"])
+#on va chercher la grille qu'on avait enregistré sur le 2_ : id , lat, long, 4 coins du carré.
+grille = gpd.read_file(os.path.join(path_processed,'grille_phl.gpkg'))
 
-# Poids = part du carré qui est dans ce gouvernorat (entre 0 et 1)
-morceaux["poids"] = morceaux["surface"] / morceaux["surface_carre"]
+#on passe les lat longitude en mètres (UTM 51 N)
+event_m = events.to_crs(32651)
+carres_m = grille.to_crs(32651)
+#print(grille.describe())
+rattache = gpd.sjoin_nearest(event_m, carres_m, distance_col="distance_m")
 
-attribution = morceaux[["lat", "lon", "shapeName", "poids"]].rename(columns={"shapeName": "admin1"})
+'''
+print(len(events),
+      len(rattache),
+      rattache["distance_m"].describe())
+# 1. Les événements hors cellule terrestre
+hors = rattache[rattache["distance_m"] > 0]
+print(len(hors))
+# 2. La répartition de leurs distances
+print(hors["distance_m"].describe())
+# 3. Les 10 plus lointains
+print(hors.sort_values("distance_m", ascending=False)[["distance_m", "admin1", "admin2", "event_type"]].head(10))
+print(hors["distance_m"].quantile([0.90, 0.95, 0.99]))
+print(hors[hors["distance_m"] > 10000]["admin2"].value_counts())
+'''
 
-print(len(grille), "carrés au départ ->", len(attribution), "carrés qui touchent le Yémen")
-print(attribution["admin1"].value_counts())
+seuil = 11000
+garde = rattache[rattache["distance_m"] <= seuil]
+perdus = rattache[rattache["distance_m"] > seuil]
+'''
+print(len(garde), len(perdus))
+print(perdus["admin2"].value_counts())
 
-attribution.to_csv("Data/processed/carres_gouvernorats.csv", index=False)
+print(list(rattache))
+'''
 
-# ---------- 4. Carte de contrôle ----------
-garde = carres.merge(attribution, on=["lat", "lon"])
-ax = garde.plot(column="admin1", figsize=(10, 6), alpha=0.6)
-gouv.boundary.plot(ax=ax, color="black", linewidth=0.5)
+garde = garde[['event_id_cnty', 'event_date', 'event_type', 'sub_event_type',
+                     'fatalities', 'latitude_left', 'longitude_left', 'geo_precision',
+                       'admin1', 'admin2', 'geometry',
+                         'cell_id', 'distance_m']]
+
+garde = garde.rename(columns={"latitude_left": "latitude", "longitude_left": "longitude"})
+
+garde.to_file(os.path.join(path_processed, "events_cellules.gpkg"), driver="GPKG")

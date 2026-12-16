@@ -37,13 +37,7 @@ else:
 
 land_phl = gpd.sjoin(land, gdf, predicate="intersects")
 
-exclus = land[~land.index.isin(land_phl.index)]
-#print(len(exclus))
-
-#print(ds.sizes["valid_time"])          # 731 
-
-terre_all = temp.notnull().all(dim="valid_time")
-#print((terre == terre_all).all().values)   # True
+#print(ds.sizes["valid_time"])          # 731 : 2 ans, 366 + 365 j car 2016 bisextile
 
 # Sauvegarde de la grille AVANT la carte
 dossier_processed = os.path.join("Data", "processed")
@@ -54,10 +48,9 @@ grille["cell_id"] = grille["latitude"].round(1).astype(str) + "_" + grille["long
 grille.to_file(os.path.join(dossier_processed, "grille_phl.gpkg"), driver="GPKG")
 print(f"Grille enregistrée : {len(grille)} cellules")
 
-'''
+
 # Carte de vérification, enregistrée en image (ne bloque plus le script)
 ax = gdf.plot(color="lightgrey", figsize=(8, 10))
 land_phl.boundary.plot(ax=ax, linewidth=0.3, color="red")
 plt.savefig(os.path.join(dossier_processed, "carte_grille.png"), dpi=200)
-'''
 
